@@ -1,0 +1,155 @@
+{
+  "project_id": "cbf8710b-1f77-4284-98e3-3fff6abb165e",
+  "entities": [
+    {
+      "name": "Australian government",
+      "type": "Government",
+      "description": "Federal legislature and executive that enacted the law banning social media use by children under 16 and set enforcement/fine provisions."
+    },
+    {
+      "name": "Social media age-ban law",
+      "type": "Legislation",
+      "description": "New law prohibiting children under 16 from using social media platforms, forbidding parental consent, requiring government ID age-verification, and authorizing fines up to $50M for noncompliant platforms."
+    },
+    {
+      "name": "Children under 16",
+      "type": "Demographic group",
+      "description": "Minors targeted by the law who are prohibited from using social media platforms under age 16."
+    },
+    {
+      "name": "Social media platforms",
+      "type": "Industry / Companies",
+      "description": "Online platforms and tech companies that host social media services and are required to enforce the age ban and implement government ID-based age verification."
+    },
+    {
+      "name": "Parents",
+      "type": "Stakeholder group",
+      "description": "Guardians of minors who are explicitly denied the ability to grant consent to override the statutory age restriction."
+    },
+    {
+      "name": "Government ID system",
+      "type": "System / Requirement",
+      "description": "State-issued identification mechanism mandated by the law to verify users' ages for access to social media."
+    },
+    {
+      "name": "$50M fines",
+      "type": "Penalty",
+      "description": "Maximum financial penalty (up to fifty million dollars) that can be imposed on platforms failing to enforce the age limit or comply with verification requirements."
+    },
+    {
+      "name": "Proponents",
+      "type": "Stakeholder group",
+      "description": "Supporters of the law (e.g., lawmakers, child welfare advocates) who justify the ban primarily by citing youth mental health data."
+    },
+    {
+      "name": "Youth mental health data",
+      "type": "Evidence",
+      "description": "Research and statistics cited by proponents linking social media use to negative mental health outcomes in young people."
+    },
+    {
+      "name": "Critics",
+      "type": "Stakeholder group",
+      "description": "Opponents of the law (e.g., privacy advocates, industry analysts) who raise privacy concerns and argue the law is unenforceable."
+    },
+    {
+      "name": "Privacy concerns",
+      "type": "Risk / Issue",
+      "description": "Worries about government ID collection, data retention, surveillance, and potential misuse of minors' or families' personal information arising from mandated age verification."
+    },
+    {
+      "name": "Enforcement challenges",
+      "type": "Risk / Issue",
+      "description": "Practical and technical obstacles\u2014cross-border platforms, identity fraud, workarounds, and verification costs\u2014that critics say will make the law difficult or impossible to enforce effectively."
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Australian government",
+      "to": "Social media age-ban law",
+      "relationship": "passed"
+    },
+    {
+      "from": "Social media age-ban law",
+      "to": "Children under 16",
+      "relationship": "bans access for"
+    },
+    {
+      "from": "Social media age-ban law",
+      "to": "Social media platforms",
+      "relationship": "requires compliance by"
+    },
+    {
+      "from": "Social media age-ban law",
+      "to": "$50M fines",
+      "relationship": "authorizes penalties up to"
+    },
+    {
+      "from": "Social media age-ban law",
+      "to": "Government ID system",
+      "relationship": "mandates age verification using"
+    },
+    {
+      "from": "Social media age-ban law",
+      "to": "Parents",
+      "relationship": "disallows parental consent from"
+    },
+    {
+      "from": "Social media platforms",
+      "to": "Government ID system",
+      "relationship": "must implement"
+    },
+    {
+      "from": "Social media platforms",
+      "to": "$50M fines",
+      "relationship": "face potential"
+    },
+    {
+      "from": "Proponents",
+      "to": "Social media age-ban law",
+      "relationship": "support and promote"
+    },
+    {
+      "from": "Proponents",
+      "to": "Youth mental health data",
+      "relationship": "cite evidence from"
+    },
+    {
+      "from": "Critics",
+      "to": "Social media age-ban law",
+      "relationship": "oppose"
+    },
+    {
+      "from": "Critics",
+      "to": "Privacy concerns",
+      "relationship": "raise"
+    },
+    {
+      "from": "Critics",
+      "to": "Enforcement challenges",
+      "relationship": "argue"
+    },
+    {
+      "from": "Privacy concerns",
+      "to": "Government ID system",
+      "relationship": "are associated with"
+    },
+    {
+      "from": "Enforcement challenges",
+      "to": "Social media platforms",
+      "relationship": "could make compliance difficult for"
+    },
+    {
+      "from": "Children under 16",
+      "to": "Youth mental health data",
+      "relationship": "are the focus of"
+    }
+  ],
+  "scenario_summary": "Australia has enacted a law banning children under 16 from using social media, forbidding parental override, and requiring platforms to verify age with government ID under threat of fines up to $50M. Proponents point to youth mental health evidence to justify the measure, while critics cite privacy risks and practical enforcement obstacles.",
+  "simulation_axes": [
+    "privacy vs public health (data collection and surveillance tradeoffs)",
+    "enforceability vs coverage (ability to technically enforce law across platforms and borders)",
+    "cost to platforms vs regulatory stringency (compliance costs and market impact)",
+    "parental authority vs state protection (role of parents relative to government restrictions)"
+  ],
+  "zep_graph_id": "cbf8710b-1f77-4284-98e3-3fff6abb165e"
+}

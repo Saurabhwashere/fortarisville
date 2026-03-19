@@ -1,0 +1,407 @@
+{
+  "round": 1,
+  "world_state": "Respondents are broadly positive about measures that boost supply and a $50,000 first\u2011home deposit grant, but support is conditional and cautious rather than enthusiastic. Common themes are calls for the 300,000\u2011home target to be paired with major investment in public transport, schools, parks, heritage/design standards, social housing and robust tenant protections, plus genuine local consultation. The proposed 2% land tax on very high\u2011value investment properties and a one\u2011property negative\u2011gearing cap are viewed as fair redistribution by many, but feared by others as likely to be passed through to renters, to deter small investors or to thin rental supply \u2014 with some investors already signalling portfolio shifts. The clearest tensions are between density and liveability (inner\u2011city rezoning vs protecting suburban character), generational winners and losers (first\u2011home buyers vs established owners/retirees), and confidence in Canberra\u2019s delivery of ambitious targets versus scepticism that it will produce genuinely affordable, well\u2011serviced homes.",
+  "agent_count": 50,
+  "responses": [
+    {
+      "agent_id": "113-846397ab",
+      "round": 1,
+      "response": "As someone who treasures weekend walks to the farmers market, gallery openings and quiet garden corners, I welcome anything that genuinely eases access to homes in Sydney, Melbourne and Brisbane \u2014 but increasing inner\u2011city apartment approvals by 40% and rezoning single\u2011dwelling land must be paired with major investment in public transport, parks, schools and heritage protections so our neighbourhoods remain liveable. The $50,000 deposit grant is a generous boost for first\u2011home buyers, and funding it via a 2% land tax on properties over $2 million seems equitable, though tightening negative gearing to one property risks thinning the rental market unless accompanied by social housing and stronger tenant safeguards. If done thoughtfully, the 300,000\u2011dwelling target could rejuvenate our cities without sacrificing the cultural and community fabric I love.",
+      "community": "Leading Lifestyles",
+      "progressiveness": "more_traditional",
+      "spending_level": "moderate but indulges in finer things"
+    },
+    {
+      "agent_id": "208-108c4a25",
+      "round": 1,
+      "response": "I live in Melbourne and as someone quietly saving for a first home, the $50,000 grant could genuinely make a big difference for our family\u2019s ability to get into the market. I\u2019m cautiously supportive of rezoning and increased apartment approvals to ease supply, but I worry about neighbourhood character, whether local infrastructure, public transport and green spaces will keep up, and the long\u2011term liveability for kids. Funding it with a land tax on very expensive investment properties and limiting negative gearing seems fair \u2014 it targets big investors rather than ordinary savers \u2014 so overall I\u2019m cautiously optimistic but want strong guarantees on infrastructure and community services.",
+      "community": "Metrotechs",
+      "progressiveness": "more_progressive",
+      "spending_level": "moderate \u2014 not easily seduced by brands"
+    },
+    {
+      "agent_id": "303-e0df0051",
+      "round": 1,
+      "response": "As a Queensland family focused on building wealth, I welcome faster rezoning and the 300,000\u2011dwelling push \u2014 more supply and new, smart-enabled apartments near inner cities create clear buying opportunities. The $50,000 grant is a terrific boost for first\u2011home buyers I know, but the new 2% land tax on >$2m properties and the one\u2011property negative gearing cap mean I'll rebalance my portfolio toward one high\u2011quality investment (or housing-focused REITs/off\u2011the\u2011plan smart apartments) rather than holding multiple high\u2011value freeholds. I'm optimistic and will be watching approvals and pre\u2011sales closely so I can move quickly where the numbers stack up.",
+      "community": "Aspirationals",
+      "progressiveness": "moderate",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "407-f1c43a4c",
+      "round": 1,
+      "response": "I\u2019m not keen on rezoning single\u2011dwelling suburbs and shoving 40% more apartments into inner\u2011city pockets \u2014 it\u2019ll wreck neighbourhood character, strain schools, parks and parking, and could bring more antisocial behaviour if they don't manage it properly. The $50,000 deposit grant is a decent nod to first home buyers and taxing mega investment land seems fair, but cutting negative gearing to one property risks reducing rental stock and pushing rents up unless landlords are properly incentivised. If Canberra's serious about affordability they should concentrate new builds around transport hubs, protect established family suburbs, and fund the extra infrastructure and policing that higher density brings.",
+      "community": "Hearth and Home",
+      "progressiveness": "more_traditional",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "502-5d83ac78",
+      "round": 1,
+      "response": "I\u2019m glad they\u2019re finally trying to make homeownership actually possible for first-timers \u2014 a $50,000 grant would be a game-changer for people like me saving on a modest income. That said, rezoning single\u2011dwelling suburbs and a 40% jump in inner\u2011city apartments worries me for neighbourhood character, green space, schools and public transport unless councils plan proper infrastructure. Funding it with a 2% land tax on >$2M investment properties and limiting negative gearing seems fair, but the government needs strong design, sustainability and local infrastructure rules so higher density actually improves liveability.",
+      "community": "Doing Fine",
+      "progressiveness": "more_traditional \u2014 conservative despite youth",
+      "spending_level": "light"
+    },
+    {
+      "agent_id": "602-4bfb7d45",
+      "round": 1,
+      "response": "I\u2019m a single mum renting in outer-west Sydney on about $64k \u2014 this sounds like the government carving up suburbs for developers while families like mine get left behind. The $50k grant looks good on paper but I\u2019d bet it just pushes prices up or ends up in the hands of speculators, and that 2% land tax on big investors will just get passed down to renters. Limiting negative gearing might be sensible, but rezoning for dense inner\u2011city towers won\u2019t help me find an affordable, decent neighbourhood any time soon.",
+      "community": "Fair Go",
+      "progressiveness": "more_traditional",
+      "spending_level": "very light \u2014 bargain hunter"
+    },
+    {
+      "agent_id": "602-96664317",
+      "round": 1,
+      "response": "Yeah right \u2014 another Canberra band\u2011aid. Rezoning single\u2011dwelling streets and shoving 40% more inner\u2011city apartments into our suburbs will wreck neighbourhoods, clog roads and schools, and make life harder for families like mine out in outer Sydney/Bris. The $50,000 grant sounds nice, but funded by a 2% land tax on big investors? Landlords will just pass that on as higher rents, and limiting negative gearing will hurt small mum\u2011and\u2011dad investors who actually provide rentals. I don\u2019t trust the government or the developers to deliver 300,000 decent homes in five years \u2014 feels like favours for big builders, not real help for working families.",
+      "community": "Fair Go",
+      "progressiveness": "more_traditional",
+      "spending_level": "very light \u2014 bargain hunter"
+    },
+    {
+      "agent_id": "605-2b511616",
+      "round": 1,
+      "response": "Sweet as \u2014 that $50,000 deposit grant could actually get me outta the rental treadmill and into a place near the pubs and mates. Taxing big investment land 2% and capping negative gearing to one property sounds fair \u2014 make the wealthy landlords chip in so regular folks can buy. I'm a bit wary of a 40% jump in inner\u2011city apartments changing the vibe of Sydney/Melbourne/Brissie, but if 300,000 new homes means cheaper rent and more chances to buy, I'm all for it.",
+      "community": "Fair Go",
+      "progressiveness": "more_progressive \u2014 most socially progressive in Fair Go",
+      "spending_level": "light"
+    },
+    {
+      "agent_id": "304-ff9b110e",
+      "round": 1,
+      "response": "I welcome anything that helps first\u2011home buyers get a foothold \u2014 the $50,000 grant funded by a 2% levy on very large investment properties and tighter negative gearing seems a fair way to share the burden. That said, rezoning single\u2011dwelling land and a 40% jump in inner\u2011city apartments risks losing neighbourhood character and won\u2019t work unless matched by real investment in transport, schools, health services and green space. Roll this out carefully with strong local planning and community consultation so we get more homes without undermining liveability.",
+      "community": "Aspirationals",
+      "progressiveness": "more_progressive",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "103-325cfc7d",
+      "round": 1,
+      "response": "I welcome anything that tackles supply and trims tax breaks for wealthy investors \u2014 a $50,000 first\u2011home deposit grant funded by a 2% land tax on >$2M investment land and limits on negative gearing could finally help younger people get a foothold. But rezoning single\u2011dwelling suburbs and a 40% rise in inner\u2011city towers must be paired with strong social\u2011housing targets, tenant protections, inclusionary zoning, and binding green and public\u2011transport infrastructure upgrades so we don\u2019t just replace houses with unaffordable concrete blocks. Above all, meaningful community consultation and measures to prevent displacement and developer profiteering are essential.",
+      "community": "Leading Lifestyles",
+      "progressiveness": "most_progressive",
+      "spending_level": "Big Spender"
+    },
+    {
+      "agent_id": "104-079b5b67",
+      "round": 1,
+      "response": "I\u2019m glad they\u2019re trying to get more young families into the market \u2014 a $50,000 deposit grant could really help our adult kids or friends buy their first place. But as someone who\u2019s worked hard to buy our Sydney home and juggles a mortgage and family, rezoning single\u2011dwelling streets and a 40% jump in inner\u2011city apartments raises real worries about neighbourhood character, parking, schools and whether infrastructure will keep up. I\u2019m also wary that a 2% land tax on high\u2011value investment properties and tightening negative gearing could dent investor confidence and actually reduce supply unless the package comes with firm guarantees on services and protections for existing homeowners.",
+      "community": "Leading Lifestyles",
+      "progressiveness": "moderate",
+      "spending_level": "Big Spender"
+    },
+    {
+      "agent_id": "105-d9434c0b",
+      "round": 1,
+      "response": "As a Melbourne homeowner with a family, I\u2019m really worried rezoning single\u2011dwelling streets and pushing a 40% rise in inner\u2011city apartments will change neighbourhood character, strain schools/transport and raise my concerns about safety. I want first home buyers to get a leg up \u2014 that $50,000 grant could help \u2014 but funding it with a 2% land tax and limiting negative gearing will hit ordinary investors and could erode our property values and retirement nest eggs. I\u2019m sceptical the government can deliver 300,000 quality homes in five years and want strong local consultation, guaranteed infrastructure and extra policing before these changes proceed.",
+      "community": "Leading Lifestyles",
+      "progressiveness": "more_traditional",
+      "spending_level": "Big Spender"
+    },
+    {
+      "agent_id": "113-f644e523",
+      "round": 1,
+      "response": "I welcome any serious attempt to lift supply and give first\u2011home buyers a real chance \u2014 the $50,000 grant and a 2% land tax on properties over $2 million feel like a fair redistribution to fund it. However rezoning single\u2011dwelling suburbs and a 40% surge in inner\u2011city approvals must be matched by big investments in public transport, parks, schools and local cultural amenities, or we\u2019ll simply trade house prices for overcrowded, character\u2011less precincts. Limiting negative gearing makes sense to curb speculation, but the policy should also incentivise build\u2011to\u2011rent and genuinely affordable housing so retirees and young families alike can enjoy vibrant, liveable neighbourhoods.",
+      "community": "Leading Lifestyles",
+      "progressiveness": "more_traditional",
+      "spending_level": "moderate but indulges in finer things"
+    },
+    {
+      "agent_id": "107-4c5c915f",
+      "round": 1,
+      "response": "I\u2019m broadly pleased \u2014 rezoning and a big push for apartments could finally give younger friends and families a shot at getting into Sydney/Melbourne without being locked out forever. The $50,000 deposit grant funded by a 2% land tax on very high\u2011value investment properties and tighter negative gearing feels fair and progressive, though I hope new developments prioritise good design, green space and transport so our inner\u2011city villages stay liveable. If done well, more homes will bring vibrant streets, thriving cafes, theatres and a more diverse community we can all enjoy.",
+      "community": "Leading Lifestyles",
+      "progressiveness": "more_progressive",
+      "spending_level": "Big Spender"
+    },
+    {
+      "agent_id": "303-b2b9dcf0",
+      "round": 1,
+      "response": "As a Brisbane-based, tech-first family earner on about $109k, I\u2019m upbeat \u2014 rezoning and a 300,000\u2011home target plus a $50k deposit grant could finally get younger family members into the market and ease rental pressure. The 2% annual land tax on >$2M investment properties and the negative\u2011gearing cap will make me rethink big trophy buys \u2014 I\u2019ll pivot to regional growth corridors, build\u2011to\u2011rent vehicles or diversified property ETFs and focus on value\u2011adding smart\u2011home upgrades. Overall this feels like a long\u2011term wealth\u2011creation play that opens opportunities for developers, proptech and forward\u2011looking families like ours.",
+      "community": "Aspirationals",
+      "progressiveness": "moderate",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "401-674898b0",
+      "round": 1,
+      "response": "As a long\u2011time homeowner and weekend renovator, I\u2019m worried rezoning single\u2011dwelling suburbs and jamming 40% more apartments into inner\u2011city pockets will wreck neighbourhood character, overload schools and local roads, and dent established property values. I want young families to get a start \u2014 the $50,000 grant sounds useful \u2014 but funding it with a 2% land tax on big investment blocks and capping negative gearing will scare off investors, cut rental supply and likely push rents up. If the goal is 300,000 homes, focus on fast\u2011tracking new builds and infrastructure in growth corridors and incentives for purpose\u2011built rentals, not punitive taxes and blanket changes to family suburbs.",
+      "community": "Hearth and Home",
+      "progressiveness": "more_traditional",
+      "spending_level": "Big Spender on home"
+    },
+    {
+      "agent_id": "209-4752dfec",
+      "round": 1,
+      "response": "This could actually make it possible for me to buy near the city \u2014 that $50k deposit grant would be a real game-changer for someone juggling rent and trying to get into the market. I\u2019m keen on more apartments close to cafes, fashion spots and nightlife, but rezoning needs to deliver quality design, green space and decent transport so our neighbourhood vibe isn\u2019t wrecked. Funding it with a 2% land tax on >$2M investment properties and capping negative gearing feels fair and might finally cool investor bidding.",
+      "community": "Metrotechs",
+      "progressiveness": "more_progressive",
+      "spending_level": "light spender"
+    },
+    {
+      "agent_id": "404-e2b162fb",
+      "round": 1,
+      "response": "Rezon\u00ading single\u2011dwelling land to cram in more units will wreck the character of our suburbs \u2014 we value gardens, trees and quiet streets. I\u2019m all for helping first\u2011home buyers, but funding a $50,000 grant with a new 2% land tax and curbing negative gearing will scare off investors and likely push up rents instead of fixing affordability. If they really want 300,000 new homes, do it sensibly with proper roads, schools and services, not by bulldozing our neighbourhoods for inner\u2011city towers.",
+      "community": "Hearth and Home",
+      "progressiveness": "most_traditional",
+      "spending_level": "careful"
+    },
+    {
+      "agent_id": "304-108d41cd",
+      "round": 1,
+      "response": "As someone living in Melbourne, I welcome the ambition to deliver 300,000 homes and the $50,000 deposit grant for first\u2011home buyers \u2014 practical measures that could finally help younger people get a start. But rezoning single\u2011dwelling neighbourhoods and a 40% surge in inner\u2011city high\u2011density approvals risk wrecking local character and will only work if matched by proper infrastructure: public transport, schools, parks and community services. Funding the grant with a 2% land tax on properties over $2m and limiting negative gearing feels fair, provided the government also boosts social housing and safeguards renters so we don\u2019t simply push up rents.",
+      "community": "Aspirationals",
+      "progressiveness": "more_progressive",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "101-4ebd7afd",
+      "round": 1,
+      "response": "I broadly welcome a serious supply push and a $50,000 deposit grant funded by a targeted 2% land tax on luxury investment properties \u2014 using the tax system to make housing fairer is sensible. However, rezoning single\u2011dwelling neighbourhoods and a 40% spike in inner\u2011city apartments must be paired with strict design and sustainability standards, heritage protections and major upgrades to public transport, parks and schools. Hitting 300,000 new dwellings is the right scale, but only if developments are high\u2011quality, climate\u2011resilient and genuinely create liveable communities rather than short\u2011term investor stock.",
+      "community": "Leading Lifestyles",
+      "progressiveness": "more_progressive",
+      "spending_level": "Big Spender"
+    },
+    {
+      "agent_id": "407-e1a3915c",
+      "round": 1,
+      "response": "Look, I want young Aussies to get a fair go, but tearing up single\u2011dwelling zoning and slamming 40% more high\u2011rises into our inner suburbs feels rushed and will gut the neighbourhood character I\u2019ve worked hard on. Packing in towers, adding a 2% land tax on big investment blocks and capping negative gearing will scare off investors, risk higher rents and overload local services and infrastructure. If they really want affordability, target grants around transport hubs, properly fund roads, schools and policing, and protect established streets \u2014 don\u2019t just bulldoze suburbs for a headline.",
+      "community": "Hearth and Home",
+      "progressiveness": "more_traditional",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "404-06512e4a",
+      "round": 1,
+      "response": "I\u2019m not convinced \u2014 rezoning single\u2011dwelling streets and cramming a 40% jump in inner\u2011city apartments will wreck the character of our suburbs and heap more pressure on roads and services. Helping first home buyers is fine, but funding a $50,000 grant with a new 2% land tax and tighter negative gearing will punish small investors and retired folks who rely on rental income. Building 300,000 homes sounds good in theory, but unless you sort out planning red tape, local infrastructure and sensible, localised decisions, it won\u2019t make housing properly affordable for ordinary families.",
+      "community": "Hearth and Home",
+      "progressiveness": "most_traditional",
+      "spending_level": "careful"
+    },
+    {
+      "agent_id": "405-4b60a1a5",
+      "round": 1,
+      "response": "I\u2019m paying off a mortgage out in the suburbs and this rezoning and big boost in inner\u2011city apartments worries me \u2014 more density could bring crime and change the neighbourhoods where my kids play. The $50,000 grant is a nice idea for first\u2011home buyers, but funding it with a 2% land tax and capping negative gearing might push up rents or hit property values, which makes me nervous about my family\u2019s financial security. If they\u2019re serious about 300,000 new homes, they need to fund extra local policing, schools and transport so our suburbs stay safe and livable.",
+      "community": "Hearth and Home",
+      "progressiveness": "more_traditional",
+      "spending_level": "careful \u2014 love bargains"
+    },
+    {
+      "agent_id": "401-5f9b92f0",
+      "round": 1,
+      "response": "I\u2019m glad they\u2019re trying to boost supply and that a $50,000 deposit grant will help young families get a foot in the door, but rezoning single\u2011dwelling land and a 40% surge in inner\u2011city apartments risks wrecking neighbourhood character unless it\u2019s matched with proper schools, transport and parks. The new 2% land tax and capping negative gearing will bite mum\u2011and\u2011dad investors and could reduce rental supply or push up rents \u2014 if they\u2019re serious they should grandfather existing small landlords and target big portfolios instead. If we\u2019re going to hit 300,000 homes, do sensible densification along transport corridors and growth areas, not by shoehorning towers into established suburbs.",
+      "community": "Hearth and Home",
+      "progressiveness": "more_traditional",
+      "spending_level": "Big Spender on home"
+    },
+    {
+      "agent_id": "407-34e15b32",
+      "round": 1,
+      "response": "Not keen \u2014 I\u2019ve spent years making my home and neighbourhood look good and rezoning single\u2011dwelling streets for a 40% flood of inner\u2011city apartments will wreck local character, add traffic and strain schools, services and parking. A $50,000 grant for first\u2011home buyers sounds generous, but funding it with a 2% land tax on big investment properties and curbing negative gearing will almost certainly push up rents and scare off investors, leaving renters worse off. If they\u2019re serious about affordability, build new housing around transport hubs with proper infrastructure and protect family suburbs from wholesale high\u2011rise bulldozing.",
+      "community": "Hearth and Home",
+      "progressiveness": "more_traditional",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "407-719c5563",
+      "round": 1,
+      "response": "I want young Aussies to get a go, but rezoning single\u2011dwelling blocks and forcing a 40% jump in inner\u2011city apartments will wreck the character of established suburbs and heap pressure on parking, schools and policing if they don\u2019t fund the services. The $50,000 grant sounds helpful, but paying for it with a 2% land tax on properties over $2M and tightening negative gearing will scare off investors, cut rental supply and risk higher rents. If Canberra is serious about affordability, build the right homes in the right places with proper infrastructure and local consultation instead of cramming towers into our neighbourhoods.",
+      "community": "Hearth and Home",
+      "progressiveness": "more_traditional",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "402-0665fe0d",
+      "round": 1,
+      "response": "If the $50,000 deposit grant actually gets me and the missus into a family-sized place sooner, I\u2019m all for it \u2014 that would make a real difference for people like us juggling a mortgage and kids. But rezoning single\u2011dwelling suburbs and cramming inner\u2011city apartments won\u2019t help families in suburban QLD who need 3\u20134 bedroom homes, and 300,000 homes over five years won\u2019t fix things overnight. Funding it with a 2% land tax on very expensive investment properties and limiting negative gearing sounds fair in principle, so long as it doesn\u2019t push rents up or mess with the local rental supply.",
+      "community": "Hearth and Home",
+      "progressiveness": "more_traditional",
+      "spending_level": "careful"
+    },
+    {
+      "agent_id": "203-83ca53ab",
+      "round": 1,
+      "response": "Finally\u2014some boldness. Rezoning and a 40% lift in inner\u2011city approvals is the kind of supply\u2011side move we need to curb absurd price pressures and reduce sprawl and transport emissions, but it must be paired with real investment in PT, parks and heritage safeguards so we don\u2019t simply trade one crisis for another. The $50k deposit grant funded by a 2% land tax on >$2m investment parcels and a cap on negative gearing feels like a fair, progressive rebalancing of tax concessions, though it should be accompanied by incentives for build\u2011to\u2011rent and immediate protections for renters so supply doesn\u2019t tighten. Hitting 300,000 dwellings is welcome only if strong social\u2011housing quotas, minimum sustainability standards and robust design/community consultation are mandated to avoid a flood of shoebox towers.",
+      "community": "Metrotechs",
+      "progressiveness": "most_progressive",
+      "spending_level": "moderate-high"
+    },
+    {
+      "agent_id": "601-4467028a",
+      "round": 1,
+      "response": "Can\u2019t say I like Canberra deciding to cram inner\u2011city suburbs with apartments \u2014 that sort of rezoning wrecks neighbourhood character and puts extra strain on roads and services. Helping young people into homes is fine, but funding it with a 2% land tax and cutting negative gearing will probably scare off investors and push rents up. A target of 300,000 homes in five years sounds unrealistic and just another big shake\u2011up we don\u2019t need.",
+      "community": "Fair Go",
+      "progressiveness": "more_traditional",
+      "spending_level": "light"
+    },
+    {
+      "agent_id": "605-a75e1aeb",
+      "round": 1,
+      "response": "Good on \u2019em \u2014 that $50,000 deposit grant would finally let someone on my wages actually think about getting a foot in the door instead of living on takeaways and pokies. Pinching the big landlords with a 2% land tax and limiting negative gearing sounds fair \u2014 tax the wealthy, help first-timers. Just hope they don\u2019t wreck the feel of neighbourhoods with that 40% inner\u2011city apartment rush and that coastal/regional areas aren\u2019t left out.",
+      "community": "Fair Go",
+      "progressiveness": "more_progressive \u2014 most socially progressive in Fair Go",
+      "spending_level": "light"
+    },
+    {
+      "agent_id": "304-fe9cfe3f",
+      "round": 1,
+      "response": "As someone living in Melbourne, I welcome anything that helps younger people get a foothold on the property ladder \u2014 the $50,000 deposit grant paid for by a 2% land tax on very high\u2011value investment properties feels fair. I\u2019m cautious, though: rezoning single\u2011dwelling suburbs and a 40% surge in inner\u2011city apartments must be paired with proper planning, public transport upgrades, green space and protections for local amenity. Limiting negative gearing and targeting revenue at expensive investment holdings is sensible, but I want firm guarantees that the 300,000 new homes will include genuine social and mid\u2011priced housing, not just more investor\u2011grade towers.",
+      "community": "Aspirationals",
+      "progressiveness": "more_progressive",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "303-0f210391",
+      "round": 1,
+      "response": "As a Queensland family focused on building wealth, I\u2019m optimistic \u2014 rezoning and a 300,000\u2011dwelling push plus the $50,000 deposit grant should finally help younger buyers and ease price pressure. The 2% land tax and negative\u2011gearing cap will make me rebalance my portfolio; I\u2019ll explore buying into the increased inner\u2011city apartment supply early and add proptech/smart\u2011home upgrades to lift rental yield and value.",
+      "community": "Aspirationals",
+      "progressiveness": "moderate",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "602-180fd1d2",
+      "round": 1,
+      "response": "As a renting single parent out in outer\u2011Sydney on about $64k a year, I want houses to be affordable but this reads like another grab for developers and a photo op for Canberra. That $50,000 \u201cgrant\u201d will just get baked into higher prices, the 2% land tax on fancy investment blocks will be passed on to renters, and cramming 40% more apartments into inner suburbs will wreck streets and traffic. Limiting negative gearing sounds sensible on paper, but I don\u2019t trust them \u2014 loopholes will appear and ordinary families will end up footing the bill.",
+      "community": "Fair Go",
+      "progressiveness": "more_traditional",
+      "spending_level": "very light \u2014 bargain hunter"
+    },
+    {
+      "agent_id": "304-99e4b8d4",
+      "round": 1,
+      "response": "I\u2019m cautiously optimistic \u2014 anything that helps first-home buyers and boosts supply in our tight Melbourne/Brisbane markets is welcome, and a $50,000 deposit grant could genuinely get more younger families into homes. That said, rezoning and a 40% jump in apartment approvals must be matched with real investment in public transport, schools and green space so inner\u2011city neighbourhoods don\u2019t lose their liveability. Funding it with a 2% land tax on very high\u2011value investment properties and tightening negative gearing seems fair, but the government should also protect renters and phase changes to avoid a sudden drop in rental stock.",
+      "community": "Aspirationals",
+      "progressiveness": "more_progressive",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "405-9e816e6e",
+      "round": 1,
+      "response": "I want housing to be affordable for my kids, but as a mortgage\u2011paying parent out in the suburbs I\u2019m worried rezoning and a big push for inner\u2011city apartments could change neighbourhood safety and strain local services. The $50,000 grant sounds helpful for first\u2011home buyers (my adult children could use that), and taxing very large investment properties seems fair \u2014 but I worry landlords will just pass that 2% on to renters. Limiting negative gearing might cut investor supply and push rents up, so I hope the government prioritises safe, well\u2011serviced locations and extra policing and schools as they build.",
+      "community": "Hearth and Home",
+      "progressiveness": "more_traditional",
+      "spending_level": "careful \u2014 love bargains"
+    },
+    {
+      "agent_id": "404-1b8121f1",
+      "round": 1,
+      "response": "Fair go \u2014 this feels like Canberra tinkering that will bulldoze the character of our suburbs by rezoning single\u2011dwelling land and shoving high\u2011rises into inner\u2011city streets. A $50,000 grant for first home buyers sounds lovely, but funding it with a new 2% land tax and tightening negative gearing will scare off investors, cut rental supply and likely push rents higher. If the aim is more homes, build sensible, well\u2011serviced dwellings in growth corridors and regional areas instead of wrecking established family neighbourhoods.",
+      "community": "Hearth and Home",
+      "progressiveness": "most_traditional",
+      "spending_level": "careful"
+    },
+    {
+      "agent_id": "106-83287911",
+      "round": 1,
+      "response": "Good to see a $50k boost for first\u2011home buyers \u2014 Sydney needs younger people able to stay near the city, and more apartments will bring the cafes and nightlife I love. But rezoning leafy single\u2011dwelling streets and a 2% land tax on $2M+ investment properties, plus capping negative gearing, will hit investors hard and could push up rents or trigger sell\u2011offs, changing suburb character and complicating renovation/investment plans. The policy could be great if paired with solid urban design, parking and transport upgrades \u2014 otherwise it\u2019ll feel like density for density\u2019s sake.",
+      "community": "Leading Lifestyles",
+      "progressiveness": "moderate",
+      "spending_level": "Big Spender"
+    },
+    {
+      "agent_id": "104-25b7cbb1",
+      "round": 1,
+      "response": "Good to see something aimed at getting my kids into the market \u2014 that $50K deposit grant could genuinely help a first\u2011home buyer \u2014 but rezoning and a 40% jump in inner\u2011city apartments in Sydney has me worried about traffic, schools and the character of our neighbourhood. Tackling investor tax breaks with a 2% land tax on high\u2011value properties and limiting negative gearing might cool prices (which helps affordability) but could also dent my home equity and affect friends who invest, so I\u2019ll need to review our mortgage and retirement plans. I support measures that expand supply, but they must protect local amenity and be rolled out carefully so busy families like mine don\u2019t lose out.",
+      "community": "Leading Lifestyles",
+      "progressiveness": "moderate",
+      "spending_level": "Big Spender"
+    },
+    {
+      "agent_id": "404-b9192176",
+      "round": 1,
+      "response": "I\u2019m glad the government wants to help first\u2011home buyers, but rezoning away single\u2011dwelling blocks and shoving 40% more high\u2011rises into inner\u2011city suburbs will wreck the neighbourhood character and the backyards we older Australians prize. Funding it with a new 2% land tax on big investment properties and slashing negative gearing will scare off investors, reduce rental supply and likely push up rents \u2014 if you want 300,000 homes, build them sensibly in growth corridors with proper infrastructure, not by bulldozing our suburbs.",
+      "community": "Hearth and Home",
+      "progressiveness": "most_traditional",
+      "spending_level": "careful"
+    },
+    {
+      "agent_id": "606-98e1e95d",
+      "round": 1,
+      "response": "Sounds like Canberra's trying to bulldoze our suburbs \u2014 rezoning single\u2011dweller blocks and slamming 40% more inner\u2011city apartments in will wreck neighbourhood character and shove more strain onto local services. The $50k deposit grant might help some young couples, but funding it with a 2% land tax on $2m+ investment properties and capping negative gearing looks like a hit on investors that\u2019ll just get shifted onto renters or thin out rental options. Promising 300,000 dwellings in five years is classic spin \u2014 I\u2019ll believe it when I see real homes for ordinary people, not just another lot of glossy inner\u2011city towers.",
+      "community": "Fair Go",
+      "progressiveness": "most_traditional",
+      "spending_level": "very light \u2014 resentful of circumstances"
+    },
+    {
+      "agent_id": "603-7beaad7b",
+      "round": 1,
+      "response": "Sounds like more Canberra tinkering that will upset our suburbs \u2014 rezoning single\u2011dwelling lots and packing inner cities with high\u2011rises will change local character and probably bring more noise and security worries. The $50,000 grant will help some young folk, but funding it with a 2% land tax on big investment properties and limiting negative gearing may reduce rental supply or push rents up. A promise of 300,000 new homes in five years looks unrealistic without proper planning and community consultation \u2014 I\u2019d rather they fix wages and planning rules than rush this through.",
+      "community": "Fair Go",
+      "progressiveness": "more_traditional",
+      "spending_level": "light"
+    },
+    {
+      "agent_id": "508-87ab4a69",
+      "round": 1,
+      "response": "Not impressed \u2014 rezoning single\u2011dwelling blocks and cramming a 40% jump in inner\u2011city apartments will ruin neighbourhoods and put more strain on roads and services. The $50,000 handout might help young couples, but funding it with a new 2% land tax on big investment properties and tightening negative gearing will scare off investors and could push up rents in the long run. I own my place outright and don\u2019t like the look of the government tinkering with property markets and our suburbs.",
+      "community": "Doing Fine",
+      "progressiveness": "most_traditional",
+      "spending_level": "very light"
+    },
+    {
+      "agent_id": "504-b316a9b9",
+      "round": 1,
+      "response": "Sounds like they\u2019ve finally twigged that supply matters, but I\u2019m sceptical they\u2019ll actually deliver 300,000 good-quality homes without turning inner-city suburbs into cramped towers \u2014 that\u2019ll hurt livability. The $50,000 deposit grant is a real help for first\u2011home buyers, but funding it with a 2% land tax on big investment properties and capping negative gearing could reduce rental supply and push up rents for everyone. As someone who values space for a serious home\u2011theatre and AV kit, I\u2019d rather see targeted, quality infill and better infrastructure than blanket rezoning and top\u2011down fixes.",
+      "community": "Doing Fine",
+      "progressiveness": "moderate",
+      "spending_level": "moderate \u2014 prioritises home tech"
+    },
+    {
+      "agent_id": "603-de3c113e",
+      "round": 1,
+      "response": "I\u2019m not keen on rezoning single\u2011dwelling streets and packing our cities with high\u2011rise apartments \u2014 that kind of rapid change will alter neighbourhood character and likely put more pressure on local services and community safety. The $50,000 grant might help young people get a foot in the door, but funding it with a 2% land tax on big investment properties and capping negative gearing could scare off investors and shrink rental supply, which would push rents up. If the government really wants 300,000 more homes, do it with sensible planning and better infrastructure, and include regional areas instead of just cramming inner suburbs.",
+      "community": "Fair Go",
+      "progressiveness": "more_traditional",
+      "spending_level": "light"
+    },
+    {
+      "agent_id": "207-72e1d455",
+      "round": 1,
+      "response": "As a long\u2011time Melbourne homeowner and tech professional, I welcome bold moves to boost inner\u2011city supply \u2014 denser housing near public transport cuts emissions and helps younger people get a start. Funding a $50k deposit grant by taxing very large investment holdings and capping negative gearing looks fair and progressive, though we must watch for any short\u2011term squeeze on rental supply. The government should tie approvals to strong environmental, infrastructure and design standards and leverage smart\u2011building tech so we add homes without wrecking liveability.",
+      "community": "Metrotechs",
+      "progressiveness": "more_progressive",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "304-a1ef77bc",
+      "round": 1,
+      "response": "As someone living in Melbourne, I welcome anything that helps first\u2011home buyers \u2014 a $50,000 grant funded by a 2% land tax on very large investment properties feels fair and progressive. However, rezoning single\u2011dwelling suburbs and a 40% jump in inner\u2011city apartment approvals must be matched with real investment in public transport, schools, parks and protections for renters and local character to avoid displacement. Limiting negative gearing to one investment property per household could cool speculation, but the 300,000\u2011dwelling target is ambitious and will only help if delivery is well planned and genuinely affordable.",
+      "community": "Aspirationals",
+      "progressiveness": "more_progressive",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "407-4e1a8642",
+      "round": 1,
+      "response": "I want young people to get a go, but rezoning single\u2011dwelling suburbs and slamming through a 40% boost in inner\u2011city apartments for Sydney, Melbourne and Brisbane risks wrecking neighbourhood character, parking and local amenity \u2014 and could invite more crime and antisocial behaviour if infrastructure and policing don\u2019t keep pace. The $50,000 deposit grant sounds generous, but funding it with a 2% land tax on properties over $2 million and capping negative gearing will likely scare off investors, cut rental supply and push rents up. If the government\u2019s serious about 300,000 homes in five years, do it properly: upgrade roads, schools, public transport and local services first, not just cram in more units.",
+      "community": "Hearth and Home",
+      "progressiveness": "more_traditional",
+      "spending_level": "moderate"
+    },
+    {
+      "agent_id": "508-5a8afeb3",
+      "round": 1,
+      "response": "Not surprised the government's at it again \u2014 rezoning single\u2011dwelling areas and shoving high\u2011density apartments into our inner suburbs will wreck neighbourhood character and put extra strain on local services. That $50,000 grant might help young people get in, but funding it with a 2% land tax on big investment properties and gutting negative gearing will punish small, mum\u2011and\u2011dad investors and likely get passed on to renters or cut standards. Aiming for 300,000 new homes in five years sounds like political headline chasing \u2014 I\u2019m on a fixed income and don\u2019t want more taxes or upheaval in our communities for a rushed plan.",
+      "community": "Doing Fine",
+      "progressiveness": "most_traditional",
+      "spending_level": "very light"
+    },
+    {
+      "agent_id": "605-1d1e96d0",
+      "round": 1,
+      "response": "Sweet as \u2014 that $50K deposit grant could actually get my mates off the rental treadmill for once. Rezoning and more inner\u2011city apartments sound handy, though I hope it doesn't turn our beachside suburbs into a concrete jungle or pack out the pubs. Reckon taxing big investors 2% and capping negative gearing is fair if it helps real people get a place.",
+      "community": "Fair Go",
+      "progressiveness": "more_progressive \u2014 most socially progressive in Fair Go",
+      "spending_level": "light"
+    },
+    {
+      "agent_id": "403-6ba0809a",
+      "round": 1,
+      "response": "Helping young people with a $50,000 deposit grant is a good idea, but funding it with a new 2% land tax on big investment properties and capping negative gearing will push up rents and scare off the \u201cmum and dad\u201d investors who supply regional rentals. Rezoning single\u2011dwelling land and cramming 40% more apartments into inner\u2011city suburbs will wreck neighbourhood character and won\u2019t fix housing pressure out here \u2014 we need more homes in the regions with better infrastructure, not social engineering in the CBD. If the government really wants 300,000 new dwellings, back local builders and regional development, keep tax settings stable, and stop meddling with planning that just creates headaches.",
+      "community": "Hearth and Home",
+      "progressiveness": "most_traditional",
+      "spending_level": "moderate"
+    }
+  ]
+}

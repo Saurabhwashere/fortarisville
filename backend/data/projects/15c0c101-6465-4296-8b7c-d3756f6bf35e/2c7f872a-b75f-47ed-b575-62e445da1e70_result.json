@@ -1,0 +1,149 @@
+{
+  "simulation_id": "2c7f872a-b75f-47ed-b575-62e445da1e70",
+  "rounds": [
+    {
+      "round": 0,
+      "world_state": "Seed post injected.",
+      "agent_count": 10,
+      "responses": []
+    }
+  ],
+  "community_breakdown": {
+    "Leading Lifestyles": {
+      "count": 3,
+      "pct": 30.0
+    },
+    "Fair Go": {
+      "count": 3,
+      "pct": 30.0
+    },
+    "Hearth and Home": {
+      "count": 3,
+      "pct": 30.0
+    },
+    "Doing Fine": {
+      "count": 1,
+      "pct": 10.0
+    }
+  },
+  "raw_responses": [
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I cautiously support the 2030 ban \u2014 the $10,000 subsidy and $4 billion for charging are a sensible nudge towards cleaner cars, but only if utes and tradies get clear exemptions and the cash actually builds reliable fast chargers in regional areas. This matters to me because my family needs dependable range for weekend trips and to visit relatives outside the city, and I won\u2019t stomach an expensive, impractical swap that hurts small businesses or leaves rural communities stranded. Without those safeguards and a realistic rollout, I\u2019d oppose it.",
+      "score": 2.781,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. I\u2019m on a tight fixed income out here and the idea of being forced into an EV by 2030 is laughable \u2014 the $10,000 rebate and a promise of chargers won\u2019t help if I can\u2019t afford a new $60k car, can\u2019t charge where I live, or need a reliable ute for work; it feels like another city-first policy that ignores regional reality. If they\u2019re serious about emissions, fix fuel efficiency rules and invest properly in regional infrastructure instead of slamming rural people with a rushed ban.",
+      "score": 1.953,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support the 2030 ban alongside the $10,000 EV subsidy and the $4 billion for regional chargers \u2014 decarbonising transport matters for my grandchildren\u2019s future and for the clean air, travel and regional markets I love. But it must include realistic provisions for utes and trades and make EVs truly affordable for modest-retiree households, with reliable chargers in every rural town, or regional small businesses and communities will be unfairly hurt.",
+      "score": 2.818,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support the policy \u2014 we need decisive climate action and phasing out new petrol/diesel cars by 2030, and the $10,000 subsidy plus $4 billion for chargers actually makes the transition doable for urban buyers like me. It matters because I care about cutting emissions and keeping Australia technologically competitive, but the plan must include fair, funded exemptions or support for regional communities, tradespeople and small businesses so the change isn\u2019t socially regressive.",
+      "score": 2.92,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support the ban \u2014 it pushes Australia into the electric future, and the $10,000 subsidy plus $4 billion for chargers makes EVs a realistic, status-smart choice for professionals like me who value cutting-edge tech and lower running costs. It matters because the plan must also deliver real fast chargers and sensible ute/trade exemptions, or regional small businesses will be left behind.",
+      "score": 2.249,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support it \u2014 cheaper running costs and cleaner air sound good for my kids and our tight budget, and the $10,000 subsidy actually makes an electric car feel like something we could aim for. It matters because petrol eats into our weekly money and reliable chargers on trips up the coast or to family in regional towns are essential, but I'm worried about the upfront cost, renting (hard to get a home charger) and whether tradies and ute owners will be left out.",
+      "score": 3.384,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 getting petrol and diesel passenger cars off the road by 2030, paired with the $10,000 EV subsidy and $4 billion for regional chargers, is the kind of decisive policy we need to cut emissions and make electric vehicles realistic for more Australians. It matters to me because climate change is the defining issue, EVs lower running costs and urban pollution, and I believe technology should be used to lift living standards. That said, the government must sort fair, practical support for regional communities, tradespeople and small businesses (proper ute exemptions, finance help and training) so the transition doesn\u2019t hurt those least able to absorb the change.",
+      "score": 2.822,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support the 2030 ban, but only if the $10,000 subsidy and the $4 billion for regional charging are delivered and sensible exemptions or alternatives are guaranteed for utes and tradespeople. It matters to me because as a busy working parent I want cleaner air, lower running costs and reliable transport for work and family \u2014 but those benefits won\u2019t materialise without proper infrastructure and fair treatment for regional and small-business users.",
+      "score": 2.393,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose this policy. Living out in country Victoria with a shed full of tools and a trusty ute, I know we drive long distances and need reliable, heavy\u2011duty vehicles \u2014 the $4bn for chargers and a $10k rebate won\u2019t fix the real gaps in regional charging, vehicle cost, or suitability for tradespeople. If they're going to force a switch, they should guarantee proper exemptions for utes and real, built\u2011out regional support first, otherwise it\u2019s a rushed change that will hurt country folk.",
+      "score": 2.904,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose this policy. Living out in the country, I\u2019m worried about patchy charging, the higher upfront costs and battery issues, and how tradespeople and utes \u2014 which we actually need here \u2014 will cope; a $10,000 subsidy and promises of chargers don\u2019t fix practicality on the ground. It matters because I rely on a reliable vehicle for errands, helping family and tinkering around the place, and I don\u2019t want to be forced into an expensive, impractical change that wasn\u2019t thought through for regional Australia.",
+      "score": 2.641,
+      "source": "survey"
+    }
+  ],
+  "community_scores": {
+    "Leading Lifestyles": {
+      "mean": 2.56,
+      "std_dev": 0.245,
+      "pct_positive": 0.0,
+      "pct_negative": 50.0,
+      "count": 4
+    },
+    "Fair Go": {
+      "mean": 1.953,
+      "std_dev": 0.0,
+      "pct_positive": 0.0,
+      "pct_negative": 100.0,
+      "count": 1
+    },
+    "Metrotechs": {
+      "mean": 2.871,
+      "std_dev": 0.049,
+      "pct_positive": 0.0,
+      "pct_negative": 0.0,
+      "count": 2
+    },
+    "Doing Fine": {
+      "mean": 3.384,
+      "std_dev": 0.0,
+      "pct_positive": 100.0,
+      "pct_negative": 0.0,
+      "count": 1
+    },
+    "Hearth and Home": {
+      "mean": 2.772,
+      "std_dev": 0.131,
+      "pct_positive": 0.0,
+      "pct_negative": 0.0,
+      "count": 2
+    }
+  },
+  "simulation_mode": "full"
+}

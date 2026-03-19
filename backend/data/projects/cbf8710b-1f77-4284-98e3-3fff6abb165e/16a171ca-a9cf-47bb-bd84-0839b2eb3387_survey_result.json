@@ -1,0 +1,1678 @@
+{
+  "simulation_id": "16a171ca-a9cf-47bb-bd84-0839b2eb3387_survey",
+  "rounds": [
+    {
+      "round": 1,
+      "question": "The following scenario has been presented to you:\n\nAustralia has enacted a law banning children under 16 from using social media, forbidding parental override, and requiring platforms to verify age with government ID under threat of fines up to $50M. Proponents point to youth mental health evidence to justify the measure, while critics cite privacy risks and practical enforcement obstacles.\n\nRespond as yourself \u2014 in your own voice, not as an analyst. Say clearly whether you personally support or oppose this, and why it matters to you. Be direct and specific. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Leading Lifestyles": {
+          "mean": 2.351,
+          "std_dev": 0.332,
+          "pct_positive": 0.0,
+          "pct_negative": 69.2,
+          "count": 13
+        },
+        "Metrotechs": {
+          "mean": 2.128,
+          "std_dev": 0.184,
+          "pct_positive": 0.0,
+          "pct_negative": 100.0,
+          "count": 6
+        },
+        "Aspirationals": {
+          "mean": 2.677,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 2
+        },
+        "Hearth and Home": {
+          "mean": 2.133,
+          "std_dev": 0.388,
+          "pct_positive": 6.2,
+          "pct_negative": 81.2,
+          "count": 16
+        },
+        "Doing Fine": {
+          "mean": 2.382,
+          "std_dev": 0.284,
+          "pct_positive": 0.0,
+          "pct_negative": 66.7,
+          "count": 6
+        },
+        "Fair Go": {
+          "mean": 2.127,
+          "std_dev": 0.359,
+          "pct_positive": 0.0,
+          "pct_negative": 85.7,
+          "count": 7
+        }
+      },
+      "world_state": "Survey round 1 of 4 complete."
+    },
+    {
+      "round": 2,
+      "question": "Still thinking about that scenario \u2014 focus on this specific aspect:\n\nprivacy vs public health (data collection and surveillance tradeoffs)\n\nDoes this make you more supportive or more opposed? Speak plainly, in your own voice. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Leading Lifestyles": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 13
+        },
+        "Metrotechs": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 6
+        },
+        "Aspirationals": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 2
+        },
+        "Hearth and Home": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 16
+        },
+        "Doing Fine": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 6
+        },
+        "Fair Go": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 7
+        }
+      },
+      "world_state": "Survey round 2 of 4 complete."
+    },
+    {
+      "round": 3,
+      "question": "Still thinking about that scenario \u2014 focus on this specific aspect:\n\nenforceability vs coverage (ability to technically enforce law across platforms and borders)\n\nDoes this make you more supportive or more opposed? Speak plainly, in your own voice. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Leading Lifestyles": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 13
+        },
+        "Metrotechs": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 6
+        },
+        "Aspirationals": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 2
+        },
+        "Hearth and Home": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 16
+        },
+        "Doing Fine": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 6
+        },
+        "Fair Go": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 7
+        }
+      },
+      "world_state": "Survey round 3 of 4 complete."
+    },
+    {
+      "round": 4,
+      "question": "Still thinking about that scenario \u2014 focus on this specific aspect:\n\ncost to platforms vs regulatory stringency (compliance costs and market impact)\n\nDoes this make you more supportive or more opposed? Speak plainly, in your own voice. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Leading Lifestyles": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 13
+        },
+        "Metrotechs": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 6
+        },
+        "Aspirationals": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 2
+        },
+        "Hearth and Home": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 16
+        },
+        "Doing Fine": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 6
+        },
+        "Fair Go": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 7
+        }
+      },
+      "world_state": "Survey round 4 of 4 complete."
+    }
+  ],
+  "community_breakdown": {
+    "Leading Lifestyles": {
+      "count": 13,
+      "pct": 26.0
+    },
+    "Metrotechs": {
+      "count": 6,
+      "pct": 12.0
+    },
+    "Aspirationals": {
+      "count": 2,
+      "pct": 4.0
+    },
+    "Hearth and Home": {
+      "count": 16,
+      "pct": 32.0
+    },
+    "Doing Fine": {
+      "count": 6,
+      "pct": 12.0
+    },
+    "Fair Go": {
+      "count": 7,
+      "pct": 14.0
+    }
+  },
+  "raw_responses": [
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose it. As a tech-savvy parent in Sydney I want my kids safe, but a blanket ban with mandatory government ID checks and no parental override is overreach \u2014 it creates huge privacy risks, shuts out kids who need online support, and would hamper the digital skills they need for future success. Practical, targeted platform safety rules and stronger parental controls make more sense than this blunt, punitive approach.",
+      "score": 1.794
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I oppose it \u2014 it\u2019s a heavy\u2011handed, freedom\u2011stripping move that forbids parental choice and forces kids (and their families) to hand over government ID to private platforms, creating major privacy and surveillance risks. As a tech\u2011obsessed, socially progressive young person, I\u2019d much rather see evidence\u2011based supports for youth mental health than blunt bans that\u2019ll just push kids to sketchy, unregulated corners of the web and stifle their social and creative lives.",
+      "score": 2.209
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I oppose this law as written \u2014 protecting kids online is important, but a blanket ban with no parental override and mandatory government ID checks is overreach. As a tech-first parent focused on building my family's future, I want safer, education-driven solutions and better safety tech rather than privacy-invasive, impractical rules that hamper digital skills and parental choice.",
+      "score": 2.677
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support the law banning under\u201116s from social media \u2014 as a parent worried about keeping my kids safe from predators, bullying and the mental\u2011health damage, I\u2019d rather they be offline until they\u2019re older. It matters because I don\u2019t have the time or energy to police their online life while juggling work and mortgage repayments, even though I\u2019m uneasy about the privacy and practicality of government ID checks.",
+      "score": 2.901
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose it \u2014 it\u2019s heavy\u2011handed government overreach that strips parents of choice, forces kids into a privacy\u2011destroying ID system, and threatens platforms with punitive $50M fines for trying to do their job. As someone who cares about home tech, kids\u2019 digital literacy and personal privacy, this feels like the wrong, impractical fix for youth mental\u2011health concerns and risks far worse surveillance and exclusion.",
+      "score": 2.465
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose this law \u2014 it\u2019s heavy\u2011handed government overreach that strips parents of responsibility and forces people to hand over sensitive ID to companies and the state. Kids\u2019 mental health matters, but this one-size-fits-all approach creates huge privacy risks and practical problems, and the fines will just get passed down to everyday folks like me. This matters because I don\u2019t trust bureaucrats or big tech with more power, and families, not ministers, should decide what\u2019s best for their kids.",
+      "score": 2.883
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose it \u2014 it\u2019s a heavy\u2011handed, privacy\u2011wrecking overreach that strips parents of responsibility and forces kids to hand over government ID to commercial platforms. Tackling youth mental health is vital, but blanket bans and mandatory ID checks are impractical and unsafe; we should be investing in education, better platform safety and parental controls instead. This matters to me as a parent and Sydney local \u2014 I want my kids safe online without handing their most sensitive data to every app or letting government policy micromanage family decisions.",
+      "score": 2.346
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose it. Protecting kids\u2019 mental health is crucial, but a blanket ban with mandatory government ID checks and no parental override is overreaching, privacy-invasive and practically unworkable \u2014 it\u2019ll push kids into unregulated spaces and create discrimination risks. As a tech-savvy parent in Sydney, I want evidence-based, practical protections that respect family autonomy and civil liberties, not heavy-handed one-size-fits-all laws.",
+      "score": 1.887
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose it \u2014 it\u2019s a heavy-handed overreach that strips parents of responsibility, creates massive privacy and surveillance risks by forcing government ID checks, and will just drive kids to riskier, unregulated corners of the internet. As someone who values social connection and personal freedom (and cares about the young people in my life), this feels like a blunt instrument that won\u2019t fix youth mental health and will create new problems.",
+      "score": 2.147
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it \u2014 it\u2019s heavy\u2011handed government overreach that takes away parents\u2019 responsibility and forces invasive ID checks on ordinary families. The huge fines and practical enforcement will hit rural folks hard and won\u2019t magically fix kids\u2019 mental health; we need commonsense supports and parental control, not a blunt, privacy\u2011eroding ban.",
+      "score": 2.059
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose this law as written. I want kids kept safe, but an outright ban that forbids parents from deciding, forces government ID checks and threatens platforms with $50 million fines is an overreach that invades privacy and hands too much power to bureaucrats. It matters to me because I trust parents and common sense more than heavy-handed government meddling, and the grandkids will just find ways around rigid rules.",
+      "score": 1.775
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose this law. Protecting kids online matters, but forcing government ID checks, banning parental override and handing platforms huge fines is an overreach that risks privacy and hands more power to both government and big tech \u2014 it\u2019s impractical and treats families like they can\u2019t be trusted. This matters to me as someone who values family responsibility and worries about unnecessary government intrusion into everyday life in our community.",
+      "score": 2.18
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose this law. I appreciate the aim of protecting kids, but forcing government ID checks, outlawing parental choice and slapping platforms with huge fines is unnecessary government overreach, a privacy risk and simply impractical for many families in our regional towns. It matters to me because I want children kept safe without handing the state or corporations more power over family decisions or leaving poorer kids cut off.",
+      "score": 1.834
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose it. Protecting young people\u2019s mental health is vital, but a broad ban with mandatory government ID verification and no parental override trades away privacy, equity and civil liberties for a policy that\u2019s likely unworkable and punitive to already vulnerable kids. This matters to me because I care about both social justice and evidence-based solutions \u2014 we should fund education, safer design and targeted supports, not blunt authoritarian fixes.",
+      "score": 1.866
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose it. This is a heavy\u2011handed overreach that trades genuine care for kids\u2019 mental health for mass surveillance \u2014 forcing government ID checks and removing parental discretion creates privacy harms, will disproportionately hurt vulnerable families, and is unlikely to be effective. We should be funding evidence\u2011based safety\u2011by\u2011design, digital literacy and mental\u2011health supports instead.",
+      "score": 2.376
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose this law. I want my kids safe, but forcing government ID checks, banning parental override and handing platforms massive fines is overreach \u2014 it creates privacy risks, heaps pointless red tape on families like mine and won't actually solve the real mental\u2011health issues. As a parent with a mortgage and a big household, I want practical support and education, not blunt, unworkable rules that make life harder.",
+      "score": 1.956
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I oppose it. Protecting kids is critical, but forcing government ID age checks, banning parental override and threatening $50M fines is heavy-handed, creates huge privacy and equity risks, and will just drive platforms to blunt over-blocking that hurts marginalised young people. As someone who lives online, values civil liberties and cares about social justice, this matters because it sets a dangerous precedent \u2014 we should fund mental health services, digital literacy and safer product design instead.",
+      "score": 1.889
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it \u2014 it\u2019s government overreach that strips parents of responsibility and forces unnecessary ID checks that risk privacy, especially for people out in the bush. I don\u2019t want more red tape and big fines piled on platforms when families should be making these calls at home.",
+      "score": 2.216
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Taking parenting power away with a blanket ban, forcing government ID checks that put our kids\u2019 privacy at risk, and creating massive enforcement headaches feels like the wrong fix \u2014 I\u2019d rather have practical tools and support to manage screen time. As a busy parent juggling a mortgage and a big household, this matters because I want to protect my kids without handing the government my family\u2019s personal data.",
+      "score": 1.818
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. I want kids kept safe online as much as anyone, but forcing government ID checks, banning parents from deciding for their own children and slapping platforms with $50M fines is government overreach that invades privacy, hurts poorer families who can\u2019t easily get IDs, and won\u2019t realistically stop kids sneaking on to apps. This matters to me because I value family and common-sense protection, not heavy-handed laws that punish people and threaten personal privacy.",
+      "score": 1.655
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Protecting kids online is important, but stripping parents of the final say and forcing government ID checks is heavy\u2011handed \u2014 it hands too much power to bureaucrats, risks privacy and creates a mess for ordinary families. As a grandparent and proud home-owner in regional Australia, I want parents, not distant officials, deciding what's best for our children.",
+      "score": 2.015
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose it. Forcing government ID checks with up to $50M fines and banning parental override is a gross overreach that wrecks privacy for kids and families, creates huge practical enforcement problems for platforms, and hands more power to the state when parents should decide what's right for their children. As a home-tech lover who values personal freedom and secure gadgets, I don't want our family\u2019s biometric/ID data shoved into another registry just to use a phone app.",
+      "score": 1.934
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. It\u2019s heavy-handed government overreach that strips parents of responsibility, creates huge privacy risks by forcing government ID checks, and will just drive kids into unregulated workarounds rather than fixing the real mental\u2011health issues. This matters to me as a parent who values family decision\u2011making and sensible, practical solutions that don\u2019t sacrifice privacy.",
+      "score": 1.811
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose this law. Protecting kids\u2019 mental health matters to me, but forcing government ID checks, banning parental discretion and imposing draconian fines is a blunt, privacy-invasive, and inequitable response that will harm marginalised families and entrench surveillance rather than solve underlying problems; we should regulate addictive algorithms, fund mental-health supports and digital literacy instead.",
+      "score": 2.457
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose this law as written. I agree kids need protecting from harmful online stuff, but stripping parents of their say and forcing government ID checks with huge fines is heavy\u2011handed, impractical and an invasion of privacy \u2014 the sort of government overreach I don\u2019t trust. It matters to me because I believe families, not bureaucrats, should have responsibility for children and I\u2019m wary of solutions that trade liberty for a false sense of safety.",
+      "score": 2.545
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose this law. As a parent who values family security and privacy, I won't hand over my family's ID to big tech and the government, and I reject a measure that forbids parental override \u2014 we should decide when our kids use social media. It's heavy\u2011handed, impractical to enforce, and will hamper my children's ability to learn digital skills and stay connected responsibly.",
+      "score": 2.614
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose this law \u2014 forcing government-ID verification with $50M fines is an overreach that creates surveillance, strips parental judgement, and will disproportionately push marginalised kids offline rather than help them. If we care about youth mental health we should fund services, demand safety-by-design from platforms and teach digital literacy, not build a blunt ID regime that sacrifices privacy and inclusion.",
+      "score": 2.975
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I oppose it \u2014 a blanket ban with mandatory government ID checks is overreach that strips parents of the ability to manage our kids\u2019 digital lives and creates serious privacy and practical problems, especially for families in remote WA/NT. As a tech\u2011savvy parent who upgrades devices and wants my kids to learn digital skills responsibly, I\u2019m worried about ID misuse, identity theft and needlessly cutting them off from useful learning and social tools. It matters because it undermines family autonomy, privacy and the practical steps we take to keep our children future\u2011ready.",
+      "score": 2.677
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose this law. Forcing government ID checks and an absolute ban until 16 is a heavy-handed, privacy-invasive overreach that will drive kids underground, undermine parental judgment, and do little to address the real causes of youth mental ill-health. We should be investing in digital literacy, safer platform design and mental-health supports so young people can participate in civic and cultural life safely, not strip away their rights.",
+      "score": 2.63
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose this law \u2014 protecting kids online is vital, but a blanket under-16 ban with mandatory government ID checks and no parental override is too heavy-handed. As a grandparent and active member of my community it matters because it invades privacy, hands excessive control to government and platforms, and is likely unworkable; I\u2019d prefer evidence-based education, stronger parental controls and age-appropriate design instead.",
+      "score": 2.221
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. I'm on about $40k and renting in Sydney, and I don't trust government or big tech hoarding kids' IDs \u2014 forcing age checks and banning parents from deciding is just more overreach that hits poor families hardest. It won't stop kids sneaking online but will create privacy nightmares and extra headaches for people like me.",
+      "score": 2.059
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support the ban \u2014 as a parent my first priority is keeping my kids safe from predators, cyberbullying and addictive apps that can wreck their mental health. The ID checks and big fines make it more likely to actually protect families, and while I worry about privacy and how it\u2019ll work in practice, I\u2019d rather err on the side of safety. This matters to me because with a mortgage and a busy life I need to know my kids aren\u2019t being put at risk online.",
+      "score": 3.067
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose this law \u2014 I want kids safe online, but taking parental control away and forcing everyone to hand over government ID to tech companies is privacy-invasive, impractical and a blunt overreach. If it matters to me as a parent and home-focused Aussie, we should be giving parents better tools and education to manage screen time and targeting real abuse, not outlawing social media with massive fines.",
+      "score": 2.528
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. I want my kids safe online, but a blanket ban with forced government ID checks and no parental override is overreach \u2014 it creates privacy risks, huge enforcement headaches and takes away parents\u2019 judgement. As someone juggling a mortgage and a busy household, I\u2019d rather see practical tools and education to keep kids safe than more red tape that makes my life harder.",
+      "score": 1.81
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose this law. Protecting kids\u2019 mental health is vital, but mandating government ID checks, banning parental discretion and threatening massive fines is a privacy-invasive, blunt instrument that will entrench surveillance, deepen digital exclusion for marginalised families and prevent young people from learning to use online tools safely. As a progressive who cares about social justice and children\u2019s wellbeing, I want targeted, evidence-based supports\u2014education, stronger platform safety and parental tools\u2014not authoritarian, privacy-destroying shortcuts.",
+      "score": 2.615
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose this law \u2014 it\u2019s a heavy\u2011handed, impractical intrusion that hands kids\u2019 government IDs to global platforms and strips parents of responsibility. I care because I use social media for work and social life in Sydney (cafes, events, travel) and want real solutions for youth mental health \u2014 education, better platform design and parental controls \u2014 not a blunt ID grab that risks privacy and won\u2019t actually fix the problem.",
+      "score": 2.439
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I oppose this law as written. Protecting kids\u2019 mental health matters to me, but an outright ban with mandatory government ID checks, no parental override and $50M fines creates huge privacy and equity problems and will be practically unenforceable \u2014 it will hit disadvantaged families hardest and erode trust in platforms. Regulate harmful design, advertising and age-appropriate defaults instead of heavy-handed ID mandates.",
+      "score": 2.208
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose this law \u2014 I want my kids safe online, but forcing government ID checks, banning parental override and blanket-banning under-16s is heavy-handed and invasive. It hands control to faceless bureaucrats instead of parents, creates privacy risks and practical headaches, and won\u2019t stop kids from finding workarounds while adding stress to already stretched households like mine.",
+      "score": 2.147
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose this law. Protecting kids matters to me, but banning parental override and forcing government ID checks is government overreach that undermines family authority, creates serious privacy risks, and wastes resources \u2014 those heavy fines feel like blunt, punitive taxation. We should support parents and teach good values and online habits, not hand intrusive powers to the state.",
+      "score": 2.033
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I oppose it \u2014 a blanket ban and government ID checks are massive overreach. As someone who lives for trends and social scenes, socials are where young people learn, express style and find community, and forcing them offline or into risky workarounds will do more harm than good. This policy is a privacy and equity disaster; better to fix platform design, education and parental tools than strip teens of connection.",
+      "score": 2.09
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I oppose it. Forcing government ID checks and banning parental override is an overreach that creates serious privacy risks, will exclude disadvantaged kids without proper ID, and risks crippling platforms with punitive $50M fines \u2014 all while proving practically impossible to enforce. If we genuinely care about youth mental health we should fund targeted education, robust moderation tools and family support, not blunt, privacy-violating mandates.",
+      "score": 1.937
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Protecting kids is important, but forcing government ID checks, banning parental choice and threatening $50M fines is heavy\u2011handed, an invasion of privacy and a real pain in the neck for country families like mine \u2014 I leave the tech to the grandkids but I trust parents, not Big Brother, to keep children safe.",
+      "score": 1.769
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose this law. Protecting kids online is important, but stripping parents of their say and forcing government ID checks is heavy\u2011handed, invades privacy and hands too much power to bureaucrats. As a grandparent in regional Australia, I want sensible safeguards and parental authority\u2014not a blunt, punitive approach that treats families like a problem to be managed.",
+      "score": 2.359
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support restricting social media for under\u201116s to protect kids' mental health and preserve family and faith values, but I strongly oppose forcing government ID checks and removing parental override \u2014 that invades privacy and hands too much power to the state. This matters to me because I want safe, secure children and strong families, not heavy\u2011handed surveillance or punitive fines that erode trust.",
+      "score": 2.286
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I oppose this ban \u2014 it\u2019s a blunt, privacy\u2011destroying fix that hands platforms and government sensitive ID data and rips away kids\u2019 social and creative spaces instead of actually helping mental health. If we care about young people, we should push for smarter age\u2011appropriate design, education and real parental tools, not an unrealistic blanket ban that punishes expression and community (and would hit families like mine who live and work online).",
+      "score": 2.436
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Kids' welfare matters to me, but this law hands Canberra power to override parents, forces a government ID database and slaps draconian fines on platforms \u2014 that's an unnecessary privacy and overreach problem and will be a practical nightmare to enforce. As a home\u2011proud parent I want to protect and guide my kids, not have the state take that role away.",
+      "score": 1.853
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. I want our kids and grandkids kept safe online, but this law goes too far \u2014 it cuts out parents, forces privacy-invading ID checks and hands the state too much power, and will be a nightmare to enforce. As a country grandparent it matters to me because I trust families to protect children more than heavy-handed, impractical government rules.",
+      "score": 1.994
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose this law. I want kids protected, but stripping parents of their say and forcing government ID checks with $50M penalties is heavy-handed, invasive and likely impractical \u2014 there are better, evidence-based ways to support youth mental health. As a parent in Australia I care about safety and privacy; I want practical protections that keep families in control, not unnecessary government overreach.",
+      "score": 2.413
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support this ban \u2014 as the child of immigrant parents who put family, study and reputation first, I\u2019ve seen how social media can damage young people\u2019s mental health and distract from education and home responsibilities. It matters to me, but the government ID checks worry me for privacy and fairness, so if it goes ahead there must be strict data protections and affordable, practical ways for families to verify age.",
+      "score": 2.844
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose it. As a tech-loving parent in Melbourne, this law feels like heavy-handed government overreach \u2014 forbidding parental override and forcing kids to hand over government ID creates huge privacy risks and hands platforms and the state dangerous power backed by $50M fines. If we care about youth mental health we should fund education, parental controls and better support services, not a blunt, impractical ID mandate that will break trust and tech literacy.",
+      "score": 2.284
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 4,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    }
+  ],
+  "community_scores": {
+    "Leading Lifestyles": {
+      "mean": 2.527,
+      "std_dev": 0.195,
+      "pct_positive": 0.0,
+      "pct_negative": 17.3,
+      "count": 52
+    },
+    "Metrotechs": {
+      "mean": 2.472,
+      "std_dev": 0.219,
+      "pct_positive": 0.0,
+      "pct_negative": 25.0,
+      "count": 24
+    },
+    "Aspirationals": {
+      "mean": 2.609,
+      "std_dev": 0.039,
+      "pct_positive": 0.0,
+      "pct_negative": 0.0,
+      "count": 8
+    },
+    "Hearth and Home": {
+      "mean": 2.473,
+      "std_dev": 0.276,
+      "pct_positive": 1.6,
+      "pct_negative": 20.3,
+      "count": 64
+    },
+    "Doing Fine": {
+      "mean": 2.535,
+      "std_dev": 0.167,
+      "pct_positive": 0.0,
+      "pct_negative": 16.7,
+      "count": 24
+    },
+    "Fair Go": {
+      "mean": 2.471,
+      "std_dev": 0.268,
+      "pct_positive": 0.0,
+      "pct_negative": 21.4,
+      "count": 28
+    }
+  },
+  "simulation_mode": "survey"
+}

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:api.github.com)",
+      "WebFetch(domain:help.getzep.com)",
+      "Bash(grep:*)",
+      "Bash(pip list:*)",
+      "Bash(find:*)",
+      "Bash(python:*)",
+      "Bash(npx vitest:*)"
+    ]
+  }
+}

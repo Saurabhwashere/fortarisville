@@ -1,0 +1,11 @@
+{
+  "id": "2577951e-c37f-4b13-ab9d-00a7bb4d195c",
+  "project_id": "56cddae1-7c13-4ea2-882b-5788498cfb28",
+  "status": "running",
+  "config": {
+    "population_size": 50,
+    "rounds": 3,
+    "seed_text": "The national government is funding a voluntary 12-month trial of a four-day (32-hour) work week at full pay across 500 businesses, with a wage subsidy available to small firms. Overseas preliminary evidence suggests productivity is maintained or improved in 80% of cases; unions press for legislation while employer groups warn of reduced global competitiveness."
+  },
+  "created_at": "2026-03-15T01:34:05.905176"
+}

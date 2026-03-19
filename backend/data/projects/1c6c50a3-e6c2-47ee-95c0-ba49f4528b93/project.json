@@ -1,0 +1,144 @@
+{
+  "id": "1c6c50a3-e6c2-47ee-95c0-ba49f4528b93",
+  "name": "4-Day Work Week National Trial",
+  "status": "graph_ready",
+  "created_at": "2026-03-16T07:40:31.974677+00:00",
+  "graph_id": "1c6c50a3-e6c2-47ee-95c0-ba49f4528b93",
+  "graph": {
+    "project_id": "1c6c50a3-e6c2-47ee-95c0-ba49f4528b93",
+    "entities": [
+      {
+        "name": "Government",
+        "type": "Actor",
+        "description": "National government funding and administering a voluntary 12-month trial of a four-day work week and providing wage subsidies to eligible small businesses."
+      },
+      {
+        "name": "Four-day work week (32 hours, full pay)",
+        "type": "Policy",
+        "description": "The work-schedule being tested: a 32-hour, four-day week with no reduction in employee pay."
+      },
+      {
+        "name": "National 12-month voluntary trial",
+        "type": "Program",
+        "description": "A government-funded, voluntary trial running for 12 months across 500 participating businesses to test the four-day work week model."
+      },
+      {
+        "name": "500 participating businesses",
+        "type": "Participant group",
+        "description": "Businesses enrolled in the national trial; a mix of industries and sizes participating voluntarily."
+      },
+      {
+        "name": "Small businesses",
+        "type": "Participant subgroup",
+        "description": "Smaller firms among the participants eligible to claim a government wage subsidy during the trial to offset payroll costs."
+      },
+      {
+        "name": "Wage subsidy",
+        "type": "Policy instrument",
+        "description": "A targeted financial support mechanism allowing qualifying small businesses to claim funds to cover part of employee wages during the trial."
+      },
+      {
+        "name": "Preliminary overseas trial data",
+        "type": "Data/Evidence",
+        "description": "Results from international pilots indicating that productivity was maintained or improved in roughly 80% of trial cases."
+      },
+      {
+        "name": "Productivity metric",
+        "type": "Metric",
+        "description": "Measured business output or efficiency used to assess whether productivity is maintained, improved, or reduced under the four-day week."
+      },
+      {
+        "name": "Union groups",
+        "type": "Stakeholder",
+        "description": "Labor organizations advocating for legislated adoption of the four-day work week based on trial evidence and worker interests."
+      },
+      {
+        "name": "Employer groups",
+        "type": "Stakeholder",
+        "description": "Business associations warning that adopting a four-day week could reduce global competitiveness and urging caution or alternative measures."
+      },
+      {
+        "name": "Global competitiveness",
+        "type": "Concern",
+        "description": "The economic standing and cost-competitiveness of domestic businesses in global markets, cited as a risk by employer groups if work hours are reduced without offsetting measures."
+      },
+      {
+        "name": "Employees",
+        "type": "Stakeholder",
+        "description": "Workers affected by the trial, potentially benefiting from reduced hours with maintained pay and changes to work-life balance."
+      }
+    ],
+    "relationships": [
+      {
+        "from": "Government",
+        "to": "National 12-month voluntary trial",
+        "relationship": "funds and administers"
+      },
+      {
+        "from": "National 12-month voluntary trial",
+        "to": "Four-day work week (32 hours, full pay)",
+        "relationship": "tests policy"
+      },
+      {
+        "from": "National 12-month voluntary trial",
+        "to": "500 participating businesses",
+        "relationship": "includes"
+      },
+      {
+        "from": "500 participating businesses",
+        "to": "Small businesses",
+        "relationship": "includes subset"
+      },
+      {
+        "from": "Small businesses",
+        "to": "Wage subsidy",
+        "relationship": "are eligible to claim"
+      },
+      {
+        "from": "Government",
+        "to": "Wage subsidy",
+        "relationship": "provides and funds"
+      },
+      {
+        "from": "Preliminary overseas trial data",
+        "to": "Productivity metric",
+        "relationship": "indicates outcome for (80% maintained or improved)"
+      },
+      {
+        "from": "Preliminary overseas trial data",
+        "to": "National 12-month voluntary trial",
+        "relationship": "informs design of"
+      },
+      {
+        "from": "Union groups",
+        "to": "Government",
+        "relationship": "lobby for legislated adoption of the policy"
+      },
+      {
+        "from": "Employer groups",
+        "to": "Government",
+        "relationship": "warn and lobby against legislated adoption citing risks"
+      },
+      {
+        "from": "Employer groups",
+        "to": "Global competitiveness",
+        "relationship": "cite risk to"
+      },
+      {
+        "from": "Four-day work week (32 hours, full pay)",
+        "to": "Employees",
+        "relationship": "applies to and affects"
+      }
+    ],
+    "scenario_summary": "The government is funding a voluntary 12-month national trial of a four-day work week (32 hours with full pay) across 500 businesses, with small firms eligible for a wage subsidy. Preliminary overseas evidence suggests productivity is maintained or improved in about 80% of cases; unions are pushing for legislation while employer groups warn adoption could harm global competitiveness.",
+    "simulation_axes": [
+      "Productivity outcomes: improved/maintained vs reduced",
+      "Business size and financial resilience: small (subsidy-dependent) vs large (market-exposed)",
+      "Policy adoption pathway: voluntary trial leading to legislated adoption vs trial ending without adoption",
+      "Trade-off: domestic worker welfare (reduced hours, full pay) vs global competitiveness/cost structure"
+    ],
+    "zep_graph_id": "1c6c50a3-e6c2-47ee-95c0-ba49f4528b93"
+  },
+  "population_size": 50,
+  "rounds": 3
+}

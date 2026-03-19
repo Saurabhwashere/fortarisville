@@ -1,0 +1,21 @@
+{
+  "id": "ev_fbt_removal_2024",
+  "title": "EV FBT Exemption Policy 2022–2024",
+  "description": "The Albanese government's fringe benefits tax exemption for electric vehicles under $89,332, introduced late 2022. Tracked EV sentiment and purchase intent across community segments.",
+  "scenario_text": "The federal government is removing fringe benefits tax (FBT) on electric vehicles under $89,332 to make EVs more affordable for employees who salary-sacrifice. This means workers with novated leases can save thousands per year on an electric car. The policy is designed to accelerate EV adoption and reduce emissions. What is your reaction to this policy?",
+  "category": "Transport / Environment",
+  "date": "2024-06-30",
+  "data_source": "NRMA EV Consumer Sentiment Survey 2023, Electric Vehicle Council State of EVs Report 2024",
+  "real_outcome": {
+    "description": "EV purchase intent increased from 12% to 19% among high-income segments. Rural and outer-suburban segments remained skeptical due to charging infrastructure concerns.",
+    "community_sentiments": {
+      "Leading Lifestyles": {"mean_1to5": 4.1, "pct_positive": 78},
+      "Metrotechs": {"mean_1to5": 4.2, "pct_positive": 82},
+      "Aspirationals": {"mean_1to5": 3.6, "pct_positive": 62},
+      "Hearth and Home": {"mean_1to5": 2.8, "pct_positive": 38},
+      "Doing Fine": {"mean_1to5": 3.1, "pct_positive": 46},
+      "Fair Go": {"mean_1to5": 2.5, "pct_positive": 28}
+    },
+    "source_note": "Derived from NRMA and EVC survey data cross-referenced with Helix segment demographic profiles. Purchase intent mapped to SSR equivalent scale."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "b9a13049-7790-44f8-9196-11ffcc64b5ed",
+  "project_id": "d6e151df-dded-4c3a-857a-72401b2a3fa3",
+  "status": "running",
+  "config": {
+    "population_size": 10,
+    "rounds": 1,
+    "seed_text": "The Australian federal government announced a policy requiring new housing developments within 10 km of a CBD to include at least 30% affordable units, with rents capped at 75% of median rent; developers will receive tax offsets to offset costs. First home buyers are offered a $25,000 grant for properties under $650,000. Critics warn the rule will slow construction, while supporters say it is necessary to tackle the housing crisis."
+  },
+  "created_at": "2026-03-15T00:52:09.404329"
+}

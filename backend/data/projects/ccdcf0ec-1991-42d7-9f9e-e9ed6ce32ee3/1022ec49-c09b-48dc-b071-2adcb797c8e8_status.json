@@ -1,0 +1,9 @@
+{
+  "simulation_id": "1022ec49-c09b-48dc-b071-2adcb797c8e8",
+  "round_current": 1,
+  "round_total": 10,
+  "agents_complete": 500,
+  "agents_total": 500,
+  "status": "running",
+  "message": "Round 1 complete. World state updated."
+}

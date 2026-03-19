@@ -1,0 +1,9 @@
+{
+  "simulation_id": "5e8e0b4c-7dd5-46f4-b466-36e585d8731b",
+  "round_current": 0,
+  "round_total": 10,
+  "agents_complete": 0,
+  "agents_total": 500,
+  "status": "running",
+  "message": "Simulation initialising."
+}

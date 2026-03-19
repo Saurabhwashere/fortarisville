@@ -1,0 +1,21 @@
+{
+  "id": "voice_referendum_2023",
+  "title": "Voice to Parliament Referendum 2023",
+  "description": "October 2023 referendum on establishing an Aboriginal and Torres Strait Islander Voice to Parliament. Initial polling showed majority support, but the referendum was defeated 60-40 after sustained oppositional campaigns.",
+  "scenario_text": "A constitutional amendment is being proposed to establish an Aboriginal and Torres Strait Islander Voice to Parliament — a permanent advisory body that would represent First Nations peoples on laws and policies that affect them. Proponents say it would improve outcomes for Indigenous Australians. Critics argue it creates a two-tiered citizenship system and the detail is unclear. How do you feel about this proposal?",
+  "category": "Social Policy",
+  "date": "2023-10-14",
+  "data_source": "Essential Research, Resolve Strategic (pre-referendum polling 2023)",
+  "real_outcome": {
+    "description": "Defeated 60.06% No to 39.94% Yes. Rejected in all states.",
+    "community_sentiments": {
+      "Leading Lifestyles": {"mean_1to5": 3.8, "pct_positive": 68},
+      "Metrotechs": {"mean_1to5": 3.9, "pct_positive": 72},
+      "Aspirationals": {"mean_1to5": 2.9, "pct_positive": 42},
+      "Hearth and Home": {"mean_1to5": 2.4, "pct_positive": 28},
+      "Doing Fine": {"mean_1to5": 2.6, "pct_positive": 33},
+      "Fair Go": {"mean_1to5": 2.2, "pct_positive": 22}
+    },
+    "source_note": "Community-level estimates derived from electorate-level results and Helix demographic mapping from Essential Research tracking polls."
+  }
+}

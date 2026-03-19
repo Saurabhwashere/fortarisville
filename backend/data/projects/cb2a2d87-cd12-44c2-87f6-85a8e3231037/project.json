@@ -1,0 +1,124 @@
+{
+  "id": "cb2a2d87-cd12-44c2-87f6-85a8e3231037",
+  "name": "EV Transition Mandate 2030",
+  "status": "graph_ready",
+  "created_at": "2026-03-15T13:07:47.865752+00:00",
+  "graph_id": "cb2a2d87-cd12-44c2-87f6-85a8e3231037",
+  "graph": {
+    "project_id": "cb2a2d87-cd12-44c2-87f6-85a8e3231037",
+    "entities": [
+      {
+        "name": "Federal Government",
+        "type": "actor",
+        "description": "Australian federal government that announced the policy banning new petrol and diesel passenger vehicle sales by 2030 and directing related incentives and investments."
+      },
+      {
+        "name": "Ban on new petrol and diesel passenger vehicles (2030)",
+        "type": "policy",
+        "description": "Mandated prohibition on the sale of new petrol and diesel passenger vehicles in Australia, to take effect in 2030."
+      },
+      {
+        "name": "Electric Vehicles (EVs)",
+        "type": "vehicle_type",
+        "description": "Battery-electric passenger vehicles eligible for the subsidy if priced under $60,000; intended as the primary replacement for banned petrol/diesel cars."
+      },
+      {
+        "name": "$10,000 EV subsidy (under $60,000)",
+        "type": "incentive",
+        "description": "A financial incentive providing $10,000 toward the purchase of eligible EVs retailing below $60,000."
+      },
+      {
+        "name": "$4B regional and rural charging infrastructure investment",
+        "type": "investment",
+        "description": "A $4 billion pledge to expand EV charging infrastructure specifically targeting regional and rural areas."
+      },
+      {
+        "name": "Ute and tradesperson vehicle exemptions",
+        "type": "policy_item",
+        "description": "Exemptions for utility/trade vehicles that are currently under review to determine whether they will be excluded from the 2030 sales ban."
+      },
+      {
+        "name": "Climate groups",
+        "type": "stakeholder",
+        "description": "Environmental organizations and advocates strongly backing the ban and associated measures as necessary for emissions reductions."
+      },
+      {
+        "name": "Regional communities",
+        "type": "stakeholder",
+        "description": "Residents and local groups in regional and rural areas expressing heavy opposition to the ban, citing concerns about suitability, access, and costs."
+      },
+      {
+        "name": "Small business owners",
+        "type": "stakeholder",
+        "description": "Owners of small enterprises, particularly those relying on utes/trade vehicles, opposing the policy over affordability and operational impact concerns."
+      }
+    ],
+    "relationships": [
+      {
+        "from": "Federal Government",
+        "to": "Ban on new petrol and diesel passenger vehicles (2030)",
+        "relationship": "announced"
+      },
+      {
+        "from": "Federal Government",
+        "to": "$10,000 EV subsidy (under $60,000)",
+        "relationship": "offers"
+      },
+      {
+        "from": "$10,000 EV subsidy (under $60,000)",
+        "to": "Electric Vehicles (EVs)",
+        "relationship": "applies to eligible"
+      },
+      {
+        "from": "Federal Government",
+        "to": "$4B regional and rural charging infrastructure investment",
+        "relationship": "pledged"
+      },
+      {
+        "from": "$4B regional and rural charging infrastructure investment",
+        "to": "Regional communities",
+        "relationship": "targets support for"
+      },
+      {
+        "from": "Federal Government",
+        "to": "Ute and tradesperson vehicle exemptions",
+        "relationship": "is reviewing"
+      },
+      {
+        "from": "Ban on new petrol and diesel passenger vehicles (2030)",
+        "to": "Electric Vehicles (EVs)",
+        "relationship": "creates increased demand for"
+      },
+      {
+        "from": "Climate groups",
+        "to": "Ban on new petrol and diesel passenger vehicles (2030)",
+        "relationship": "strongly support"
+      },
+      {
+        "from": "Regional communities",
+        "to": "Ban on new petrol and diesel passenger vehicles (2030)",
+        "relationship": "oppose"
+      },
+      {
+        "from": "Small business owners",
+        "to": "Ban on new petrol and diesel passenger vehicles (2030)",
+        "relationship": "oppose"
+      },
+      {
+        "from": "Small business owners",
+        "to": "Ute and tradesperson vehicle exemptions",
+        "relationship": "seek or request"
+      }
+    ],
+    "scenario_summary": "The federal government announced a ban on new petrol and diesel passenger vehicle sales by 2030, backed by a $10,000 subsidy for EVs under $60,000 and a $4 billion pledge for regional/rural charging infrastructure. Ute and tradesperson exemptions are under review; the policy is supported by climate groups but faces strong opposition from regional communities and small business owners.",
+    "simulation_axes": [
+      "Affordability vs cost burden (household and small business ability to buy EVs)",
+      "Urban adoption vs regional/rural suitability and access to infrastructure",
+      "Utility/operational needs (ute/tradesperson vehicle capability) vs EV capability",
+      "Political support vs local opposition (policy acceptance across stakeholder groups)"
+    ],
+    "zep_graph_id": "cb2a2d87-cd12-44c2-87f6-85a8e3231037"
+  },
+  "population_size": 50,
+  "rounds": 2
+}

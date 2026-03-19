@@ -1,0 +1,884 @@
+{
+  "simulation_id": "289d8764-c777-40c4-b325-fd6808d0bd63",
+  "rounds": [
+    {
+      "round": 0,
+      "world_state": "Seed post injected.",
+      "agent_count": 50,
+      "responses": []
+    }
+  ],
+  "community_breakdown": {
+    "Leading Lifestyles": {
+      "count": 18,
+      "pct": 36.0
+    },
+    "Metrotechs": {
+      "count": 4,
+      "pct": 8.0
+    },
+    "Aspirationals": {
+      "count": 8,
+      "pct": 16.0
+    },
+    "Hearth and Home": {
+      "count": 12,
+      "pct": 24.0
+    },
+    "Doing Fine": {
+      "count": 3,
+      "pct": 6.0
+    },
+    "Fair Go": {
+      "count": 5,
+      "pct": 10.0
+    }
+  },
+  "raw_responses": [
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I strongly support the ban and the A$10,000 incentive \u2014 it\u2019s the kind of bold climate action we need and I\u2019d happily switch to an EV given decent urban charging and incentives. Personally, living in Melbourne I\u2019d benefit from better inner-city charging and reduced emissions, though the A$60,000 cap might push me toward pricier models that miss out. I\u2019m enthusiastic but worried about fairness for regional communities, tradespeople and small businesses, so the policy must include sensible ute exemptions, rural charging delivery and transitional support for affected workers.",
+      "score": 3.256,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I broadly support the shift off petrol and diesel for climate and public-health reasons and welcome the A$10k subsidy and rural charging money, but I\u2019m sceptical of a hard 2030 ban \u2014 I prefer market-driven, tech-neutral incentives over top-down mandates. Personally I travel a lot, so better regional charging makes EV ownership realistic and the subsidy would help, but the A$60k cap, supply bottlenecks and the fact many desirable models sit above that mean I might still pay a premium or be locked into petrol. I\u2019m enthusiastic about cleaner transport and infrastructure investment but worried about impacts on regional small businesses, the used-car market, and unclear exemptions for utes/tradespeople.",
+      "score": 2.972,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I generally support the move \u2014 pushing toward EVs feels like the right long-term bet for cleaner air and a more prosperous future for our kids \u2014 but as a young family in Melbourne paying a mortgage I\u2019m realistic about costs and timing. The A$10,000 subsidy and $4 billion for charging make it more feasible and I welcome the government's push, but I worry whether genuinely affordable EVs under A$60k will be available and whether charging will be reliable for suburban and regional trips. I also want clarity on ute and trades exemptions so small business owners aren\u2019t unfairly hit.",
+      "score": 3.63,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I\u2019m sceptical and lean towards opposing it \u2014 banning new petrol/diesel cars by 2030 feels rushed and hits households and tradies hard, especially those of us who need a ute and are juggling a mortgage and a big family. The A$10,000 subsidy and A$4bn for charging sound helpful, but most EVs and utes are still out of reach or not fit for towing/work, and regional charging reliability is a real worry. I\u2019d only back this if exemptions for trades are clear, the subsidy scope is wider, and proper rural charging and support for people trading in work vehicles are guaranteed.",
+      "score": 2.139,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "Nah, I\u2019m wary of this \u2014 I don\u2019t like the government telling us what we can buy and I reckon it\u2019ll just push prices up and line the pockets of big car companies. The $10K rebate and $4B for chargers sounds decent and might tempt me to go EV for cheaper running costs, but I do weekend road trips and nights out with mates so range and proper regional charging are a real worry. If they don\u2019t sort ute/tradie exemptions and actually deliver usable chargers outside the cities, I\u2019ll oppose it \u2014 but I\u2019d be up for an affordable, reliable EV if it actually works for my lifestyle.",
+      "score": 3.305,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I\u2019m mostly against it \u2014 I\u2019m all for cleaner air but I don\u2019t trust the government to deliver reliable chargers in the bush and the subsidy won\u2019t help many of us on a modest income or those who need a ute for work. Personally I\u2019d be hit if I had to replace my car with an expensive EV or couldn\u2019t get an exemption for trades, and the running costs and battery concerns worry me. My enthusiasm is limited to the idea of lower fuel bills, but I\u2019m sceptical about the practical rollout and see this as rushed and unfair to regional communities.",
+      "score": 2.663,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support the climate goal and cleaner air, but I worry the 2030 ban and EV push will hit families and young people on tight budgets \u2014 even with a A$10,000 subsidy many of us still can't afford a new EV under $60k. It won't change my day-to-day much right now since I mainly use public transport and live with my parents, but I\u2019m concerned for relatives, regional communities and small-business trades who rely on utes and can\u2019t easily switch. I like the idea of lower running costs and less pollution, but the government must make used EVs cheaper, expand chargers beyond cities, and protect tradespeople so the burden isn\u2019t unfairly on ordinary families.",
+      "score": 2.76,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I\u2019m opposed to the ban as it stands \u2014 I\u2019m all for cleaner air but this is a blunt instrument that will punish regional people, tradies and small businesses. Personally I rely on a petrol ute for DIY, hauling gear and getting to the hardware, and there aren\u2019t practical EV utes under $60k so this will hit my hip pocket and leave towns stranded. If they\u2019re serious, give proper ute/trade exemptions, a longer rollout and guaranteed rural charging before taking cars off the market.",
+      "score": 2.544,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I\u2019m cautiously supportive of getting fossil-fuel cars off the road \u2014 cleaner air for the kids is a win \u2014 but I\u2019m worried it\u2019ll be another cost shoved onto families like mine. A $10,000 subsidy sounds good but most roomy family cars or utes we need cost more, and as renters on a tight budget I don\u2019t have easy access to home charging. I\u2019d back the policy if it came with real help for low-income households, guaranteed charging at apartments and public spots, and sensible support for tradies and regional communities.",
+      "score": 3.881,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose this \u2014 it feels rushed and out of touch with life in the regions. I rely on my petrol ute for trips, towing and getting to town, and I'm worried about the upfront cost, servicing and patchy charging even with the $10,000 subsidy and $4 billion pledge. I\u2019m sceptical the government will deliver reliable charging where it's needed and I think exemptions and a slower, practical transition are fairer for small businesses and older people on fixed incomes.",
+      "score": 2.782,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I get the climate goals, but I don\u2019t support the ban as it stands \u2014 families like mine paying a mortgage can\u2019t easily afford pricier EVs and I worry about getting stranded with the kids if charging isn\u2019t reliable. The A$10,000 subsidy and A$4 billion for chargers help, but there aren\u2019t many decent EVs under A$60k and I need clear exemptions for utes/trades my neighbours rely on. I\u2019m cautious and lean against it until costs, affordability and guaranteed, reliable charging are sorted.",
+      "score": 2.884,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it \u2014 feels like Canberra imposing city-centric rules that don't fit country life and will hurt farmers, tradies and everyday regional folk who rely on utes and long-range petrol vehicles. Personally I use a ute for DIY and property maintenance and there\u2019s no affordable EV equivalent under $60k, so the $10,000 subsidy and vague $4 billion charging promise won't fix the real problems of range, reliability and cost for us. If they wanted support I'd back sensible incentives, real rural charging and clear exemptions for tradespeople, but this feels rushed and unfair and will just add costs and reduce choice for hardworking regional Australians.",
+      "score": 2.173,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it \u2014 feels like another policy that'll punish regular people while propping up city elites and climate groups. I live out in the bush and can't afford a $50k\u2011plus car even with a $10k rebate, and charging is patchy on long trips or during blackouts. If they strip ute and tradie exemptions it\u2019ll wreck small businesses and leave retirees and farmers stuck with expensive, impractical options.",
+      "score": 2.407,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I broadly support the ban and the subsidy \u2014 it's the sort of decisive climate action and tech-driven transition Australia needs, and the A$10,000 incentive plus charging funding will help accelerate uptake. Personally, as a city homeowner who can charge at home, I'd be happy to switch to an EV and I welcome the policy, but I\u2019m conscious that the A$60k cap and rollout speed will be critical for fairness. My main concerns are the real-world impacts on regional communities, tradespeople and small businesses, the readiness of the grid and public charging in rural areas, and making sure lower-income households aren\u2019t left behind \u2014 those issues need targeted, well-funded solutions alongside the ban.",
+      "score": 3.19,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I broadly support the ban \u2014 as a tech\u2011savvy, forward\u2011looking family person I\u2019m excited by the A$10,000 incentive and the $4bn charging boost because EVs cut running costs, future\u2011proof our transport and are exactly the kind of upgrade I\u2019d adopt early. Personally I\u2019d plan to buy an EV for the family, but I\u2019m concerned about how utes and tradie needs will be handled, the availability and cost of capable EV utes, and whether charging in truly remote parts of QLD/NT/WA will be reliable \u2014 regional small business owners\u2019 worries deserve clear, practical transition support.",
+      "score": 3.356,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m broadly in favour of cleaner cars for my family\u2019s future and the $10,000 subsidy makes switching to an EV under $60k tempting, but a blanket 2030 ban feels rushed and risks hurting tradies, small businesses and regional drivers unless ute exemptions and real charging rollout are guaranteed. If the government actually delivers reliable, widespread chargers \u2014 especially outside the city \u2014 I\u2019d be willing to upgrade sooner, but I don\u2019t trust them to execute this smoothly. My main worry is sudden costs and disruption to livelihoods rather than the environmental goal.",
+      "score": 2.968,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I don't support this \u2014 it feels like the city folks in Canberra are forcing big change on the regions without understanding that we rely on tough, long\u2011range utes and vans for work and travel. Even with a A$10,000 subsidy and A$4 billion for chargers I'm sceptical they'll deliver the reliability and coverage we need, and the up\u2011front costs, battery replacements and servicing are worrying. It feels like another bit of government overreach that will hurt small businesses and tradies here.",
+      "score": 3.391,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "Love it \u2014 finally concrete action that actually accelerates the tech-forward future I want to live in; the A$10k subsidy makes switching to a sleek EV way more tempting and I\u2019d seriously consider buying one. My main worry is whether the charging rollout will actually cover regional routes and tradespeople\u2019s needs \u2014 utes and small business owners can\u2019t be left stranded \u2014 and the A$60k cap might exclude some premium models I\u2019d lust after. Overall I\u2019m excited but want to see the infrastructure and exemptions handled properly.",
+      "score": 3.722,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I broadly support it \u2014 ambitious climate action and a A$10,000 rebate for EVs under A$60k is sensible and makes me seriously consider switching when my current car is due. As an inner\u2011city homeowner who entertains and travels regularly, the policy fits my values and finances, but I worry about practical rollout: strata/apartment charging, grid capacity and a reliable used\u2011EV market. My main concern is fairness for regional communities and tradespeople \u2014 the government must deliver the promised rural charging investment and sensible exemptions/support for small businesses.",
+      "score": 3.225,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support stronger climate action because I want a safer future for my family, but I\u2019m worried this will hit people like us who are careful with money \u2014 even with a A$10,000 rebate new EVs under A$60k may still be unaffordable. Living in Sydney and sharing a car with my parents, I\u2019m also concerned about charging access when we visit relatives in regional areas and about whether tradespeople will get fair treatment. If the government adds more help for cheaper used EVs, better suburban/regional chargers and sensible exemptions for utes, I\u2019d feel much more comfortable.",
+      "score": 3.131,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I broadly support it \u2014 it\u2019s ambitious and necessary for cutting emissions, and the A$10,000 subsidy for sub-A$60,000 EVs actually makes switching feel achievable for someone like me who wants to go electric. As a Sydney apartment-dweller who relies on convenient urban living, I\u2019m excited but nervous about charging access in strata buildings and whether the market will deliver attractive, affordable models quickly enough. I also want clarity on ute/trades exemptions so they don\u2019t become loopholes, and I hope the A$4bn regional charging pledge translates into substantial, well-planned coverage rather than token projects.",
+      "score": 3.131,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I broadly support it \u2014 ambitious climate action and a A$10,000 subsidy make it much easier for city-dwellers like me to switch to an EV, and I love the idea of cleaner air and quieter streets. Personally I\u2019d probably buy an EV given I can charge at home and mostly drive around Sydney, but I\u2019m worried the A$60k cap and limited public charging will exclude many people and models and push costs up. My biggest concern is fairness and practicality for regional communities, tradespeople with utes, and small businesses \u2014 the policy needs clear exemptions, a robust rollout of the A$4 billion charging network, and support for a just transition.",
+      "score": 2.983,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m mostly opposed \u2014 I support encouraging EVs but banning petrol/diesel sales by 2030 feels heavy\u2011handed and risks hitting tradies, regional communities and small businesses unfairly. As an early tech adopter with a family I\u2019d consider an EV with the A$10,000 subsidy, but the A$60k cap, range/towing and charging reliability on long trips make me hesitant. I welcome the funding for regional chargers, but I don\u2019t trust the government to roll it out quickly or fairly, and I worry this will push up costs and reduce choice for households and tradespeople.",
+      "score": 2.522,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m cautiously supportive of the goal \u2014 the A$10,000 subsidy and A$4bn for chargers are sensible steps \u2014 but I won\u2019t back a blunt 2030 ban unless utes/trades exemptions are nailed down and the charging rollout actually reaches regional areas. As a family in Southern Sydney I\u2019d welcome an affordable, reliable EV for daily use, but I\u2019m worried about trusted brands under A$60k, resale values and whether small businesses and bush communities will be left worse off. I\u2019m optimistic about lower running costs and cleaner air long-term, but concerned the policy could hit regional communities and tradespeople unless the government fixes supply, exemptions and practical support first.",
+      "score": 3.388,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I broadly support it \u2014 ambitious but necessary climate action, and the A$10,000 subsidy plus A$4 billion for charging will actually make switching feasible for lots of people. Personally I\u2019d welcome better charging for weekend trips and might take advantage of the subsidy if the right EV under A$60,000 is available, though I often look at higher-end models. My main concern is fairness and practicality for regional communities, tradespeople and small businesses \u2014 the government must sort ute exemptions, rollout chargers quickly and support supply/used-car markets so the transition doesn\u2019t leave people stranded.",
+      "score": 3.135,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "No way I back this \u2014 it\u2019s just another middle\u2011class handout while people like me on about $40k get left holding the bag; a $10,000 rebate won\u2019t help when I can\u2019t afford a $50\u201360k car and I\u2019m renting so can\u2019t even put in a charger. They promise chargers in the regions but I don\u2019t trust those promises, and if they start mucking about with utes and trades exemptions they\u2019ll wreck small businesses and casual tradies who already struggle.",
+      "score": 3.771,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it \u2014 I'm on about $40k, renting and can't afford a new EV even with a $10k rebate, so it just feels like another policy for middle\u2011class latte liberals while the rest of us cop the cost. I don't trust dodgy electric motors and charging, I'm technophobic and rely on an old petrol car for work and trips to the pub, and the $4bn for rural chargers does nothing for city renters. If they're even thinking of knifing ute/tradie exemptions that's the real kick in the guts for small businesses and blokes like me \u2014 I'd rather have cheaper fuel or straight cash help.",
+      "score": 2.818,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I broadly support the ban and subsidy \u2014 it\u2019s the kind of decisive action we need on climate and the A$10,000 incentive for sub\u2011A$60k EVs makes the switch realistic for many families like mine. Personally I\u2019d consider an EV with that support, but I\u2019m worried about how tradespeople and regional communities will be left behind unless the ute exemptions, timely rollout of the A$4bn charging network, and support for small businesses and second\u2011hand markets are properly addressed.",
+      "score": 2.98,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it \u2014 sounds like another government push that helps city folks and EV buyers while leaving us ordinary, low\u2011income regional people stranded; a A$10,000 rebate on cars under A$60k won\u2019t help someone on my budget who needs a reliable petrol ute for work and errands. Personally I can\u2019t afford a new EV, charging is patchy out here and I\u2019m worried about battery replacement, towing capacity and being forced into higher running costs or unreliable infrastructure. I\u2019d welcome real investment in rural chargers and sensible exemptions for tradies, but I\u2019m skeptical they\u2019ll deliver and that this won\u2019t just end up lining corporate pockets.",
+      "score": 3.156,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I broadly support it \u2014 as a tech\u2011loving, forward\u2011looking family I\u2019d happily take the A$10,000 subsidy and upgrade to an EV to cut running costs and future\u2011proof our household. I\u2019m enthusiastic about the A$4 billion for regional chargers, but genuinely worried that if ute/trades exemptions and practical rural charging aren\u2019t nailed down, tradies and small businesses in remote QLD/WA/NT will be unfairly hit. If the policy pairs ambition with realistic support for regional vehicle types and rollout, it\u2019s a smart risk worth taking.",
+      "score": 3.123,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose this \u2014 I don't like the government telling people what they can buy and forcing a rushed switch by 2030. As a regional homeowner who still uses a petrol ute for DIY and weekend runs, the $10,000 rebate and promises of charging stations don't reassure me \u2014 distances, reliability and upfront costs are the real problems for country folk. I can see the aim of cleaner air, but I'd prefer sensible incentives, proper rural infrastructure and clear exemptions for trades before anyone starts banning cars.",
+      "score": 2.348,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I broadly welcome the ban and the subsidy \u2014 it\u2019s the kind of decisive climate action we need and as an early adopter I\u2019d happily switch to an EV, so the A$10,000 incentive is appealing. That said, the A$60k cap and limited model availability risks leaving many households and small businesses behind, and I\u2019m genuinely worried about how tradies and regional communities will cope if exemptions aren\u2019t handled practically. The A$4 billion for regional charging is essential \u2014 if it\u2019s delivered well, this policy can be fair and effective; if not, it\u2019ll deepen regional inequity.",
+      "score": 3.225,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I\u2019m pretty supportive \u2014 the 2030 ban plus A$10k off EVs under A$60k actually makes them feel within reach for someone who loves new gadgets and bargains. Personally I\u2019d be keen to swap for city nights and weekend trips, but only if charging is easy, cheap and available where I live and party. My big worry is rollout and fairness \u2014 apartment renters, tradies and regional communities need workable solutions, otherwise it\u2019ll feel like a half-baked flex.",
+      "score": 3.587,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I broadly support the move to cut emissions and I like the $10,000 subsidy and $4 billion for chargers \u2014 anything that future-proofs my family\u2019s transport and protects my kids\u2019 future is a win \u2014 but I\u2019m cautious. Living on the outskirts of Queensland/WA, the policy only helps if chargers actually get built and affordable EVs under $60k meet our space, range and towing needs for weekend trips and work. I\u2019m worried about tradespeople and small businesses if ute exemptions aren\u2019t sensible, and about the policy driving up used-petrol prices or creating supply shocks that hit household budgets.",
+      "score": 3.104,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I\u2019m opposed to the ban as it stands \u2014 I\u2019m all for cleaner cars but this feels rushed without proper ute/tradie exemptions and reliable country charging. I run my own small tradie business and my ute is my livelihood for towing, tool storage and weekend projects, so the $60K cap and patchy rural chargers would leave me out of pocket and stranded. If the government commits to genuine exemptions for work vehicles, a realistic timeframe and a concrete rural charging rollout, I\u2019d be more willing to back a transition.",
+      "score": 2.534,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I\u2019m opposed \u2014 I\u2019m a weekend tradie/DIYer who relies on a hard\u2011working ute for towing, site runs and trips to the local hardware, and a blanket ban by 2030 with a $60K cap won\u2019t fit my needs or budget. The $10,000 rebate and $4 billion for chargers sound helpful in theory, but the timeline is too tight and regional charging and heavy\u2011duty ute options aren\u2019t guaranteed, which risks hurting small businesses and country communities. I\u2019d back sensible incentives and clear exemptions for trades and rural users, but not a rushed ban that leaves us stranded.",
+      "score": 2.791,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I mostly support it \u2014 it\u2019s bold climate action and the $10k subsidy plus $4B for chargers actually makes owning an EV feel possible for my generation. Personally I\u2019m excited (EVs look sick and feel like the future), but low-key worried that prices will still be out of reach, chargers won\u2019t be reliable outside the city, and trades/ regional communities might get left behind. I just hope the rollout is fair, fast, and includes real support for small businesses and battery recycling so it\u2019s not just cool tech for rich people.",
+      "score": 3.39,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I\u2019m broadly supportive of moving to EVs \u2014 I love new tech and cleaner air \u2014 but I\u2019m wary of an outright ban if the rollout isn\u2019t practical. The A$10,000 rebate helps a lot on my ~A$76k budget, and I\u2019d consider an EV for my daily commute and home charging, but the sub-A$60k cap and shaky plans for rural charging and ute/trade use could leave small businesses and regional folk stranded. My big concerns are whether the government can actually deliver reliable regional infrastructure, fair exemptions for tradies, and avoid fleet shortages or hidden costs down the track.",
+      "score": 3.111,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it \u2014 feels like the government is pushing an agenda that'll squeeze working families and tradies, not the big polluters. At my income I can't afford a new EV even with a $10k rebate, I rent and need a reliable ute for odd jobs, and I don't trust that the $4bn will actually deliver chargers where I need them. Seems more likely to help carmakers and green lobbyists than people like me unless they guarantee practical exemptions and real rural infrastructure first.",
+      "score": 2.138,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I broadly support the policy \u2014 phasing out new petrol/diesel cars is the right climate move and the A$10,000 subsidy plus A$4 billion for regional chargers will help accelerate the transition. Personally, as a metro homeowner who can easily charge at home and follows tech trends, I\u2019d likely benefit and welcome cleaner air and lower running costs, but I\u2019m concerned the 2030 timetable and the A$60k cap may leave regional communities, tradespeople (utes) and lower-income households stranded. The government must speed up charging roll-out, clarify fair exemptions and provide targeted support for small businesses and workers to ensure a just transition.",
+      "score": 3.511,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I broadly support the move \u2014 it\u2019s a bold, tech-forward step that aligns with climate goals and I\u2019m excited about cleaner, smarter cars and better charging for long trips. Personally I can afford to switch and welcome the subsidy and the A$4 billion rollout, though the A$60k cap rules out many premium EVs I\u2019d consider and may distort the market. My main concern is practical: the government must sort ute/trades exemptions and deliver reliable rural charging and small\u2011business assistance so regional communities and tradies aren\u2019t left behind.",
+      "score": 3.538,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I\u2019m broadly opposed \u2014 I back reducing emissions but this feels heavy\u2011handed and rushed, especially for regional folks and tradies who need utes and long\u2011range reliability. Personally I\u2019m on a tightish budget and often tow and do DIY runs to the hardware, so a new EV under $60K with charging gaps isn\u2019t realistic for me; the $10K rebate helps but won\u2019t cover the practical loss of choice or the hit to small businesses if exemptions aren\u2019t nailed down. My main concern is the rollout: it must include genuine rural charging, sensible exemptions for tradespeople, and a phased approach so families and small operators aren\u2019t unfairly hammered.",
+      "score": 3.194,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I strongly support the ban \u2014 it\u2019s a decisive, necessary step on climate that the market and public health demand, and the A$10,000 subsidy plus A$4 billion for chargers is the kind of policy push we need. As a Sydney renter who wants to switch to an EV, the subsidy helps but I worry about practical charging access in apartment living, supply-chain constraints and the health of a viable second\u2011hand EV market. I\u2019m sympathetic to regional and trades concerns \u2014 the government must pair this with well\u2011targeted transitional support for utes and small businesses and a rapid, equitable roll\u2011out of chargers so rural communities aren\u2019t left behind.",
+      "score": 2.707,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I\u2019m against this \u2014 it feels like government overreach that\u2019ll mostly help city folk and car companies while leaving people like me worse off. I\u2019m on a fixed low income out in the sticks and can\u2019t afford a new EV even with A$10,000 off, and A$4 billion promised for chargers won\u2019t mean much if charging\u2019s still sparse on long regional runs. I\u2019m worried for tradies and small businesses with the ute rules up in the air and I resent being pushed into an expensive change that\u2019s not practical for rural life.",
+      "score": 2.753,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I\u2019m cautiously supportive because we need to tackle climate change, but as someone living with my parents on a tight budget the $10,000 subsidy might still not make EVs affordable for our family and many others. I worry the $60,000 cap and slow rollout of chargers \u2014 especially outside the city \u2014 will leave tradespeople, regional communities and budget buyers stranded. The idea is good, but the government must make sure cheaper models, used EVs and real charging infrastructure are available so ordinary families aren\u2019t forced into hardship.",
+      "score": 3.062,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I broadly support the ban and the A$10,000 EV incentive \u2014 it\u2019s sensible climate action and would make me much more likely to buy an EV for my city life, plus the charging pledge is encouraging. I\u2019m hopeful but cautious: the policy needs clear help for tradies and regional communities, a fast, reliable charger rollout, and measures to keep EVs affordable for lower\u2011income households and support battery recycling/used\u2011car supply.",
+      "score": 3.738,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I broadly support the ban and the incentives \u2014 it\u2019s the kind of decisive climate action we need and as an inner\u2011city resident I\u2019d happily switch to an EV for cleaner air and lower running costs. I worry the A$10,000 subsidy and A$60,000 cap won\u2019t be enough to make EVs accessible to everyone, and the $4 billion pledge and ute/tradesperson exemptions must be genuinely fit for purpose so rural communities and small businesses aren\u2019t left stranded. I\u2019d also want clear plans on battery recycling, ethical supply chains and stronger public\u2011transport investment to make this a fair, long\u2011term transition.",
+      "score": 3.801,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I broadly support the direction \u2014 cutting emissions makes sense and the A$10,000 subsidy plus A$4bn for charging shows commitment \u2014 but it\u2019s an ambitious timeline that needs careful execution. Personally, as a family-focused professional in Sydney\u2019s suburbs I\u2019d be open to switching to an EV if affordable models are actually available under A$60,000 and home or regional charging is reliable, but I\u2019m worried about supply, resale values and apartment/home charging logistics. I\u2019m also concerned about fairness for regional communities and tradies who rely on utes \u2014 exemptions or tailored support and clear transition plans for small businesses will be crucial.",
+      "score": 3.063,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it \u2014 I\u2019m proud of my ute and use it every weekend for DIY jobs and hauling gear, and a blanket 2030 ban or a subsidy capped at A$60,000 won\u2019t help most tradies or rural families. The A$10,000 rebate and A$4 billion for chargers sound good on paper, but charging reliability, towing range, servicing and the price of suitable EV utes in regional areas are huge unanswered problems. I\u2019d back a practical, technology\u2011neutral transition with clear exemptions and proper rural infrastructure funding before taking away people\u2019s choice.",
+      "score": 2.827,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it \u2014 feels like another green grab that'll punish people on low incomes who can't afford fancy new cars, even with a $10,000 subsidy that barely touches the price and means nothing if you rent and can't install a charger. I don't trust the government to make this even or useful \u2014 $4 billion for regional charging won't help city renters like me, and the ute/tradie debate just shows they're out of touch with how small businesses and ordinary blokes actually get by. I prefer simple petrol cars, I don't want to mess with dodgy chargers or expensive battery replacements, and this just makes life harder for folks already doing it tough.",
+      "score": 2.536,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I support the shift to cleaner vehicles, but the urban/regional split changes my view: EVs work brilliantly in cities with home and workplace charging, whereas many regional drivers need longer range, heavy\u2011duty utility and reliable fast chargers that simply aren\u2019t there yet. I only back aggressive electrification policy if it comes with targeted investment in regional fast chargers, incentives for utes and work vehicles, and community energy programs \u2014 otherwise it risks entrenching disadvantage for country communities.",
+      "score": 3.186,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "I\u2019m pro\u2011electric in the city \u2014 dense living, predictable commutes and plenty of destination chargers make EVs a smart, lower\u2011hassle choice for someone like me. But I\u2019m wary of one\u2011size\u2011fits\u2011all mandates that ignore regional realities: sparse fast\u2011charging and long distances still make ICE or hybrid options more practical out bush. I\u2019d back market\u2011driven rollout and targeted public co\u2011investment on highways and regional hubs so rural drivers aren\u2019t disadvantaged.",
+      "score": 3.483,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "Living in Melbourne I\u2019m broadly supportive \u2014 home charging and city networks make EVs practical and cheaper to run for our family. However I worry about regional Australia where fast chargers are sparse and long distances or heavy towing make EV utility uncertain. I\u2019d back the transition only if policy and industry fast-track chargers and affordable electric utes so regional households aren\u2019t left behind.",
+      "score": 3.203,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Living out here, long distances, spotty charging and the need for a ute that can tow or work on the farm make me wary of a fast, blanket push to EVs. I oppose policies that assume urban charging solves regional problems \u2014 don\u2019t want my family stuck on the side of the highway because policy didn\u2019t account for where we live and what we need. I\u2019d support a gradual transition tied to real investment in fast chargers on country routes and incentives for practical EV utes so households like mine aren\u2019t left behind.",
+      "score": 3.085,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "No drama with EVs in the city \u2014 chargers at shopping centres and my mate\u2019s apartment make them fine for nights out and footy trips. But out in regional areas the charging network is patchy, ranges and towing aren\u2019t always up to scratch, so I\u2019m against any one-size-fits-all push until governments and companies actually build reliable rural chargers and make vehicles useful for country work. I\u2019m not keen on being stuck paying for half-baked policy while big firms sit on profits.",
+      "score": 2.798,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Living out here, charging is patchy and cars need to cover long distances and tow \u2014 something many current EVs and the charger network don't reliably do, so it makes me uneasy. I don't support a blanket push to EVs until there's a proper, well-funded rollout of chargers and tougher, rural-suitable vehicles and servicing in regional areas. If government and industry actually backed fair infrastructure and incentives for country drivers, I'd be willing to consider it, but I'm sceptical until I see real action.",
+      "score": 2.842,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I can see the benefit of EVs in the city where fast chargers and short trips make them practical, but I worry for people in regional areas \u2014 long distances and very few chargers make EVs less useful for family visits or work outside the city. I support a switch to electric only if the government invests properly in regional fast-charging and helps low-income households with home chargers; otherwise it unfairly hurts country families and students like me who need reliable, affordable transport.",
+      "score": 2.83,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I\u2019m all for EVs in the cities where there\u2019s good home and public charging and most trips are short, but I\u2019m wary of a blanket push that ignores regional Australia \u2014 our country folk rely on utes, long ranges and towing for work, and charging deserts would leave them stranded. So I support targeted electrification in urban areas and investment in rural charging and suitable vehicle types first, but oppose forcing a one-size-fits-all transition before that infrastructure and utility are sorted.",
+      "score": 3.051,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "Living in Brisbane I can see chargers popping up, but as a renting mum with a big family I still worry about where we'd plug in on weekends or road trips \u2014 regional towns are way worse for chargers and long distances matter for hauling kids and gear. I\u2019d oppose any blanket push to force EV adoption without big government investment in regional charging, subsidised home-charging for renters, and realistic support for family-sized vehicles. I\u2019d support the shift only if it actually made running a car cheaper and usable for families outside the city too.",
+      "score": 2.369,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Living out in a regional/coastal town, I see a clear split: city folks can usually plug in at home or find chargers easily, but out here long distances, towing needs and spotty fast-charger coverage make electric cars less practical. I don't support a rushed push to EVs or mandates until there's a reliable, well-funded charging network across regional highways and sensible solutions for people who need a ute or tow trailer. If government and industry commit to that infrastructure and help with home charging costs, I'd consider supporting a gradual transition.",
+      "score": 3.464,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Urban areas with good charging access and short daily trips make EVs practical, so I\u2019m broadly supportive of them in cities. In regional areas, however, patchy chargers, long distances and the need to tow or do heavy work make EVs less reliable for family life, so I oppose blanket EV-only pushes until infrastructure and utility models improve. I\u2019d back targeted investment and incentives to roll out fast chargers and tougher utility EVs in the regions first so families aren\u2019t stranded or hit harder while paying a mortgage.",
+      "score": 2.628,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Out here in regional NSW/Sunshine Coast there\u2019s a real difference \u2014 city drivers can charge up easy, but we haven\u2019t got a reliable fast\u2011charger network and we still need long\u2011range utes for towing and farm work. For that reason I oppose a rush to EVs as a blanket policy \u2014 it\u2019s impractical for country folk until charging and vehicle utility are sorted. I\u2019d consider an EV as a second car or if a rugged, long\u2011range ute becomes available and I can charge it easily at home (ideally on cheap solar).",
+      "score": 3.14,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Regional life makes me sceptical \u2014 chargers are few and distances long, so an EV wouldn\u2019t do the heavy work, towing or long runs I need, which means it\u2019s impractical for most country folks. In towns and cities it\u2019s more workable because charging and short trips suit EVs, but I\u2019m still worried about renters and pensioners who can\u2019t install a charger or afford the price tag. I don\u2019t support a one-size-fits-all push to electric until charging, utility and affordability for regional and low-income households are actually fixed.",
+      "score": 3.014,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "Urban drivers already get the biggest benefits from EVs \u2014 convenient overnight charging, dense public networks and shorter daily trips \u2014 while regional drivers face sparse fast-charging, longer distances and tougher payload/towing needs that make EVs less practical today. I support the EV transition, but only if policy and industry prioritise equitable rollout: rapid, reliable long\u2011range chargers on country routes, targeted incentives for regional households and work vehicles, and transitional support for efficient hybrids where needed. Leaving regional communities behind would be an unfair social and environmental outcome.",
+      "score": 3.328,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "Urban living makes EVs a no-brainer for me \u2014 easy home charging, short commutes, and fast chargers in the city maximize their convenience and total-cost benefits. But in regional QLD/WA/NT the limited fast-charger network and long towing/remote-range needs reduce vehicle utility and create real adoption barriers for families like mine. I support the transition only if it's paired with serious investment in regional fast-charging, incentives for long-range/tow-capable EVs (or alternatives like hydrogen for heavy use), and programs to combine home solar+battery to keep costs and reliability strong for country households.",
+      "score": 3.538,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Urban areas make sense \u2014 plentiful home and public charging means EVs are practical for family life, so I support faster uptake there. I oppose blanket mandates that ignore regional realities: long distances, sparse fast chargers and unreliable infrastructure make EVs a poor fit for many country families and could compromise safety and utility. I\u2019d back targeted funding and private incentives to build reliable regional charging rather than one-size-fits-all rules from government.",
+      "score": 2.956,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "I think electric cars make sense in the city where chargers are common and trips are short, but out here in regional NSW/QLD/VIC they\u2019re a worry \u2014 chargers are few and distances, towing and rough work demand petrol or diesel. I don\u2019t support a one-size-fits-all push to ban conventional vehicles until there\u2019s proper rural charging, reliable range and incentives for country-friendly EVs. Gradual adoption with real investment in regional infrastructure would get my support.",
+      "score": 2.551,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "I support the EV transition overall \u2014 in the city charging is easy, overnight home or rapid public chargers make EVs genuinely convenient for my lifestyle. But I\u2019m wary of one-size-fits-all policies because regional drivers face real utility limits: long distances and patchy fast\u2011charging make EV ownership less practical outside metro areas. So I back the shift if it includes serious investment in regional fast chargers and tailored incentives, otherwise I\u2019d oppose rolling out mandates that strand rural drivers.",
+      "score": 3.387,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I support the EV transition in principle, but urban\u2013regional disparities seriously shape my view: inner\u2011city residents like me have convenient overnight and public charging, whereas regional Australians often face long distances, scarce fast chargers and a practical need for utes and high\u2011payload vehicles. I\u2019d only back aggressive mandates if paired with a rapid, well\u2011funded rollout of highway fast chargers, incentives and industrial support for EV utes/long\u2011range models, and programs to retrofit multi\u2011unit dwellings; without that, the shift risks deepening inequity and reducing vehicle utility for country communities.",
+      "score": 3.116,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I support electric vehicles in the city where charging is easier and daily driving distances fit an EV \u2014 it saves money on fuel and suits my budget-conscious life in Melbourne/Sydney. I worry about regional areas though: long distances, few fast chargers and the need to carry family or goods make EVs less useful there, so I oppose policies that push EVs without building rural charging and affordable options. If the government improves regional infrastructure and helps make second-hand EVs cheaper, then I would feel more comfortable supporting the switch everywhere.",
+      "score": 2.867,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "Living in Sydney I find EVs very practical\u2014shorter commutes, plenty of inner-city chargers (though apartment charging needs better workplace/strata solutions) \u2014 so I support the transition. But regional drivers face long distances, sparse fast chargers and heavier vehicle needs, which makes EVs less useful there and risks leaving rural communities behind. I support electrification only if governments and industry commit to a rapid rollout of reliable fast-charging corridors, incentives for regional uptake, and solutions for high\u2011use/towing vehicles.",
+      "score": 3.099,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "I support the EV transition for cities \u2014 charging access, short daily ranges and my lifestyle make EVs practical and cleaner for urban living. But regional Australia still has patchy fast-charger coverage and long-distance driving needs, so a rapid urban-first rollout risks leaving regional communities worse off. I back the shift only if it\u2019s paired with targeted investment in highway fast chargers, incentives or interim PHEV solutions for country drivers, and programs that avoid creating an urban\u2013regional mobility divide.",
+      "score": 3.442,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Urban households generally have good access to chargers and short daily trips, so EVs make sense for city families like mine. Regional areas, with long distances, sparse charging and occasional power reliability issues, make EVs less practical for family utility \u2014 I oppose blanket mandates that ignore those realities. I do support targeted investment and incentives to build reliable regional charging before any strict transition is forced.",
+      "score": 3.051,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Urban areas are fine \u2014 dense charging networks and shorter daily trips make EVs practical and I\u2019d support policies encouraging uptake there. I oppose blanket mandates that don\u2019t account for regional Australia, where long distances, towing needs and patchy fast-charging make EVs less useful for families and small businesses. Support should be conditional: fund rapid highway and town charging rollouts and keep sensible transitional options (hybrids or longer-range models) until regional utility is reliably solved.",
+      "score": 3.398,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I broadly support electrification, but only if policy recognises the stark urban\u2013regional divide: cities generally have more fast chargers and short-trip utility, while many regional households need longer range, towing capability and reliable chargers on remote routes. Without targeted investment in regional fast\u2011charging, incentives for heavy\u2011duty EVs and support for home charging in rental/remote properties, the shift will be unfair and impractical for country drivers. So I back the transition \u2014 provided it\u2019s equitable and well\u2011planned for regional needs.",
+      "score": 3.265,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Makes me mad \u2014 in the city there might be chargers in the CBD but I\u2019m renting on the urban fringe with no driveway, so I can\u2019t plug in even if I wanted to. Out in the regions chargers are patchy and distances are long, so EVs lose the utility a normal petrol ute gives me for weekend trips or towing \u2014 that\u2019s why I oppose pushing EVs before proper charging and real help for people like me. Don\u2019t shove expensive tech on renters and low-income folks who\u2019d be left stranded or out of pocket.",
+      "score": 2.911,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "I live on the city fringe renting in Brisbane and can\u2019t charge at home, so EVs look useless for the way I live \u2014 long trips to family or work would be a nightmare with patchy chargers. I oppose pushing electrification now because the infrastructure favours rich inner-city people and leaves regional and low-income renters out in the cold. I might grudgingly support it if the government actually installed reliable fast chargers across regional routes and paid to retrofit rental buildings, but not before.",
+      "score": 2.5,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "Urban areas generally have better charger density for day-to-day use but many apartment dwellers still lack reliable home charging, while regional and remote drivers face long distances and sparse fast-charging that limit vehicle utility. I support the EV transition in principle but oppose one-size-fits-all mandates that ignore these practical and equity differences. I favour targeted investment in regional fast chargers, incentives for long-range or heavy-duty EVs, and flexible timelines so rural communities aren\u2019t left behind.",
+      "score": 3.475,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Living out in the regions, I see this as another big burden \u2014 cities can get away with EVs because chargers are close, but out here we need long range, towing and places that\u2019ll actually work when you\u2019re hours from town. I oppose any one-size-fits-all push to electric cars until the government (and those big companies) properly fund reliable charging, longer-range vehicles and support for rural utility needs \u2014 otherwise it just leaves country folk paying more for less.",
+      "score": 2.739,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I support the shift to electric vehicles overall because in urban areas charging access and shorter daily trips make EVs more convenient, cheaper to run, and ideal for a tech-forward family like mine. However, I\u2019m concerned about regional and remote gaps\u2014long distances, towing needs and sparse fast-charger coverage limit vehicle utility there\u2014so I oppose one-size-fits-all mandates unless matched with targeted investment in fast chargers, high-capacity batteries, and incentives for utes/hybrids that suit regional use. With the right infrastructure and policy tweaks, I\u2019m confident electrification can work for both city and country.",
+      "score": 3.444,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Living regionally, charging is patchy and many of us tow, haul or do long drives \u2014 EVs in their current form often don't suit that utility, so I'm opposed to a rapid, forced switch. In cities, with apartments and short trips plus better public chargers, EVs make more sense and uptake there is understandable. I support a gradual, practical rollout that fixes rural charging and offers vehicles that meet tradie and towing needs before any mandates.",
+      "score": 3.412,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I broadly support the move to electric vehicles, but it only wins my backing if policymakers close the urban\u2013regional divide in charging access and vehicle capability. Urban drivers with off\u2011street parking will benefit first, yet many regional households face long distances, towing and payload needs that current charging networks and battery ranges struggle to meet \u2014 so I favour targeted investment in fast\u2011charging corridors, incentives for suitable long\u2011range or plug\u2011in options, and equity measures to ensure country Australians aren\u2019t left behind.",
+      "score": 3.903,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I\u2019m keen on EVs for city life \u2014 charging at apartments, shopping centres and even pubs suits my nightlife and takeaway habits. But I\u2019m wary of blanket rules that ignore regional Australia: spotty chargers, long distances and towing needs make EVs less practical outside cities. I support electrification in urban areas and stronger investment/incentives to build regional fast-charging and high-range/ute EV options, and oppose any policy that rushes an urban-first rollout without fixing rural access.",
+      "score": 2.92,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I support EVs for urban and suburban families \u2014 cheaper running and servicing, easy home charging and predictable daily ranges fit our budget-first, kids-on-the-school-run life. I oppose any blanket push to electrify without major investment in fast chargers and longer-range options for regional and remote areas, because long distances and sparse charging make EVs less useful and risk higher ownership costs or downtime. Policy should prioritise charging infrastructure on regional highways and targeted incentives for suitable long-range vehicles before expecting wide regional uptake.",
+      "score": 3.707,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Urban areas make EV ownership practical \u2014 easy overnight charging at home or plenty of public chargers for short commutes \u2014 but regional and rural Australia still struggles with long distances, towing needs and patchy fast\u2011charger coverage. I support electrification where it works, but I oppose blanket mandates that leave country households stranded; the government must fund fast chargers, range\u2011capable vehicles and transitional options (hybrids/efficient petrol) for regional users before pushing everyone to go electric.",
+      "score": 3.123,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Urban areas will adapt quickly \u2014 plenty of short trips, home or street charging and dense public chargers make EVs practical. I support EV uptake in cities but oppose one\u2011size\u2011fits\u2011all mandates that ignore regional Australia\u2019s long distances, limited fast\u2011chargers and the need for towing/trade\u2011vehicle utility. Fix the network and offer incentives for long\u2011range/tow\u2011capable EVs before forcing rural households and tradies into them.",
+      "score": 3.546,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I support the electric shift overall \u2014 in cities like Sydney/Melbourne chargers are easy to find and EVs fit my lifestyle and short trips. I oppose any rollout that ignores regional Australia: without reliable fast chargers and incentives for long-range vehicles, people outside cities lose utility and road-trip freedom. Funded regional charging corridors and local incentives would make the transition fair and actually work for everyone.",
+      "score": 2.732,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "Urban drivers generally have it easier \u2014 home charging, apartment-friendly chargers and denser public fast-charger networks make EVs practical for city life, while regional motorists face long distances, scarce fast chargers and real needs like towing that current EVs don\u2019t always meet. I support the shift to electric vehicles, but only if governments stop pretending one policy fits all and actually fund rural fast chargers, incentives for country buyers and allowances for work-grade utes; otherwise I\u2019d oppose blanket mandates that leave regional Australians stranded.",
+      "score": 3.039,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Urban folks might manage \u2014 there are more chargers in the CBDs \u2014 but as a renter with kids I still can\u2019t rely on overnight home charging in apartments, and that\u2019s a big problem. Regional areas are worse: long distances, few fast chargers and the need to tow or carry gear makes EVs impractical for many families. I oppose a one-size-fits-all push to EVs until the government funds real charging infrastructure for renters and regional towns and makes affordable EVs or subsidies available for low-income households.",
+      "score": 3.054,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "I broadly support the shift to electrification for its climate and tech benefits, but the urban\u2013regional divide matters: city residents can charge at home and use frequent public chargers, whereas regional drivers need reliable long-range, towing capability and sparse fast-charging networks. I oppose one\u2011size\u2011fits\u2011all mandates that leave country communities stranded \u2014 policy should pair urban uptake with targeted investment in regional fast chargers, grid upgrades, and transitional vehicle options (or alternative fuels) where EV utility is currently limited. Equity and practicality must guide the rollout.",
+      "score": 3.548,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Urban areas already make EV ownership smooth \u2014 dense charging, shorter trips and apartment solutions mean EVs deliver on convenience and status. In regional Australia, long distances and patchy fast-charging seriously reduce vehicle utility, so I oppose one\u2011size\u2011fits\u2011all mandates without upfront regional infrastructure investment. I support targeted funding and incentives to build fast chargers along highways and in towns so EVs become equally practical nationwide.",
+      "score": 3.521,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "In the city EVs make sense \u2014 plenty of chargers and short trips \u2014 but out bush long distances, scarce fast chargers and the need for utes or towing make them less practical and risk getting you stranded. I oppose one\u2011size\u2011fits\u2011all mandates that ignore regional realities. I\u2019d support EV transition only if there's serious investment in regional fast chargers, better-range vehicles for country work, and help for homeowners to install chargers.",
+      "score": 2.92,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "Urban drivers in cities like Sydney benefit from shorter trips and growing public/private charging options, though apartment living demands smart, accessible charging solutions. Regional Australia faces real barriers \u2014 sparse fast chargers, longer distances and weaker grids make pure EVs less practical without targeted investment. I support the EV transition, but only if federal and state policy prioritise equitable charging rollout, grid upgrades and appropriate vehicle solutions for regional needs so the shift is both effective and socially just.",
+      "score": 3.061,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "In the city you might manage with a slow trickle at public chargers or home units, but out here in regional NSW/Vic/QLD charging is patchy, distances are big and I need a ute that can tow \u2014 EVs often don't cut it. I don't back a one-size-fits-all push to electric cars until governments and firms actually build reliable long\u2011range charging, make electric utes that do the job, and stop shoving costs onto poor blokes like me. So I won't support blanket mandates; I'll only support it if they sort out regional charging and vehicle utility first.",
+      "score": 2.88,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I support EVs for city life in Melbourne/Sydney where short trips and growing chargers fit my budget and apartment living, but I worry about regional areas where chargers are sparse and people need long-range, reliable vehicles for family visits. As someone who often drives with family to see relatives outside the city, cost and utility matter more than just green labels. I oppose policies that push EVs everywhere before building affordable charging and long-range options for regional communities.",
+      "score": 3.304,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Living in Melbourne, I see clearly that urban drivers generally have better access to charging (home, workplace and growing public fast-charging), while regional motorists face long distances and patchy networks that limit vehicle utility. I support targeted policies that recognise this \u2014 funding fast chargers along regional corridors and flexible incentives for longer\u2011range EVs or plug\u2011in hybrids \u2014 and I oppose one\u2011size\u2011fits\u2011all mandates that would unfairly burden country households. With the right investments, we can make EVs work for both city and country.",
+      "score": 3.227,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Urban drivers benefit hugely from easy access to home and public charging, so EVs make immediate sense there; regional Australians face real gaps \u2014 long distances, fewer chargers, heavier-utility needs (towing, utes) \u2014 that can make EVs less practical today. I support the move to electric vehicles, but oppose a one-size-fits-all rollout: it must be paired with targeted investment in rural charging networks, grid upgrades, and support for appropriate vehicle technologies (including cleaner alternatives for heavy-use work vehicles) so regional communities aren\u2019t left behind.",
+      "score": 3.246,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Urban adoption makes sense to me \u2014 dense charging networks, shorter daily driving and reliable overnight home charging suit families and commuters. I\u2019m cautious about pushing EVs in regional Australia until fast chargers are widespread and electric vehicles match the range and towing/utility rural drivers need. So I support rapid urban electrification but oppose one-size-fits-all mandates without targeted investment to make EVs genuinely practical for regional users.",
+      "score": 3.255,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I\u2019m all for EVs in the city where overnight home charging and short commutes make them sensible and cheap to run. Out here in regional Australia, long distances, towing a trailer or hauling a ute and scarce fast chargers make EVs less practical, so I\u2019d oppose blanket mandates that don\u2019t account for that. I support targeted investment in regional fast-charging, incentives for EV utes and a staged transition so country families and tradies aren\u2019t left stranded.",
+      "score": 3.009,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "I oppose it. Living on a tight rental income on the urban fringe, I can\u2019t install a charger and public chargers are patchy, and out in the regions there are huge gaps on long trips \u2014 EVs as pushed now just don't meet my needs or budget. Feels like another fancy option for people with garages and money, not something set up for ordinary renters or country folks.",
+      "score": 2.606,
+      "source": "survey"
+    }
+  ],
+  "community_scores": {
+    "Leading Lifestyles": {
+      "mean": 3.272,
+      "std_dev": 0.299,
+      "pct_positive": 22.7,
+      "pct_negative": 0.0,
+      "count": 22
+    },
+    "Metrotechs": {
+      "mean": 3.255,
+      "std_dev": 0.269,
+      "pct_positive": 21.4,
+      "pct_negative": 0.0,
+      "count": 14
+    },
+    "Aspirationals": {
+      "mean": 3.299,
+      "std_dev": 0.283,
+      "pct_positive": 28.6,
+      "pct_negative": 0.0,
+      "count": 14
+    },
+    "Hearth and Home": {
+      "mean": 2.853,
+      "std_dev": 0.385,
+      "pct_positive": 5.6,
+      "pct_negative": 16.7,
+      "count": 18
+    },
+    "Doing Fine": {
+      "mean": 3.038,
+      "std_dev": 0.356,
+      "pct_positive": 8.3,
+      "pct_negative": 8.3,
+      "count": 12
+    },
+    "Fair Go": {
+      "mean": 2.849,
+      "std_dev": 0.376,
+      "pct_positive": 5.0,
+      "pct_negative": 10.0,
+      "count": 20
+    }
+  },
+  "simulation_mode": "full"
+}

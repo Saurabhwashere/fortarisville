@@ -1,0 +1,11 @@
+{
+  "id": "1022ec49-c09b-48dc-b071-2adcb797c8e8",
+  "project_id": "ccdcf0ec-1991-42d7-9f9e-e9ed6ce32ee3",
+  "status": "running",
+  "config": {
+    "population_size": 500,
+    "rounds": 10,
+    "seed_text": "The Australian federal government announced a housing affordability package that increases high-density apartment approvals by 40% in inner-city suburbs of Sydney, Melbourne and Brisbane and rezones previously single-dwelling land. It offers a $50,000 deposit grant to first home buyers funded by a new 2% annual land tax on investment properties over $2 million and limits negative gearing to one investment property per household, aiming to add 300,000 dwellings over five years."
+  },
+  "created_at": "2026-03-14T22:20:22.772942"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "pricing_sensitivity",
+  "name": "Pricing Sensitivity",
+  "description": "Test how different consumer segments respond to a price change, new pricing model, or price announcement for an existing product or service.",
+  "seed_text_placeholder": "Describe the product or service and the specific pricing change. Include: what the product does, the current price (if known), the new price or model, and any justification provided.",
+  "example_seed_text": "A major Australian health insurer is increasing hospital cover premiums by an average of 5.8% from April 1st — above the government-approved average of 3.4% for the industry. The insurer cites rising hospital costs, ageing membership, and record claims volumes as justification. Bronze tier policies move from $145/month to $153/month; Gold tier from $310/month to $328/month.",
+  "suggested_population_size": 500,
+  "suggested_rounds": 4,
+  "demo_population_size": 50,
+  "demo_rounds": 3,
+  "axes_hints": [
+    "Perceived fairness of the price increase",
+    "Intent to switch provider or downgrade cover",
+    "Trust in the provider's stated justification",
+    "Financial strain and cost-of-living sensitivity",
+    "Value perception relative to competing alternatives"
+  ],
+  "anchor_context": "price acceptance and likelihood to remain a customer"
+}

@@ -1,0 +1,144 @@
+{
+  "id": "c0653a4d-c310-428a-a5f0-042736edc75e",
+  "name": "EV Transition Mandate 2030",
+  "status": "graph_ready",
+  "created_at": "2026-03-15T00:55:53.954272+00:00",
+  "graph_id": "c0653a4d-c310-428a-a5f0-042736edc75e",
+  "graph": {
+    "project_id": "c0653a4d-c310-428a-a5f0-042736edc75e",
+    "entities": [
+      {
+        "name": "Australian Federal Government",
+        "type": "Government",
+        "description": "National government that announced the 2030 ban and is implementing associated incentives and investments."
+      },
+      {
+        "name": "Ban on sale of new petrol and diesel passenger vehicles by 2030",
+        "type": "Policy",
+        "description": "Policy to prohibit the sale of new petrol and diesel passenger vehicles in Australia from 2030 onward."
+      },
+      {
+        "name": "Electric Vehicles (EVs)",
+        "type": "Vehicle/Technology",
+        "description": "Battery-electric passenger vehicles targeted for increased uptake under the policy and incentive measures."
+      },
+      {
+        "name": "Internal Combustion Engine (ICE) passenger vehicles",
+        "type": "Vehicle/Technology",
+        "description": "Petrol and diesel passenger vehicles that will be subject to the sales ban."
+      },
+      {
+        "name": "EV subsidy ($10,000 for EVs under $60,000)",
+        "type": "Financial incentive",
+        "description": "A $10,000 purchase subsidy available for electric vehicles priced below $60,000 to improve affordability."
+      },
+      {
+        "name": "Charging infrastructure investment ($4B for regional and rural areas)",
+        "type": "Investment/Infrastructure",
+        "description": "$4 billion pledged to expand EV charging infrastructure specifically in regional and rural Australia."
+      },
+      {
+        "name": "Ute and tradesperson vehicle exemptions under review",
+        "type": "Policy issue",
+        "description": "Ongoing review considering exemptions or special rules for utility vehicles ('utes') and tradesperson vehicles given operational needs."
+      },
+      {
+        "name": "Climate groups",
+        "type": "Stakeholder/Advocacy group",
+        "description": "Environmental and climate advocacy organizations strongly backing the 2030 ban and supporting faster EV uptake."
+      },
+      {
+        "name": "Regional communities",
+        "type": "Stakeholder/Community",
+        "description": "Rural and regional residents and communities expressing significant opposition over practicality and access concerns."
+      },
+      {
+        "name": "Small business owners",
+        "type": "Stakeholder/Business",
+        "description": "Small businesses and sole traders worried about vehicle suitability, costs, and operational impacts, opposing the policy."
+      }
+    ],
+    "relationships": [
+      {
+        "from": "Australian Federal Government",
+        "to": "Ban on sale of new petrol and diesel passenger vehicles by 2030",
+        "relationship": "announced"
+      },
+      {
+        "from": "Australian Federal Government",
+        "to": "EV subsidy ($10,000 for EVs under $60,000)",
+        "relationship": "offers"
+      },
+      {
+        "from": "Australian Federal Government",
+        "to": "Charging infrastructure investment ($4B for regional and rural areas)",
+        "relationship": "pledged"
+      },
+      {
+        "from": "Australian Federal Government",
+        "to": "Ute and tradesperson vehicle exemptions under review",
+        "relationship": "is reviewing"
+      },
+      {
+        "from": "Ban on sale of new petrol and diesel passenger vehicles by 2030",
+        "to": "Electric Vehicles (EVs)",
+        "relationship": "promotes adoption of"
+      },
+      {
+        "from": "Ban on sale of new petrol and diesel passenger vehicles by 2030",
+        "to": "Internal Combustion Engine (ICE) passenger vehicles",
+        "relationship": "bans sale of"
+      },
+      {
+        "from": "EV subsidy ($10,000 for EVs under $60,000)",
+        "to": "Electric Vehicles (EVs)",
+        "relationship": "applies to EVs priced under $60,000"
+      },
+      {
+        "from": "Charging infrastructure investment ($4B for regional and rural areas)",
+        "to": "Regional communities",
+        "relationship": "targets investment in"
+      },
+      {
+        "from": "Charging infrastructure investment ($4B for regional and rural areas)",
+        "to": "Electric Vehicles (EVs)",
+        "relationship": "supports wider adoption of"
+      },
+      {
+        "from": "Ute and tradesperson vehicle exemptions under review",
+        "to": "Regional communities",
+        "relationship": "addresses concerns of"
+      },
+      {
+        "from": "Ute and tradesperson vehicle exemptions under review",
+        "to": "Small business owners",
+        "relationship": "responds to needs of"
+      },
+      {
+        "from": "Climate groups",
+        "to": "Ban on sale of new petrol and diesel passenger vehicles by 2030",
+        "relationship": "support"
+      },
+      {
+        "from": "Regional communities",
+        "to": "Ban on sale of new petrol and diesel passenger vehicles by 2030",
+        "relationship": "oppose"
+      },
+      {
+        "from": "Small business owners",
+        "to": "Ban on sale of new petrol and diesel passenger vehicles by 2030",
+        "relationship": "oppose"
+      }
+    ],
+    "scenario_summary": "The federal government has announced a policy banning the sale of new petrol and diesel passenger vehicles in Australia from 2030, accompanied by a $10,000 subsidy for EVs under $60,000 and a $4 billion pledge for regional and rural charging infrastructure. Exemptions for utes and tradesperson vehicles are under review; climate groups strongly support the policy while regional communities and small business owners strongly oppose it.",
+    "simulation_axes": [
+      "Urban vs regional/rural charging infrastructure availability and rollout speed",
+      "Affordability of EVs (subsidy adequacy and price cap effects)",
+      "Scope and eligibility of exemptions for utes/tradesperson vehicles",
+      "Political and social acceptance: climate advocacy support versus regional/small-business opposition"
+    ],
+    "zep_graph_id": "c0653a4d-c310-428a-a5f0-042736edc75e"
+  },
+  "population_size": 50,
+  "rounds": 2
+}

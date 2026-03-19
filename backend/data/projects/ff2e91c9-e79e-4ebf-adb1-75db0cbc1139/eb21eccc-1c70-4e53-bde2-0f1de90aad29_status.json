@@ -1,0 +1,10 @@
+{
+  "simulation_id": "eb21eccc-1c70-4e53-bde2-0f1de90aad29",
+  "round_current": 0,
+  "round_total": 1,
+  "agents_complete": 0,
+  "agents_total": 10,
+  "status": "failed",
+  "message": "No module named 'oasis'",
+  "community_sentiment": null
+}

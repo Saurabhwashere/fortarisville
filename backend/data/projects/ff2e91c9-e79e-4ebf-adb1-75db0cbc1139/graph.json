@@ -1,0 +1,155 @@
+{
+  "project_id": "ff2e91c9-e79e-4ebf-adb1-75db0cbc1139",
+  "entities": [
+    {
+      "name": "Australian Federal Government",
+      "type": "actor",
+      "description": "National policymaker that announced the new housing affordability policy and will administer tax offsets and grants."
+    },
+    {
+      "name": "New housing affordability policy",
+      "type": "policy",
+      "description": "Policy requiring new housing developments within 10km of a CBD to include at least 30% affordable units capped at 75% of median rent, plus tax offsets for developers and a $25,000 first-home-buyer grant for properties under $650,000."
+    },
+    {
+      "name": "New housing developments (within 10km of CBD)",
+      "type": "asset",
+      "description": "Residential projects located within 10 kilometers of central business districts that are subject to the policy requirements."
+    },
+    {
+      "name": "Developers",
+      "type": "actor",
+      "description": "Private developers and development firms responsible for financing, constructing and delivering new housing projects; eligible for tax offsets under the policy."
+    },
+    {
+      "name": "First home buyers",
+      "type": "actor",
+      "description": "Individuals or households purchasing their first property who may receive a $25,000 grant if the property price is under $650,000."
+    },
+    {
+      "name": "Affordable-unit requirement (>=30%)",
+      "type": "regulation",
+      "description": "Mandated minimum share of units in qualifying developments that must be designated affordable."
+    },
+    {
+      "name": "Rent cap (<=75% of median rent)",
+      "type": "regulation",
+      "description": "Maximum allowable rent for designated affordable units, set at 75% of local median rent."
+    },
+    {
+      "name": "Tax offsets for developers",
+      "type": "incentive",
+      "description": "Fiscal offsets provided to developers to compensate for additional costs of delivering affordable units."
+    },
+    {
+      "name": "$25,000 first home buyer grant (<=$650,000)",
+      "type": "incentive",
+      "description": "One-time grant aimed at first home buyers, conditional on the purchased property costing no more than $650,000."
+    },
+    {
+      "name": "Critics",
+      "type": "stakeholder",
+      "description": "Opponents of the policy who argue the requirements and caps will slow construction and reduce housing supply."
+    },
+    {
+      "name": "Supporters",
+      "type": "stakeholder",
+      "description": "Advocates of the policy who argue it is necessary to increase affordability and address the broader housing crisis."
+    },
+    {
+      "name": "Construction sector / Builders",
+      "type": "actor",
+      "description": "Contractors and subcontractors responsible for the physical construction whose capacity and timelines determine delivery speed."
+    },
+    {
+      "name": "CBD (Central Business District)",
+      "type": "location",
+      "description": "Urban center reference point used to determine which developments fall within the 10km policy radius."
+    },
+    {
+      "name": "Housing crisis",
+      "type": "context",
+      "description": "Wider market condition of insufficient affordable supply and high prices/rents motivating the policy debate."
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Australian Federal Government",
+      "to": "New housing affordability policy",
+      "relationship": "announced"
+    },
+    {
+      "from": "New housing affordability policy",
+      "to": "New housing developments (within 10km of CBD)",
+      "relationship": "applies to and imposes affordability and rent-cap requirements"
+    },
+    {
+      "from": "New housing affordability policy",
+      "to": "Developers",
+      "relationship": "offers tax offsets to incentivize compliance"
+    },
+    {
+      "from": "New housing affordability policy",
+      "to": "First home buyers",
+      "relationship": "provides $25,000 grant for eligible purchases under $650,000"
+    },
+    {
+      "from": "Affordable-unit requirement (>=30%)",
+      "to": "New housing developments (within 10km of CBD)",
+      "relationship": "mandates minimum share of units"
+    },
+    {
+      "from": "Rent cap (<=75% of median rent)",
+      "to": "Affordable-unit requirement (>=30%)",
+      "relationship": "limits the allowable rent for designated affordable units"
+    },
+    {
+      "from": "Tax offsets for developers",
+      "to": "Developers",
+      "relationship": "reduce net financial cost of delivering affordable units"
+    },
+    {
+      "from": "Developers",
+      "to": "New housing developments (within 10km of CBD)",
+      "relationship": "plan, finance and build"
+    },
+    {
+      "from": "Construction sector / Builders",
+      "to": "New housing developments (within 10km of CBD)",
+      "relationship": "execute construction and determine build pace"
+    },
+    {
+      "from": "New housing developments (within 10km of CBD)",
+      "to": "CBD (Central Business District)",
+      "relationship": "are located within a 10km radius of"
+    },
+    {
+      "from": "Critics",
+      "to": "New housing affordability policy",
+      "relationship": "argue it will slow construction and reduce supply"
+    },
+    {
+      "from": "Supporters",
+      "to": "New housing affordability policy",
+      "relationship": "argue it is necessary to tackle the housing crisis"
+    },
+    {
+      "from": "Housing crisis",
+      "to": "Supporters",
+      "relationship": "motivates advocacy for the policy"
+    },
+    {
+      "from": "$25,000 first home buyer grant (<=$650,000)",
+      "to": "First home buyers",
+      "relationship": "is available to eligible buyers"
+    }
+  ],
+  "scenario_summary": "The federal government has introduced a policy requiring new housing developments within 10km of CBDs to include at least 30% affordable units capped at 75% of median rent, while offering tax offsets to developers and a $25,000 grant to first home buyers for properties under $650,000. Supporters say the package is needed to address the housing crisis; critics warn it may slow construction and reduce supply.",
+  "simulation_axes": [
+    "Developer compliance cost vs. profitability (extent to which tax offsets offset added costs)",
+    "Construction speed vs. regulatory burden (impact of requirements on build timelines)",
+    "Affordability impact vs. housing supply (depth of rent reduction per unit vs. number of units delivered)",
+    "First-home-buyer eligibility vs. market prices (how grant cutoff interacts with local price distributions)"
+  ],
+  "zep_graph_id": null
+}

@@ -1,0 +1,152 @@
+{
+  "id": "ccdcf0ec-1991-42d7-9f9e-e9ed6ce32ee3",
+  "name": "Housing Affordability Package",
+  "status": "graph_ready",
+  "created_at": "2026-03-14T22:20:09.616886+00:00",
+  "graph_id": null,
+  "graph": {
+    "project_id": "ccdcf0ec-1991-42d7-9f9e-e9ed6ce32ee3",
+    "entities": [
+      {
+        "name": "Australian federal government",
+        "type": "Government",
+        "description": "The national government announcing and implementing the housing affordability package."
+      },
+      {
+        "name": "High-density apartment approvals",
+        "type": "Policy measure",
+        "description": "A proposed 40% increase in approvals for high-density apartments in targeted areas."
+      },
+      {
+        "name": "Inner-city suburbs (Sydney, Melbourne, Brisbane)",
+        "type": "Location",
+        "description": "Targeted inner-city areas in the three largest Australian cities where approvals and rezoning will be concentrated."
+      },
+      {
+        "name": "Previously single-dwelling land (rezoned)",
+        "type": "Land use",
+        "description": "Land currently zoned for single dwellings that the policy proposes to rezone for higher-density development."
+      },
+      {
+        "name": "First home buyers",
+        "type": "Demographic group",
+        "description": "Individuals or households purchasing their first home, eligible for the deposit grant."
+      },
+      {
+        "name": "First home buyer deposit grant ($50,000)",
+        "type": "Policy measure",
+        "description": "A $50,000 government-backed grant to assist first home buyers with deposits."
+      },
+      {
+        "name": "2% annual land tax on high-value investment properties",
+        "type": "Policy measure",
+        "description": "A new 2% per year land tax applied to investment properties valued over $2 million to fund the grant."
+      },
+      {
+        "name": "High-value investment properties (> $2M)",
+        "type": "Asset class",
+        "description": "Investment properties with assessed value above $2 million that are subject to the new land tax."
+      },
+      {
+        "name": "Negative gearing limit",
+        "type": "Policy measure",
+        "description": "A restriction limiting negative gearing tax benefits to one investment property per household."
+      },
+      {
+        "name": "Households (including investment property owners)",
+        "type": "Stakeholder",
+        "description": "Australian households, including those that own investment properties who will be affected by tax and gearing changes."
+      },
+      {
+        "name": "Developers/builders",
+        "type": "Stakeholder",
+        "description": "Private sector builders and developers responsible for constructing the new high-density dwellings."
+      },
+      {
+        "name": "Housing supply target (300,000 dwellings over 5 years)",
+        "type": "Policy goal",
+        "description": "The stated objective to add 300,000 new dwellings nationwide within five years."
+      }
+    ],
+    "relationships": [
+      {
+        "from": "Australian federal government",
+        "to": "High-density apartment approvals",
+        "relationship": "proposes 40% increase in"
+      },
+      {
+        "from": "High-density apartment approvals",
+        "to": "Inner-city suburbs (Sydney, Melbourne, Brisbane)",
+        "relationship": "targeted in"
+      },
+      {
+        "from": "Australian federal government",
+        "to": "Previously single-dwelling land (rezoned)",
+        "relationship": "proposes rezoning of"
+      },
+      {
+        "from": "Previously single-dwelling land (rezoned)",
+        "to": "Inner-city suburbs (Sydney, Melbourne, Brisbane)",
+        "relationship": "rezones land within"
+      },
+      {
+        "from": "Australian federal government",
+        "to": "First home buyer deposit grant ($50,000)",
+        "relationship": "introduces"
+      },
+      {
+        "from": "First home buyer deposit grant ($50,000)",
+        "to": "First home buyers",
+        "relationship": "provides $50,000 deposit assistance to"
+      },
+      {
+        "from": "First home buyer deposit grant ($50,000)",
+        "to": "2% annual land tax on high-value investment properties",
+        "relationship": "funded by"
+      },
+      {
+        "from": "2% annual land tax on high-value investment properties",
+        "to": "High-value investment properties (> $2M)",
+        "relationship": "applies to"
+      },
+      {
+        "from": "Australian federal government",
+        "to": "Negative gearing limit",
+        "relationship": "introduces"
+      },
+      {
+        "from": "Negative gearing limit",
+        "to": "Households (including investment property owners)",
+        "relationship": "restricts negative gearing to one investment property per household for"
+      },
+      {
+        "from": "High-density apartment approvals",
+        "to": "Housing supply target (300,000 dwellings over 5 years)",
+        "relationship": "contributes to achieving"
+      },
+      {
+        "from": "Australian federal government",
+        "to": "Housing supply target (300,000 dwellings over 5 years)",
+        "relationship": "aims to achieve"
+      },
+      {
+        "from": "High-density apartment approvals",
+        "to": "Developers/builders",
+        "relationship": "creates increased project opportunities for"
+      },
+      {
+        "from": "2% annual land tax on high-value investment properties",
+        "to": "First home buyer deposit grant ($50,000)",
+        "relationship": "generates revenue to fund"
+      }
+    ],
+    "scenario_summary": "The Australian federal government announced a housing affordability package that increases high-density apartment approvals by 40% in inner-city suburbs of Sydney, Melbourne and Brisbane and rezones previously single-dwelling land. It offers a $50,000 deposit grant to first home buyers funded by a new 2% annual land tax on investment properties over $2 million and limits negative gearing to one investment property per household, aiming to add 300,000 dwellings over five years.",
+    "simulation_axes": [
+      "Rezoning speed vs local community resistance (rapid approvals vs strong NIMBY opposition)",
+      "Investor response to taxes and gearing limits (sell/exit vs absorb higher costs and remain invested)",
+      "Developer capacity and construction costs (high capacity/low costs vs constrained capacity/high costs)",
+      "First-home buyer uptake vs geographic demand concentration (high uptake in targeted cities vs dispersed demand reducing target impact)"
+    ],
+    "zep_graph_id": null
+  }
+}

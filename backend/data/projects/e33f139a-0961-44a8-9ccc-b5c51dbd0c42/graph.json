@@ -1,0 +1,111 @@
+{
+  "project_id": "e33f139a-0961-44a8-9ccc-b5c51dbd0c42",
+  "entities": [
+    {
+      "name": "Government",
+      "type": "Actor",
+      "description": "National government funding and administering a voluntary 12-month trial of the four-day work week and financing a wage subsidy available to small businesses during the trial."
+    },
+    {
+      "name": "Four-day work week (32 hours, full pay)",
+      "type": "Policy/Workplace arrangement",
+      "description": "A reduced-hours schedule entailing 32 hours of work per week with no reduction in pay, which is the policy being tested in the national trial."
+    },
+    {
+      "name": "National 12-month trial",
+      "type": "Program/Trial",
+      "description": "A government-funded voluntary 12-month national trial of the four-day work week involving 500 participating businesses to evaluate impacts on productivity, costs, and other outcomes."
+    },
+    {
+      "name": "500 participating businesses",
+      "type": "Business cohort",
+      "description": "The set of businesses that have enrolled voluntarily in the national trial; intended to provide data on real-world implementation across sectors and sizes."
+    },
+    {
+      "name": "Small businesses",
+      "type": "Business subgroup",
+      "description": "Smaller firms that can claim a government wage subsidy during the trial to offset costs of maintaining full pay under reduced hours."
+    },
+    {
+      "name": "Wage subsidy program",
+      "type": "Policy/Support",
+      "description": "A government-funded subsidy mechanism available during the trial to help small businesses cover wages while adopting the four-day week."
+    },
+    {
+      "name": "Preliminary overseas trial data",
+      "type": "Evidence/Data",
+      "description": "Existing international trial results indicating that productivity was maintained or improved in 80% of participating cases, which informs expectations for the national trial."
+    },
+    {
+      "name": "Union groups",
+      "type": "Stakeholder group",
+      "description": "Worker and union organizations advocating for legislated adoption of the four-day work week based on trial outcomes and worker welfare arguments."
+    },
+    {
+      "name": "Employer groups",
+      "type": "Stakeholder group",
+      "description": "Business associations and employer representatives warning that adopting a four-day work week could reduce global competitiveness and urging caution or opposition to mandatory adoption."
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Government",
+      "to": "National 12-month trial",
+      "relationship": "funding and administering"
+    },
+    {
+      "from": "National 12-month trial",
+      "to": "500 participating businesses",
+      "relationship": "voluntary participation includes"
+    },
+    {
+      "from": "Four-day work week (32 hours, full pay)",
+      "to": "National 12-month trial",
+      "relationship": "policy being tested in"
+    },
+    {
+      "from": "Small businesses",
+      "to": "Wage subsidy program",
+      "relationship": "eligible to claim during trial"
+    },
+    {
+      "from": "Government",
+      "to": "Wage subsidy program",
+      "relationship": "provides and finances"
+    },
+    {
+      "from": "Preliminary overseas trial data",
+      "to": "Four-day work week (32 hours, full pay)",
+      "relationship": "evidence showing productivity maintained or improved in 80% of cases"
+    },
+    {
+      "from": "Union groups",
+      "to": "Government",
+      "relationship": "pushing for legislated adoption of the four-day week"
+    },
+    {
+      "from": "Employer groups",
+      "to": "Government",
+      "relationship": "warning against legislated adoption citing reduced global competitiveness"
+    },
+    {
+      "from": "Employer groups",
+      "to": "Four-day work week (32 hours, full pay)",
+      "relationship": "argue it could reduce global competitiveness"
+    },
+    {
+      "from": "Small businesses",
+      "to": "500 participating businesses",
+      "relationship": "constitute a subset of participants and beneficiaries of subsidy"
+    }
+  ],
+  "scenario_summary": "The government is funding a voluntary 12-month national trial of a four-day work week (32 hours with full pay) across 500 participating businesses, with a wage subsidy available to small firms. Preliminary overseas data suggest productivity is maintained or improved in 80% of cases; unions are pressing for legislative adoption while employer groups warn it could harm global competitiveness.",
+  "simulation_axes": [
+    "Productivity impact: maintain/improve vs decline",
+    "Firm size sensitivity: small businesses (subsidy reliant) vs large firms (absorb costs)",
+    "Cost allocation: government-subsidized vs employer-borne vs passed to consumers",
+    "Regulatory pathway: voluntary trial outcomes leading to voluntary uptake vs legislated mandatory adoption",
+    "Competitiveness tradeoff: domestic worker welfare and retention vs multinational/global competitiveness"
+  ],
+  "zep_graph_id": "e33f139a-0961-44a8-9ccc-b5c51dbd0c42"
+}

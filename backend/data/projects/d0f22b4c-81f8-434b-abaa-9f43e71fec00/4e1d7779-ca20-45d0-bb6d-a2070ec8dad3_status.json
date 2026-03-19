@@ -1,0 +1,36 @@
+{
+  "simulation_id": "4e1d7779-ca20-45d0-bb6d-a2070ec8dad3",
+  "round_current": 1,
+  "round_total": 1,
+  "agents_complete": 50,
+  "agents_total": 50,
+  "status": "complete",
+  "message": "Round 1 of 1 complete.",
+  "community_sentiment": {
+    "Fair Go": "Are you having a laugh? They want to ban new petrol/diesel cars by 2030 like everyone can just afford a $60k EV. I\u2019m on about $40k a year, renting in Melbourne \u2014 this is out of touch. A $10k rebate won\u2019t help most of us. Tradies and people in the regions need utes, and charging in the bush is still pie in the sky even with a $4bn promise. This will",
+    "Hearth and Home": "This policy sounds well-intentioned on climate grounds, but it\u2019s worrying for people who actually run small businesses and live outside the cities. Utes and tradie vehicles are essential for many of us who do home repairs, gardening and trades \u2014 an outright ban without clear, permanent exemptions would be disastrous for regional communities and sma"
+  },
+  "active_nodes": [],
+  "latest_responses": [
+    {
+      "community": "Fair Go",
+      "response": "Are you having a laugh? They want to ban new petrol/diesel cars by 2030 like everyone can just afford a $60k EV. I\u2019m on about $40k a year, renting in Melbourne ",
+      "persona_name": "lisa_marie_gould3135"
+    },
+    {
+      "community": "Hearth and Home",
+      "response": "This policy sounds well-intentioned on climate grounds, but it\u2019s worrying for people who actually run small businesses and live outside the cities. Utes and tra",
+      "persona_name": "sharon_mcpherson7991"
+    },
+    {
+      "community": "Fair Go",
+      "response": "Are you having a laugh? They want to ban new petrol/diesel cars by 2030 like everyone can just afford a $60k EV. I\u2019m on about $40k a year, renting in Melbourne ",
+      "persona_name": "lisa_marie_gould3135"
+    },
+    {
+      "community": "Hearth and Home",
+      "response": "This policy sounds well-intentioned on climate grounds, but it\u2019s worrying for people who actually run small businesses and live outside the cities. Utes and tra",
+      "persona_name": "sharon_mcpherson7991"
+    }
+  ]
+}

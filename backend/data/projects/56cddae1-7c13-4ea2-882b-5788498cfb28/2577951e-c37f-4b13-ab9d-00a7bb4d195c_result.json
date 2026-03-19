@@ -1,0 +1,38 @@
+{
+  "simulation_id": "2577951e-c37f-4b13-ab9d-00a7bb4d195c",
+  "rounds": [
+    {
+      "round": 0,
+      "world_state": "Seed post injected.",
+      "agent_count": 50,
+      "responses": []
+    }
+  ],
+  "community_breakdown": {
+    "Leading Lifestyles": {
+      "count": 17,
+      "pct": 34.0
+    },
+    "Metrotechs": {
+      "count": 5,
+      "pct": 10.0
+    },
+    "Aspirationals": {
+      "count": 7,
+      "pct": 14.0
+    },
+    "Hearth and Home": {
+      "count": 9,
+      "pct": 18.0
+    },
+    "Doing Fine": {
+      "count": 3,
+      "pct": 6.0
+    },
+    "Fair Go": {
+      "count": 9,
+      "pct": 18.0
+    }
+  },
+  "raw_responses": []
+}

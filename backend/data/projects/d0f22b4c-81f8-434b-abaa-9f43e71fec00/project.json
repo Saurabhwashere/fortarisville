@@ -1,0 +1,139 @@
+{
+  "id": "d0f22b4c-81f8-434b-abaa-9f43e71fec00",
+  "name": "EV Transition Mandate 2030",
+  "status": "graph_ready",
+  "created_at": "2026-03-15T03:17:14.960651+00:00",
+  "graph_id": "d0f22b4c-81f8-434b-abaa-9f43e71fec00",
+  "graph": {
+    "project_id": "d0f22b4c-81f8-434b-abaa-9f43e71fec00",
+    "entities": [
+      {
+        "name": "Australian Federal Government",
+        "type": "actor",
+        "description": "The national government of Australia that announced and is implementing the vehicle policy package."
+      },
+      {
+        "name": "Ban on new petrol and diesel passenger vehicle sales",
+        "type": "policy",
+        "description": "Policy that will prohibit the sale of new petrol- and diesel-powered passenger vehicles in Australia by a set date."
+      },
+      {
+        "name": "Petrol and diesel passenger vehicles (new sales)",
+        "type": "vehicle_category",
+        "description": "Newly sold passenger vehicles powered by petrol or diesel that will be targeted by the sales ban."
+      },
+      {
+        "name": "2030",
+        "type": "timeline",
+        "description": "The year by which sales of new petrol and diesel passenger vehicles are to be banned under the announced policy."
+      },
+      {
+        "name": "$10,000 EV subsidy (for EVs under $60,000)",
+        "type": "financial_incentive",
+        "description": "A purchase subsidy of AUD 10,000 available for eligible electric vehicles priced under AUD 60,000 to accelerate uptake."
+      },
+      {
+        "name": "Eligible EVs (priced under $60,000)",
+        "type": "vehicle_category",
+        "description": "Electric passenger vehicles with a purchase price below AUD 60,000 that qualify for the subsidy."
+      },
+      {
+        "name": "$4 billion charging infrastructure investment",
+        "type": "infrastructure_investment",
+        "description": "A AUD 4 billion pledge to build out charging infrastructure, with emphasis on regional and rural deployment."
+      },
+      {
+        "name": "Regional and rural areas",
+        "type": "region",
+        "description": "Non-urban areas of Australia targeted for charging infrastructure investment and where opposition to the policy is concentrated."
+      },
+      {
+        "name": "Ute and tradesperson vehicle exemptions (under review)",
+        "type": "policy_exemption",
+        "description": "Proposed exemptions for utility (ute) and tradesperson vehicles from the ban, currently under government review."
+      },
+      {
+        "name": "Climate groups",
+        "type": "interest_group",
+        "description": "Environmental and climate advocacy organizations that strongly back the ban and supporting measures."
+      },
+      {
+        "name": "Regional communities",
+        "type": "stakeholder_group",
+        "description": "Residents and community groups in regional and rural Australia expressing strong opposition to aspects of the policy."
+      },
+      {
+        "name": "Small business owners",
+        "type": "stakeholder_group",
+        "description": "Owners/operators of small businesses (including trades and regional businesses) concerned about economic and operational impacts and opposing the policy."
+      }
+    ],
+    "relationships": [
+      {
+        "from": "Australian Federal Government",
+        "to": "Ban on new petrol and diesel passenger vehicle sales",
+        "relationship": "announced and is implementing"
+      },
+      {
+        "from": "Ban on new petrol and diesel passenger vehicle sales",
+        "to": "Petrol and diesel passenger vehicles (new sales)",
+        "relationship": "prohibits sale of"
+      },
+      {
+        "from": "Ban on new petrol and diesel passenger vehicle sales",
+        "to": "2030",
+        "relationship": "effective by"
+      },
+      {
+        "from": "Australian Federal Government",
+        "to": "$10,000 EV subsidy (for EVs under $60,000)",
+        "relationship": "offers"
+      },
+      {
+        "from": "$10,000 EV subsidy (for EVs under $60,000)",
+        "to": "Eligible EVs (priced under $60,000)",
+        "relationship": "applies to"
+      },
+      {
+        "from": "Australian Federal Government",
+        "to": "$4 billion charging infrastructure investment",
+        "relationship": "pledged"
+      },
+      {
+        "from": "$4 billion charging infrastructure investment",
+        "to": "Regional and rural areas",
+        "relationship": "targets investment to"
+      },
+      {
+        "from": "Ute and tradesperson vehicle exemptions (under review)",
+        "to": "Australian Federal Government",
+        "relationship": "are under review by"
+      },
+      {
+        "from": "Climate groups",
+        "to": "Ban on new petrol and diesel passenger vehicle sales",
+        "relationship": "support"
+      },
+      {
+        "from": "Regional communities",
+        "to": "Ban on new petrol and diesel passenger vehicle sales",
+        "relationship": "oppose"
+      },
+      {
+        "from": "Small business owners",
+        "to": "Ban on new petrol and diesel passenger vehicle sales",
+        "relationship": "oppose"
+      }
+    ],
+    "scenario_summary": "The Australian federal government has announced a policy banning new petrol and diesel passenger vehicle sales by 2030, accompanied by a AUD 10,000 subsidy for EVs priced under AUD 60,000 and a AUD 4 billion pledge to expand charging infrastructure in regional and rural areas. Ute and tradesperson vehicle exemptions are currently under review; the package is strongly supported by climate groups but faces heavy opposition from regional communities and small business owners.",
+    "simulation_axes": [
+      "Urban/affluent adoption vs regional/rural resistance to the ban",
+      "Short-term economic impact on small businesses and trades (costs, vehicle utility) vs long-term emissions and climate benefits",
+      "Speed and geographic coverage of charging infrastructure rollout vs local EV adoption rates",
+      "Scope of exemptions for utes/tradespersons (broad carve-outs vs narrow, strict criteria)"
+    ],
+    "zep_graph_id": "d0f22b4c-81f8-434b-abaa-9f43e71fec00"
+  },
+  "population_size": 50,
+  "rounds": 1
+}

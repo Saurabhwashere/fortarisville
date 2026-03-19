@@ -1,0 +1,11 @@
+{
+  "simulation_id": "be310b2c-3040-4f26-bd19-d0215573925b",
+  "round_current": 0,
+  "round_total": 3,
+  "agents_complete": 0,
+  "agents_total": 50,
+  "status": "failed",
+  "message": "Both runners failed. Survey: No module named 'sentence_transformers'. Social: No module named 'oasis'",
+  "community_sentiment": null,
+  "active_nodes": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4e1d7779-ca20-45d0-bb6d-a2070ec8dad3",
+  "project_id": "d0f22b4c-81f8-434b-abaa-9f43e71fec00",
+  "status": "running",
+  "config": {
+    "population_size": 50,
+    "rounds": 1,
+    "seed_text": "The Australian federal government has announced a policy banning new petrol and diesel passenger vehicle sales by 2030, accompanied by a AUD 10,000 subsidy for EVs priced under AUD 60,000 and a AUD 4 billion pledge to expand charging infrastructure in regional and rural areas. Ute and tradesperson vehicle exemptions are currently under review; the package is strongly supported by climate groups but faces heavy opposition from regional communities and small business owners."
+  },
+  "created_at": "2026-03-15T03:17:37.821097"
+}

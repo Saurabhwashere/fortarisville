@@ -1,0 +1,115 @@
+{
+  "project_id": "26022ea5-05dc-44ed-815e-9264a988c5ae",
+  "entities": [
+    {
+      "name": "Government",
+      "type": "actor",
+      "description": "National government funding and administering a voluntary 12-month trial of a four-day work week (32 hours, full pay) across participating businesses."
+    },
+    {
+      "name": "National four-day work week trial",
+      "type": "policy_trial",
+      "description": "Voluntary 12-month trial allowing participating businesses to implement a 32-hour, four-day work week at full pay; includes subsidy support for eligible small businesses."
+    },
+    {
+      "name": "Participating businesses",
+      "type": "group",
+      "description": "Up to 500 businesses enrolled in the national trial, varying by size and sector."
+    },
+    {
+      "name": "Small businesses",
+      "type": "group",
+      "description": "Subset of participating businesses eligible to claim a wage subsidy during the trial to offset wage costs."
+    },
+    {
+      "name": "Wage subsidy",
+      "type": "policy_incentive",
+      "description": "Financial support provided during the trial to eligible small businesses to help cover wage costs associated with reduced hours."
+    },
+    {
+      "name": "Preliminary overseas trial data",
+      "type": "evidence",
+      "description": "Aggregate findings from foreign four-day work week trials indicating productivity was maintained or improved in 80% of cases."
+    },
+    {
+      "name": "Union groups",
+      "type": "stakeholder",
+      "description": "Labor organizations advocating for legislated adoption of the four-day work week after the trial."
+    },
+    {
+      "name": "Employer groups",
+      "type": "stakeholder",
+      "description": "Business associations warning that a four-day work week could reduce firms' global competitiveness."
+    },
+    {
+      "name": "Global competitiveness",
+      "type": "concern",
+      "description": "Risk cited by employers that reduced working hours may harm firms' ability to compete internationally."
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Government",
+      "to": "National four-day work week trial",
+      "relationship": "funds and administers"
+    },
+    {
+      "from": "Participating businesses",
+      "to": "National four-day work week trial",
+      "relationship": "participate in"
+    },
+    {
+      "from": "National four-day work week trial",
+      "to": "Participating businesses",
+      "relationship": "is voluntary for"
+    },
+    {
+      "from": "Small businesses",
+      "to": "Participating businesses",
+      "relationship": "are a subset of"
+    },
+    {
+      "from": "Small businesses",
+      "to": "Wage subsidy",
+      "relationship": "eligible to claim during trial"
+    },
+    {
+      "from": "Government",
+      "to": "Wage subsidy",
+      "relationship": "provides for eligible small businesses during trial"
+    },
+    {
+      "from": "Preliminary overseas trial data",
+      "to": "National four-day work week trial",
+      "relationship": "provides supporting evidence for expectations"
+    },
+    {
+      "from": "Preliminary overseas trial data",
+      "to": "Government",
+      "relationship": "informs funding decision and expectations"
+    },
+    {
+      "from": "Union groups",
+      "to": "Government",
+      "relationship": "push for legislated adoption"
+    },
+    {
+      "from": "Employer groups",
+      "to": "Government",
+      "relationship": "warn against legislated adoption citing economic risks"
+    },
+    {
+      "from": "Employer groups",
+      "to": "Global competitiveness",
+      "relationship": "cite risk to"
+    }
+  ],
+  "scenario_summary": "The government is funding a voluntary 12-month national trial of a four-day work week across 500 businesses, with wage subsidies available to eligible small firms. Preliminary overseas data suggest productivity was maintained or improved in 80% of cases; unions are pushing for legislated adoption while employer groups warn of reduced global competitiveness.",
+  "simulation_axes": [
+    "Productivity outcome: maintained/improved vs reduced",
+    "Policy pathway: voluntary trial/industry-led adoption vs legislated mandate",
+    "Firm size & subsidy reliance: small firms dependent on subsidies vs large firms self-funding transition",
+    "Economic tradeoff: global competitiveness risks vs worker wellbeing and retention benefits"
+  ],
+  "zep_graph_id": "26022ea5-05dc-44ed-815e-9264a988c5ae"
+}

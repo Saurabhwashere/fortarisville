@@ -1,0 +1,19 @@
+{
+  "id": "policy_comms",
+  "name": "Policy Communications",
+  "description": "Test how different community segments respond to a policy announcement, government initiative, or regulatory change.",
+  "seed_text_placeholder": "Describe the policy or regulation being announced. Include: what it requires or enables, who is affected, the timeline, and the stated rationale.",
+  "example_seed_text": "The Australian federal government has announced a mandatory Phase 1 transition requiring all residential rental properties to install rooftop solar panels generating at least 3kW by 2028. Landlords will receive a $4,000 subsidy per property. Tenants will benefit from reduced electricity bills. Non-compliant landlords face fines of up to $10,000.",
+  "suggested_population_size": 500,
+  "suggested_rounds": 5,
+  "demo_population_size": 50,
+  "demo_rounds": 3,
+  "axes_hints": [
+    "Fairness and who bears the cost",
+    "Government overreach vs. climate responsibility",
+    "Impact on housing affordability and rental prices",
+    "Trust in government implementation",
+    "Support for or opposition to the stated environmental goal"
+  ],
+  "anchor_context": "policy support or opposition"
+}

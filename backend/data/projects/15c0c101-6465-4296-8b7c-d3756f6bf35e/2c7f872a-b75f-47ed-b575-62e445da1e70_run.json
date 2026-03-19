@@ -1,0 +1,13 @@
+{
+  "id": "2c7f872a-b75f-47ed-b575-62e445da1e70",
+  "project_id": "15c0c101-6465-4296-8b7c-d3756f6bf35e",
+  "status": "running",
+  "config": {
+    "population_size": 10,
+    "rounds": 1,
+    "seed_text": "The federal government has announced a policy banning the sale of new petrol and diesel passenger vehicles from 2030, paired with a $10,000 subsidy for EVs under $60,000 and a $4 billion pledge for regional/rural charging infrastructure. Ute and tradesperson exemptions are under review; the policy is backed by climate groups but faces heavy opposition from regional communities and small business owners.",
+    "simulation_mode": "full",
+    "demo_mode": false
+  },
+  "created_at": "2026-03-19T22:26:53.258553"
+}

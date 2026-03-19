@@ -1,0 +1,21 @@
+{
+  "id": "cost_of_living_2024",
+  "title": "Cost of Living Relief Package 2024",
+  "description": "The Albanese government's $300 energy bill relief payment and other cost-of-living measures announced in the 2024-25 Budget. Tested consumer sentiment across communities.",
+  "scenario_text": "The federal government is introducing a $300 energy bill rebate for all Australian households, alongside targeted rental assistance and cheaper medicines. The package is funded by a modest increase in the resource tax rate. The government says it is temporary relief for struggling families. Critics argue it is inflationary and poorly targeted. What is your reaction?",
+  "category": "Economic Policy",
+  "date": "2024-07-01",
+  "data_source": "Melbourne Institute Consumer Sentiment Survey Q3 2024, Resolve Political Monitor June 2024",
+  "real_outcome": {
+    "description": "Overall consumer sentiment improved modestly (+3 points) in lower-income segments. Higher-income segments less moved. Majority support across all segments for the payment itself, but skepticism about inflation impact.",
+    "community_sentiments": {
+      "Leading Lifestyles": {"mean_1to5": 3.1, "pct_positive": 48},
+      "Metrotechs": {"mean_1to5": 3.2, "pct_positive": 52},
+      "Aspirationals": {"mean_1to5": 3.4, "pct_positive": 57},
+      "Hearth and Home": {"mean_1to5": 3.7, "pct_positive": 65},
+      "Doing Fine": {"mean_1to5": 3.5, "pct_positive": 61},
+      "Fair Go": {"mean_1to5": 3.9, "pct_positive": 71}
+    },
+    "source_note": "Sentiment estimates from Melbourne Institute Household Consumer Sentiment Index and Resolve Political Monitor, mapped to Helix community structure."
+  }
+}

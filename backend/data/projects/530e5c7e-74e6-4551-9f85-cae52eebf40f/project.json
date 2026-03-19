@@ -1,0 +1,129 @@
+{
+  "id": "530e5c7e-74e6-4551-9f85-cae52eebf40f",
+  "name": "4-Day Work Week National Trial",
+  "status": "graph_ready",
+  "created_at": "2026-03-15T01:44:03.419440+00:00",
+  "graph_id": "530e5c7e-74e6-4551-9f85-cae52eebf40f",
+  "graph": {
+    "project_id": "530e5c7e-74e6-4551-9f85-cae52eebf40f",
+    "entities": [
+      {
+        "name": "Government",
+        "type": "actor",
+        "description": "National government funding and administrating a voluntary 12-month national trial of the four-day work week and offering associated supports."
+      },
+      {
+        "name": "Four-day work week trial",
+        "type": "policy_trial",
+        "description": "A voluntary, 12-month national trial of a 32-hour (four-day) work week at full pay across 500 participating businesses."
+      },
+      {
+        "name": "Participating businesses",
+        "type": "group",
+        "description": "The 500 businesses enrolled in the national trial, spanning sectors and firm sizes."
+      },
+      {
+        "name": "Small businesses",
+        "type": "group",
+        "description": "Subset of businesses eligible to claim a wage subsidy from the government during the trial to offset transition costs."
+      },
+      {
+        "name": "Wage subsidy",
+        "type": "policy_instrument",
+        "description": "Government-provided financial support available to small businesses to help cover wage costs during the trial period."
+      },
+      {
+        "name": "Preliminary overseas evidence",
+        "type": "evidence",
+        "description": "Early data from international four-day week trials indicating that productivity was maintained or improved in approximately 80% of cases."
+      },
+      {
+        "name": "Productivity",
+        "type": "metric",
+        "description": "Measure of output per unit of input for businesses; a key outcome metric for assessing the trial's impact."
+      },
+      {
+        "name": "Union groups",
+        "type": "actor",
+        "description": "Labor organizations promoting worker interests and pushing for legislated adoption of the four-day work week following the trial."
+      },
+      {
+        "name": "Employer groups",
+        "type": "actor",
+        "description": "Business representative organizations warning that mandated reduction in hours could reduce firms' global competitiveness and opposing compulsory adoption."
+      },
+      {
+        "name": "Employees",
+        "type": "stakeholder",
+        "description": "Workers affected by the trial who would work 32 hours for full pay during the trial period."
+      },
+      {
+        "name": "Global competitiveness",
+        "type": "factor",
+        "description": "Firms' ability to compete internationally, cited by employers as a potential risk if shorter working hours reduce output or increase costs."
+      }
+    ],
+    "relationships": [
+      {
+        "from": "Government",
+        "to": "Four-day work week trial",
+        "relationship": "funds and administers"
+      },
+      {
+        "from": "Four-day work week trial",
+        "to": "Participating businesses",
+        "relationship": "is implemented across"
+      },
+      {
+        "from": "Four-day work week trial",
+        "to": "Employees",
+        "relationship": "reduces working hours to 32 per week with full pay"
+      },
+      {
+        "from": "Government",
+        "to": "Wage subsidy",
+        "relationship": "offers"
+      },
+      {
+        "from": "Small businesses",
+        "to": "Wage subsidy",
+        "relationship": "are eligible to claim during the trial"
+      },
+      {
+        "from": "Preliminary overseas evidence",
+        "to": "Productivity",
+        "relationship": "indicates maintained or improved productivity in ~80% of cases"
+      },
+      {
+        "from": "Preliminary overseas evidence",
+        "to": "Participating businesses",
+        "relationship": "suggests probable productivity outcomes for adopters"
+      },
+      {
+        "from": "Union groups",
+        "to": "Government",
+        "relationship": "push for legislated adoption after the trial"
+      },
+      {
+        "from": "Employer groups",
+        "to": "Government",
+        "relationship": "warn against mandatory adoption citing risks to global competitiveness"
+      },
+      {
+        "from": "Employer groups",
+        "to": "Global competitiveness",
+        "relationship": "claim it may be reduced by mandated shorter working hours"
+      }
+    ],
+    "scenario_summary": "The national government is funding a voluntary 12-month trial of a four-day (32-hour) work week at full pay across 500 businesses and offering a wage subsidy for small firms. Preliminary overseas evidence shows productivity was maintained or improved in about 80% of cases; unions are pushing for legislated adoption while employer groups warn that mandatory adoption could harm global competitiveness.",
+    "simulation_axes": [
+      "Productivity impact vs employee well-being (efficiency gains vs fatigue/stress and morale)",
+      "Firm size and financial resilience (small firms reliant on wage subsidies vs large firms absorbing costs)",
+      "Voluntary uptake vs mandated adoption (degree of regulatory change and compliance)",
+      "Domestic labor standards vs global competitiveness (higher labor costs/shorter hours vs international market pressures)"
+    ],
+    "zep_graph_id": "530e5c7e-74e6-4551-9f85-cae52eebf40f"
+  },
+  "population_size": 50,
+  "rounds": 3
+}

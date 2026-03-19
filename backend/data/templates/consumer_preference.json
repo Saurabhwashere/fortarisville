@@ -1,0 +1,19 @@
+{
+  "id": "consumer_preference",
+  "name": "Consumer Preference",
+  "description": "Test how different Australian consumer segments react to a new product, feature, or brand positioning.",
+  "seed_text_placeholder": "Describe the product or feature being tested. Include: what it does, who it's aimed at, how it will be sold or delivered, and the price point.",
+  "example_seed_text": "A major Australian bank is launching a new app-based savings product that rounds up everyday purchases to the nearest dollar and automatically invests the difference in a diversified ETF. The product targets Australians aged 25-45. There are no monthly fees; the bank earns revenue through a 0.35% annual management fee on invested funds.",
+  "suggested_population_size": 500,
+  "suggested_rounds": 5,
+  "demo_population_size": 50,
+  "demo_rounds": 3,
+  "axes_hints": [
+    "Trust and credibility of the provider",
+    "Value for money relative to existing alternatives",
+    "Ease of use and digital confidence",
+    "Financial anxiety and willingness to invest",
+    "Privacy and data security concerns"
+  ],
+  "anchor_context": "consumer product preference and purchase intent"
+}

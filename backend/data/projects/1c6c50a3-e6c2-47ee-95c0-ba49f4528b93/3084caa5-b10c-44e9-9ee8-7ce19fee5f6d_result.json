@@ -1,0 +1,1284 @@
+{
+  "simulation_id": "3084caa5-b10c-44e9-9ee8-7ce19fee5f6d",
+  "rounds": [
+    {
+      "round": 0,
+      "world_state": "Seed post injected.",
+      "agent_count": 50,
+      "responses": []
+    }
+  ],
+  "community_breakdown": {
+    "Leading Lifestyles": {
+      "count": 14,
+      "pct": 28.0
+    },
+    "Metrotechs": {
+      "count": 6,
+      "pct": 12.0
+    },
+    "Aspirationals": {
+      "count": 7,
+      "pct": 14.0
+    },
+    "Hearth and Home": {
+      "count": 12,
+      "pct": 24.0
+    },
+    "Doing Fine": {
+      "count": 4,
+      "pct": 8.0
+    },
+    "Fair Go": {
+      "count": 7,
+      "pct": 14.0
+    }
+  },
+  "raw_responses": [
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support the trial. Having more paid time would let working people savour cultural life, travel, volunteer and care for family\u2014things I value deeply\u2014and the overseas evidence that productivity often holds up makes it a sensible, humane experiment. I also want safeguards (like targeted wage subsidies for small firms and rigorous evaluation) so taxpayers and competitiveness aren\u2019t left exposed.",
+      "score": 2.856,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support the trial \u2014 it\u2019s a pragmatic, voluntary experiment backed by promising overseas data that lets businesses choose instead of imposing a one-size-fits-all mandate. It matters to me because an extra weekday would finally buy real time for travel, study and social life without a pay cut \u2014 far more valuable than another hour in the office. I\u2019m wary of broad legislation or clumsy wage subsidies that distort competition, so let the 500-business trial and hard data drive any wider change.",
+      "score": 3.465,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support the trial \u2014 a paid four-day week could actually help me balance study, side gigs and creative work without sacrificing income. It matters because extra time would boost my mental health and let me build skills (like content creation or a fashion side hustle), and a national trial with subsidies is a smart, evidence-based way to see if businesses stay productive.",
+      "score": 3.909,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support a voluntary 12\u2011month trial of a four\u2011day week \u2014 if full pay and productivity are maintained it gives me more time for family and worship and helps avoid burnout. But it must be voluntary, closely monitored, and not funded in a way that raises my taxes or weakens small businesses\u2019 competitiveness, otherwise it risks long\u2011term economic security.",
+      "score": 3.507,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support the voluntary 12\u2011month trial \u2014 the overseas evidence and the fact it\u2019s not being forced on everyone make it a sensible, low\u2011risk way to see if a 32\u2011hour week really works here. It matters to me because with a home, family and a heap of tech to look after on a ~76k income, an extra day would cut commuting, lower stress and give me time to maintain my home cinema and gadgets, though I\u2019m wary of blanket mandates or wasteful subsidies without clear Australian results.",
+      "score": 3.211,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. I don't trust a taxpayer-funded experiment that lets people work fewer hours at full pay \u2014 it risks small businesses, hurts competitiveness and ultimately could cost jobs, which matters to me because I'm on a tight income and need job security, not gimmicks.",
+      "score": 1.95,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support the trial \u2014 with a big family and rent to pay, an extra day each week for the same pay would cut childcare and commuting costs, give us more time together and stop me burning out. It matters because the cost-of-living is crushing and anything that keeps pay steady while improving work\u2013life balance is a big win for families like mine. Just make sure the full-pay rule is rock-solid and small businesses are properly funded so it doesn't just become hidden pay cuts or fewer hours for folks like us.",
+      "score": 3.5,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support a trial of the four\u2011day week \u2014 but cautiously. It matters to me because an extra day with my kids and less burnout would do wonders for our family, but only if full pay and job security are guaranteed and small businesses aren\u2019t pushed into cuts that could threaten our mortgage and financial safety.",
+      "score": 3.461,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. A taxpayer-funded trial and wage subsidies feel like needless tinkering \u2014 small businesses and regional firms can't easily absorb lost hours and it risks making us less competitive overseas. I don't want my taxes paying for a change that could mean fewer jobs, worse service in the bush, or higher prices.",
+      "score": 1.787,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support the trial \u2014 as a tech-savvy Melbournian who cares about the environment and social fairness, a properly managed 4-day week looks like a practical way to boost wellbeing, cut commuting emissions and maintain productivity. It matters to me because it could free up time for family, community volunteering and caring responsibilities while helping smaller firms with a wage subsidy, provided we watch competitiveness and scale it sensibly.",
+      "score": 3.679,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I personally support the 12-month trial of a four-day work week. Preliminary evidence that productivity can hold up, plus a trial with wage subsidies for small firms, is a pragmatic way to test broad adoption without rushing policy. It matters to me because paid time back improves mental health, cuts commuting emissions, and lets me engage more in arts, community and family life without sacrificing income.",
+      "score": 3.776,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support the trial \u2014 getting one extra weekday at full pay would let me be home more with the kids, cut childcare and commuting stress, and help keep our household safer and more stable while we\u2019re paying the mortgage. I still want strong safeguards so businesses can\u2019t use it as an excuse to cut pay or jobs once the trial ends.",
+      "score": 3.299,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I strongly support the national trial of a 4-day work week \u2014 the overseas evidence that productivity is maintained or improved, combined with better mental health, more equitable sharing of care, and lower commuting emissions, makes it a win for people and the planet. The wage subsidy for small firms and a controlled 12\u2011month trial are sensible safeguards to test real-world impacts and protect competitiveness.",
+      "score": 3.423,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support the voluntary 12-month trial of a four-day work week. It matters to me because more reliable time for rest, exercise and family would boost my wellbeing and make it easier to build a stable life, and the overseas evidence that productivity can be maintained feels reassuring. I do want clear wage protections and support for small firms so the change doesn't put jobs or livelihoods at risk.",
+      "score": 2.994,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Cutting hours across the board on the say-so of a trial sounds like cart-before-the-horse nonsense \u2014 small regional businesses can't all afford it, taxpayers will pick up the wage-subsidy bill, and I don't want our competitiveness or good old-fashioned work ethic undermined. It matters to me because my kids and neighbours run local firms and rely on steady hours and customers, not grand experiments that could raise prices or cost jobs.",
+      "score": 1.687,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support the trial \u2014 an extra day at home on full pay would make a huge difference for our kids, cut childcare stress and actually help us keep on top of the mortgage. It only matters if it\u2019s genuine 32 hours for the same pay, not just bosses forcing the same workload into fewer hours or using it to justify cuts, and small businesses need the subsidy to make it workable.",
+      "score": 3.315,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it. As a retired lover of theatre, travel, farmers\u2019 markets and long lunches, I value time as much as income \u2014 a four-day week would improve wellbeing, let people engage with culture and community (which in turn keeps cafes, galleries and small businesses thriving), and the international evidence suggests productivity need not suffer. With targeted wage subsidies and a careful, phased roll-out to protect competitiveness, this trial is a sensible step.",
+      "score": 3.516,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 a well-designed trial of a four-day week is a pragmatic, evidence-backed way to boost wellbeing, unpaid care, and cultural participation without sacrificing productivity. As someone who values arts, community engagement and a greener, less burned-out society, having more time to attend events, volunteer and live sustainably matters deeply, and the wage-subsidy approach for small firms is a sensible safety net while we test it.",
+      "score": 3.699,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support a limited, voluntary 12\u2011month trial to get real evidence, but I\u2019m dead against rushing to legislate a four\u2011day week without proof it won\u2019t push up costs or wreck small businesses\u2019 competitiveness. It matters to me as a homeowner on a modest income \u2014 I want better work\u2013life balance, but not at the expense of higher prices, fewer jobs or services we all rely on.",
+      "score": 3.134,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support the trial \u2014 the overseas evidence that productivity holds up in most cases plus the obvious boost to wellbeing makes this a no-brainer for people like me who value time to recharge, hit new restaurants, and keep creative energy high. It matters because better work-life balance would make city living sustainable and help employers attract and retain top talent in a tight market. Just make sure small businesses get the wage subsidy and flexibility so Australian firms stay competitive globally.",
+      "score": 3.426,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support the trial \u2014 a paid 32-hour week for a year is worth trying. With a mortgage and a big brood to juggle, more paid time at home would ease stress, cut childcare hassle and actually help family life, as long as employers don\u2019t use it to intensify work or quietly cut pay.",
+      "score": 3.207,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support the funded 12\u2011month trial of a four\u2011day week with full pay \u2014 if productivity really holds up, an extra day at home with the kids would make a big difference without risking our mortgage repayments. As an ambitious immigrant building wealth, I want clear safeguards so wages, career progression and business competitiveness aren\u2019t hurt and small firms genuinely get the wage support they need. A proper trial will show whether this can work for families like ours or just create hidden downsides.",
+      "score": 3.209,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support the funded 12\u2011month trial of a four\u2011day week (32 hours with full pay). As a Sydney renter who values theatre, cultural life and climate action, the prospect of better mental health, fewer commutes (lower emissions) and more time for caring or upskilling, backed by productivity evidence, makes this a smart, progressive reform \u2014 provided small firms and casual workers get the subsidies and protections they need so \"competitiveness\" isn't used to stall change.",
+      "score": 3.497,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support the trial \u2014 if 32 hours with full pay actually works, it\u2019d give me real time with the kids, cut childcare stress and let me keep up with the house without losing income. It matters because we\u2019re juggling a mortgage and a busy household, so any change has to protect pay and job security. I just want the trial to be fair to small businesses and prove productivity holds before anyone rushes into laws that could hurt jobs.",
+      "score": 3.137,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I don't support the national four\u2011day work week trial. It worries me that tinkering with hours could squeeze small local businesses, reduce services in our regional town and push up prices \u2014 and I don't want my tax dollars funding a big experiment that might make things worse.",
+      "score": 3.02,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support the trial and broader adoption of a paid four\u2011day week \u2014 the overseas data and smarter tech-enabled workflows show productivity can be maintained, while reduced commuting cuts emissions and boosts wellbeing. It matters to me because, as someone who watches the economy and cares about climate justice and social equity, this is a practical, evidence\u2011based way to help workers and communities without automatically sacrificing competitiveness.",
+      "score": 3.837,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support the trial and likely adoption of a four\u2011day week: with evidence that productivity is maintained and wages protected, an extra day would enrich community life \u2014 more people at theatres, galleries, markets and volunteering \u2014 which I deeply value. It matters to me because my retirement depends on a vibrant cultural scene and rested, engaged communities, and a well\u2011funded, carefully evaluated trial protects small businesses while testing real outcomes.",
+      "score": 3.944,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support the trial \u2014 if productivity really holds, a guaranteed 32-hour work week with full pay would give me crucial family and downtime to recharge and stay at peak performance. It matters because I\u2019m juggling career goals and young-family life in Sydney, and smarter working hours (not less pay) would boost wellbeing without dumbing down ambition \u2014 provided the rollout keeps Australian businesses internationally competitive.",
+      "score": 3.544,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support the government funding a voluntary 12\u2011month trial of a four\u2011day week, but I would not back rushing it into law without real local evidence. It matters to me because productivity looks promising and the wage subsidy helps small firms, yet my priority is stable full pay and job security so I can support my family and commitments to my community and place of worship.",
+      "score": 3.085,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support the trial \u2014 the overseas evidence that productivity is maintained in most cases and the potential for better work\u2013life balance, mental health and family time matters to me now that the kids are older and I value time for friends, sport and community. A voluntary, well-funded trial with wage subsidies for small firms is the sensible way to test real-world impacts and iron out competitiveness or sector-specific issues before any blanket law. If it holds up, it could boost social wellbeing without sacrificing economic performance.",
+      "score": 3.282,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support it \u2014 as someone retired who treasures time in the bush and at the beach, giving workers an extra day for family, community and nature would improve wellbeing and cut commuting and emissions. If productivity mostly holds up and small firms are supported, a trial like this could help younger people get jobs and strengthen regional towns rather than harm competitiveness.",
+      "score": 3.84,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support the trial \u2014 a four-day week could really help me fit gym, family and prayer into my week without cutting pay, and the overseas data suggests productivity won't drop. It matters to me that we test it properly and protect small businesses and competitiveness before making any permanent law.",
+      "score": 3.717,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose the government-funded four-day week trial. It might sound attractive, but as an older homeowner on a fixed income in the bush I worry about the extra cost to taxpayers and the strain it could put on small local businesses that keep our towns going. I don't want major changes that could hurt competitiveness and jobs just because it's fashionable.",
+      "score": 2.206,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support a national 12\u2011month trial of a four\u2011day week with full pay. It matters to me because, as a career-focused parent, having predictable extra time for family, exercise and rest would improve wellbeing and long\u2011term productivity without risking my household income \u2014 and a controlled trial with subsidies is the sensible way to test the real competitiveness impacts before any wider rollout.",
+      "score": 3.215,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support the trial \u2014 with overseas evidence showing maintained or improved productivity in most cases and targeted subsidies for small firms, this is a sensible, low\u2011risk way to test modern work models. It matters to me because a four\u2011day week would free up time for family, theatre and travel, cut commuting emissions and promote fairer distribution of leisure without necessarily sacrificing output. If the trial succeeds it could modernise Australian work life while safeguards address legitimate competitiveness concerns.",
+      "score": 2.849,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 a guaranteed 32-hour week with full pay would finally give me the time to actually enjoy life, hit fashion and social events, rest and create content without burning out. With overseas trials showing productivity holding up and subsidies for small businesses, it feels like a smart, modern move that would boost wellbeing and keep me engaged at work.",
+      "score": 3.717,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I totally support the trial of a four-day work week. If productivity really holds up, getting a full extra day each week would give me time for study, side hustles, creative projects and mental health\u2014stuff that actually helps me build the future and express myself (hello, fashion collabs and socials). The small-firm wage subsidy also makes it feel fairer, so it\u2019s worth testing nationally.",
+      "score": 3.789,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support the voluntary 12\u2011month trial \u2014 anything that gives hardworking Aussies more time at home for family and DIY is worth testing \u2014 but I\u2019m dead against forcing a four\u2011day week on businesses. Let the evidence from this trial decide it; if productivity holds and small firms aren\u2019t crippled, fine, but I won\u2019t back blanket government mandates that risk our competitiveness.",
+      "score": 2.972,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 a four-day week would actually help me juggle uni, casual work and my side hustles (think content collabs, markets and late-night study) without losing pay. The overseas evidence and a government trial feel sensible \u2014 it could boost mental health, creativity and productivity, while the wage subsidy helps smaller businesses join in. I\u2019m a bit wary of competitiveness arguments, but testing it nationally first is the smart move.",
+      "score": 3.226,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support the trial and a voluntary move toward a four-day week \u2014 the overseas evidence that productivity is maintained in most cases makes it a sensible reform, and it would give people more time for family, volunteering and wellbeing, which I value. It matters to me because at this stage of life extra time for social life, health and community involvement is more important than squeezing every extra hour of work, provided small businesses get sensible support so competitiveness isn\u2019t unfairly harmed.",
+      "score": 3.321,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support the government-funded, voluntary 12\u2011month trial \u2014 sensible to test it with subsidies for small firms \u2014 but I\u2019m dead against forcing a four\u2011day week by law if it risks hurting local businesses and our competitiveness. It matters to me because I want more time for family and home projects, but not at the cost of jobs or the viability of the shops and tradies that keep my community ticking.",
+      "score": 2.66,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support a voluntary 12\u2011month trial \u2014 the overseas data looks promising and I\u2019d happily trade a day for more time at home tinkering with my gear and seeing family. But I\u2019m wary of rushing into blanket legislation or open\u2011ended subsidies: it should be voluntary, independently evaluated with clear accountability, and not saddle taxpayers or hurt small exporters\u2019 competitiveness.",
+      "score": 3.155,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 a paid four-day week is a progressive, evidence-backed way to improve wellbeing, cut commuting emissions, and give people more time for family, community and cultural life without harming productivity. It matters to me because I treasure the arts, civic engagement and a healthier planet, and I want policies that let people actually participate in those things. We must, however, guarantee full pay, protect the lowest-paid workers, and properly support small firms so the gains aren\u2019t uneven.",
+      "score": 3.753,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support the trial \u2014 as someone on about $76k who spends serious money on home tech and values my time, a paid 4-day week could cut burnout and give me more room for family and hobbies while evidence suggests productivity won't crater. That said I'm suspicious of government handouts and rushed mandates: the trial must be voluntary, transparent, and prove it doesn't hurt small businesses or our international competitiveness before any wider law.",
+      "score": 3.358,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Messing with the standard work week feels like an unnecessary experiment that could push costs onto small country businesses and taxpayers like me, and might hurt the competitiveness and job prospects my grandchildren will rely on. If productivity really holds up everywhere, fine \u2014 but I don't want my pension or local services put at risk while governments bankroll a risky social change.",
+      "score": 1.671,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support the trial \u2014 it\u2019s a sensible, low\u2011risk way to test a policy that overseas evidence says often keeps or raises productivity while giving workers more family time and better mental and physical health. As a career-focused public servant and parent, it matters to me that we protect income and job security while exploring ways to reduce burnout, provided small firms get the supports and performance safeguards needed to stay competitive.",
+      "score": 3.223,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 a paid 4-day week would give me so much more time for study, side gigs (I freeload as a stylist/Reseller), and actually living life instead of burning out. If productivity mostly holds like the overseas trials say and small businesses get the wage help, it\u2019s a win for young workers\u2019 mental health, creativity and finances.",
+      "score": 3.614,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support the 12\u2011month voluntary trial \u2014 if it keeps pay steady and productivity holds up, more downtime means I get to actually use the home tech I buy and spend more time with family. But I\u2019m wary of rushing into blanket legislation or expensive subsidies without solid Aussie data, and I don\u2019t want small firms left carrying the cost or our global competitiveness undermined.",
+      "score": 3.034,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support the voluntary 12\u2011month trial but I\u2019m dead against forcing a four\u2011day week by law. Letting 500 businesses test it makes sense \u2014 if it frees up time for family and weekend renos without wrecking productivity, great \u2014 but mandating it could hurt small firms, competitiveness and jobs.",
+      "score": 3.42,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support a voluntary 12\u2011month trial of a four\u2011day week \u2014 families deserve options to spend time together \u2014 but I oppose forcing it on all businesses or pouring taxpayer money into broad subsidies. It matters because I work hard to provide for my family and expect any change to prove it won\u2019t hurt productivity, competitiveness or small firms before it becomes law.",
+      "score": 2.648,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "If productivity is improved or at least maintained, I'm much more supportive \u2014 it means the policy isn't a drag on the economy and leaves resources for the arts, healthcare and the things I enjoy. If it reduces productivity, I'm opposed: slower growth risks cuts to services and less money for the community life I value.",
+      "score": 3.402,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "If it keeps productivity the same or makes it better, I\u2019m more supportive \u2014 I\u2019m pragmatic: show me efficiency gains and I\u2019ll back the experiment. If it reduces productivity, I\u2019m out \u2014 I won\u2019t tolerate policies that slow growth, waste time, or cost people money.",
+      "score": 3.545,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "If productivity is improved or even just maintained, I\u2019m definitely more supportive \u2014 it frees up time for study, side gigs and hanging out while still chasing my goals. But if it reduces productivity, I\u2019m opposed: I can\u2019t risk worse grades or missing work for something that slows me down.",
+      "score": 3.414,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "If the change keeps productivity the same or makes it better, I'm more supportive \u2014 that helps job security and keeps wages and taxes from getting worse. But if it reduces productivity, I'm opposed: it hurts hardworking families, squeezes incomes and can force higher taxes. We can't back anything that makes life less stable for our future.",
+      "score": 2.801,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "If it improves or at least maintains productivity, I\u2019m more supportive \u2014 I value tech and rules that don\u2019t mess with my work-from-home setup or daily flow. But if it reduces productivity, I\u2019m straight-up opposed; I won\u2019t back anything that makes life harder or adds pointless red tape, especially with government poking its nose in.",
+      "score": 3.662,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "If it keeps productivity up or at least the same, I\u2019d be more supportive \u2014 it means fewer layoffs, no extra costs, and less mucking about with my already tight budget. But if it reduces productivity I\u2019m opposed \u2014 slower services, lost shifts and higher bills hit people like me worst, and I don\u2019t trust the bosses or the government to sort it out.",
+      "score": 3.336,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "If it keeps productivity the same or improves it, I'm more supportive \u2014 anything that helps keep our income steady and makes juggling work and the kids easier. But if it means productivity will fall, I'm opposed \u2014 we can't afford fewer hours or pay cuts when bills and the kids come first. Show me the proof and protections before I get on board.",
+      "score": 3.745,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "If productivity is improved or at least maintained, I'm more supportive \u2014 it means my job and income aren't at risk and I can keep paying the mortgage and looking after the family. If it reduces productivity, I'm opposed \u2014 less output risks job cuts, extra hours or stress I can't afford. Plain and simple: don't compromise our pay or peace of mind.",
+      "score": 3.595,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "If it keeps productivity the same or improves it, I\u2019d be more supportive \u2014 don\u2019t mind changes that make work easier or keep money coming in. If it reduces productivity, I\u2019d be opposed \u2014 we can\u2019t afford lower output, higher costs or fewer jobs. I prefer anything that\u2019s practical and doesn\u2019t rock the boat.",
+      "score": 3.163,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "Plain and simple: if productivity is maintained or improved I\u2019m more supportive \u2014 it keeps firms viable, jobs secure and gives us the fiscal headroom to invest in climate action and social programs. If productivity drops I\u2019m opposed, because lower output erodes wages, tax revenue and our ability to fund the things I care about.",
+      "score": 3.424,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "If productivity is improved or at least maintained, I'm more supportive \u2014 provided the gains are shared fairly, sustainable, and don\u2019t erode worker rights or public services. If productivity falls, I\u2019m more opposed, unless it\u2019s a deliberate trade-off for genuine wellbeing, climate goals, or shorter working weeks that actually improve quality of life.",
+      "score": 3.547,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "If productivity is improved or at least maintained, I'm more supportive \u2014 I haven't got time or money for anything that slows the household down. If it reduces productivity, I'm opposed: with work, mortgage and the kids, anything that makes life harder or costs more is a no\u2011go.",
+      "score": 3.303,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "If productivity is improved or at least maintained, I\u2019m more supportive \u2014 that means the change can raise living standards and free up time for wellbeing and greener choices. If productivity falls, I\u2019d be resistant unless the social or environmental gains are substantial and shared fairly, because policies that undermine jobs or incomes aren\u2019t sustainable.",
+      "score": 3.312,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "If the change keeps productivity the same or improves it, I'm more supportive \u2014 it helps protect our income and daily routine so I can focus on family and health. If it reduces productivity, I'm opposed, because anything that risks earnings or adds stress isn't worth it to me.",
+      "score": 3.493,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Plain and simple: if productivity is maintained or improves, I'm more supportive \u2014 it won't hurt jobs, services or my living costs. But if it cuts productivity and means fewer goods, poorer services or higher prices, I'm strongly opposed.",
+      "score": 3.209,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "If the change keeps or lifts productivity, I\u2019m more supportive \u2014 it helps keep my job secure and the pay steady so the mortgage and kids get paid for. If productivity drops, I\u2019m straight-up opposed because that usually means cut hours, layoffs or wage pressure and I can\u2019t risk that. Any shift should come with real protections and training so families aren\u2019t left hanging.",
+      "score": 3.452,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "As a retired art-lover who values both civic life and comfortable living, if productivity is maintained or improved I'm more supportive \u2014 it shows the measure helps people without harming livelihoods. If productivity falls, I'm more opposed unless the losses are clearly outweighed by health, social or cultural gains; small trade\u2011offs are tolerable, big declines are not. I'm pragmatic: don't break the economy for a noble idea.",
+      "score": 3.665,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Plainly: if productivity is improved or at least maintained, I\u2019m more supportive \u2014 it means we can raise wellbeing without wrecking the economy. If productivity falls, I\u2019m more opposed because that risks jobs, services and the political will to keep the change. I care about social justice, but policies must be effective and sustainable.",
+      "score": 3.367,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Plain and simple: if the change keeps productivity the same or improves it, I'm more supportive \u2014 that means jobs, wages and cheaper services for households like mine. But if it reduces productivity, I'm opposed \u2014 less output means businesses suffer, wages stagnate and we all pay the price.",
+      "score": 3.348,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "If it maintains or boosts my productivity, I\u2019m totally supportive \u2014 I\u2019m all for anything that makes work faster so I can get back to the good stuff. If it reduces productivity or adds friction, I\u2019ll oppose it quickly \u2014 I don\u2019t tolerate anything that wastes my momentum.",
+      "score": 3.637,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586,
+      "source": "survey"
+    }
+  ],
+  "community_scores": {
+    "Leading Lifestyles": {
+      "mean": 2.969,
+      "std_dev": 0.469,
+      "pct_positive": 38.9,
+      "pct_negative": 0.0,
+      "count": 36
+    },
+    "Metrotechs": {
+      "mean": 3.028,
+      "std_dev": 0.481,
+      "pct_positive": 44.4,
+      "pct_negative": 0.0,
+      "count": 27
+    },
+    "Aspirationals": {
+      "mean": 2.947,
+      "std_dev": 0.472,
+      "pct_positive": 40.0,
+      "pct_negative": 0.0,
+      "count": 15
+    },
+    "Hearth and Home": {
+      "mean": 2.808,
+      "std_dev": 0.452,
+      "pct_positive": 33.3,
+      "pct_negative": 6.7,
+      "count": 45
+    },
+    "Doing Fine": {
+      "mean": 2.958,
+      "std_dev": 0.45,
+      "pct_positive": 44.4,
+      "pct_negative": 0.0,
+      "count": 18
+    },
+    "Fair Go": {
+      "mean": 2.622,
+      "std_dev": 0.485,
+      "pct_positive": 33.3,
+      "pct_negative": 22.2,
+      "count": 9
+    }
+  },
+  "simulation_mode": "full"
+}

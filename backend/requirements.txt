@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+openai
+zep-cloud
+httpx
+python-multipart
+pytest
+pytest-asyncio
+camel-oasis

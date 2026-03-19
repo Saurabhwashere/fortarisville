@@ -1,0 +1,19 @@
+{
+  "id": "employer_brand",
+  "name": "Employer Brand",
+  "description": "Test how different segments of the Australian workforce perceive a company as an employer — for talent attraction, culture, or EVP (Employee Value Proposition) research.",
+  "seed_text_placeholder": "Describe the employer and their EVP or workplace initiative. Include: the company type/size, the key benefit or initiative being communicated, and the target employee audience.",
+  "example_seed_text": "A large Australian mining company is repositioning its employer brand to attract mid-career professionals. Its new EVP emphasises a 'fly-in fly-out with purpose' narrative, highlighting above-market pay ($120k–$180k), 8-weeks-on/6-weeks-off rosters, comprehensive mental health support programmes, and a commitment to net-zero by 2040. The campaign targets workers aged 30–50 in regional and suburban areas.",
+  "suggested_population_size": 500,
+  "suggested_rounds": 4,
+  "demo_population_size": 50,
+  "demo_rounds": 3,
+  "axes_hints": [
+    "Work-life balance and family impact",
+    "Compensation vs. lifestyle trade-off",
+    "Trust in the company's sustainability claims",
+    "Perceived job security and career progression",
+    "Cultural fit and values alignment"
+  ],
+  "anchor_context": "employer attractiveness and willingness to apply or recommend"
+}

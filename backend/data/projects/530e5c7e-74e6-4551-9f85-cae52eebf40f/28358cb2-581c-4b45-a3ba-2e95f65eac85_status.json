@@ -1,0 +1,11 @@
+{
+  "simulation_id": "28358cb2-581c-4b45-a3ba-2e95f65eac85",
+  "round_current": 3,
+  "round_total": 3,
+  "agents_complete": 50,
+  "agents_total": 50,
+  "status": "complete",
+  "message": "Round 3 of 3 complete.",
+  "community_sentiment": null,
+  "active_nodes": []
+}

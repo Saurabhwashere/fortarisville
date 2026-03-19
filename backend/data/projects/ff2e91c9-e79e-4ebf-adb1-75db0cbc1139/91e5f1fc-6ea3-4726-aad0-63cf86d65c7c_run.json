@@ -1,0 +1,11 @@
+{
+  "id": "91e5f1fc-6ea3-4726-aad0-63cf86d65c7c",
+  "project_id": "ff2e91c9-e79e-4ebf-adb1-75db0cbc1139",
+  "status": "running",
+  "config": {
+    "population_size": 10,
+    "rounds": 1,
+    "seed_text": "The federal government has introduced a policy requiring new housing developments within 10km of CBDs to include at least 30% affordable units capped at 75% of median rent, while offering tax offsets to developers and a $25,000 grant to first home buyers for properties under $650,000. Supporters say the package is needed to address the housing crisis; critics warn it may slow construction and reduce supply."
+  },
+  "created_at": "2026-03-15T00:32:19.321999"
+}

@@ -1,0 +1,1278 @@
+{
+  "simulation_id": "6802d4bc-24f5-426b-b3c7-0301c1ce253d_survey",
+  "rounds": [
+    {
+      "round": 1,
+      "question": "The following scenario has been presented to you:\n\nThe federal government announced a policy requiring new housing developments within 10 km of a CBD to include at least 30% affordable units priced no higher than 75% of local median rent, with developers receiving tax offsets. First home buyers are offered a $25,000 grant for properties under $650,000; critics warn the rules may slow construction while supporters say the measures are necessary to tackle the housing affordability crisis.\n\nRespond as yourself \u2014 in your own voice, not as an analyst. Say clearly whether you personally support or oppose this, and why it matters to you. Be direct and specific. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Leading Lifestyles": {
+          "mean": 3.1,
+          "std_dev": 0.494,
+          "pct_positive": 57.1,
+          "pct_negative": 7.1,
+          "count": 14
+        },
+        "Metrotechs": {
+          "mean": 3.011,
+          "std_dev": 0.343,
+          "pct_positive": 66.7,
+          "pct_negative": 16.7,
+          "count": 6
+        },
+        "Aspirationals": {
+          "mean": 3.454,
+          "std_dev": 0.54,
+          "pct_positive": 75.0,
+          "pct_negative": 0.0,
+          "count": 4
+        },
+        "Hearth and Home": {
+          "mean": 2.766,
+          "std_dev": 0.663,
+          "pct_positive": 36.4,
+          "pct_negative": 45.5,
+          "count": 11
+        },
+        "Doing Fine": {
+          "mean": 3.209,
+          "std_dev": 0.537,
+          "pct_positive": 80.0,
+          "pct_negative": 10.0,
+          "count": 10
+        },
+        "Fair Go": {
+          "mean": 2.37,
+          "std_dev": 0.512,
+          "pct_positive": 0.0,
+          "pct_negative": 60.0,
+          "count": 5
+        }
+      },
+      "world_state": "Survey round 1 of 3 complete."
+    },
+    {
+      "round": 2,
+      "question": "Still thinking about that scenario \u2014 focus on this specific aspect:\n\nDeveloper cost vs incentive generosity (how large tax offsets are)\n\nDoes this make you more supportive or more opposed? Speak plainly, in your own voice. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Leading Lifestyles": {
+          "mean": 2.889,
+          "std_dev": 0.338,
+          "pct_positive": 42.9,
+          "pct_negative": 14.3,
+          "count": 14
+        },
+        "Metrotechs": {
+          "mean": 2.811,
+          "std_dev": 0.173,
+          "pct_positive": 16.7,
+          "pct_negative": 0.0,
+          "count": 6
+        },
+        "Aspirationals": {
+          "mean": 3.039,
+          "std_dev": 0.384,
+          "pct_positive": 50.0,
+          "pct_negative": 0.0,
+          "count": 4
+        },
+        "Hearth and Home": {
+          "mean": 2.859,
+          "std_dev": 0.475,
+          "pct_positive": 27.3,
+          "pct_negative": 9.1,
+          "count": 11
+        },
+        "Doing Fine": {
+          "mean": 2.85,
+          "std_dev": 0.324,
+          "pct_positive": 30.0,
+          "pct_negative": 10.0,
+          "count": 10
+        },
+        "Fair Go": {
+          "mean": 2.687,
+          "std_dev": 0.244,
+          "pct_positive": 20.0,
+          "pct_negative": 20.0,
+          "count": 5
+        }
+      },
+      "world_state": "Survey round 2 of 3 complete."
+    },
+    {
+      "round": 3,
+      "question": "Still thinking about that scenario \u2014 focus on this specific aspect:\n\nSupply speed vs affordability strictness (construction pace under 30% requirement and rent cap)\n\nDoes this make you more supportive or more opposed? Speak plainly, in your own voice. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Leading Lifestyles": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 14
+        },
+        "Metrotechs": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 6
+        },
+        "Aspirationals": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 4
+        },
+        "Hearth and Home": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 11
+        },
+        "Doing Fine": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 10
+        },
+        "Fair Go": {
+          "mean": 2.586,
+          "std_dev": 0.0,
+          "pct_positive": 0.0,
+          "pct_negative": 0.0,
+          "count": 5
+        }
+      },
+      "world_state": "Survey round 3 of 3 complete."
+    }
+  ],
+  "community_breakdown": {
+    "Leading Lifestyles": {
+      "count": 14,
+      "pct": 28.0
+    },
+    "Metrotechs": {
+      "count": 6,
+      "pct": 12.0
+    },
+    "Aspirationals": {
+      "count": 4,
+      "pct": 8.0
+    },
+    "Hearth and Home": {
+      "count": 11,
+      "pct": 22.0
+    },
+    "Doing Fine": {
+      "count": 10,
+      "pct": 20.0
+    },
+    "Fair Go": {
+      "count": 5,
+      "pct": 10.0
+    }
+  },
+  "raw_responses": [
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I cautiously support it \u2014 we desperately need more genuinely affordable places so nurses, teachers and young families can live near the city, and as a busy parent with a mortgage I want a mixed, sustainable community for my kids. But the $650,000 cap is unrealistic for Sydney/Canberra and a rigid 30% quota risks slowing construction and pushing costs onto other buyers, so the policy needs better calibration and safeguards to protect supply.",
+      "score": 2.889
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support this in principle \u2014 forcing 30% affordable units and a $25k first\u2011home grant tackles the imbalance that keeps young people and essential workers priced out of our cities. It matters to me because my kids\u2019 generation and the renters I know can\u2019t afford to live near jobs and public transport, and higher\u2011density, mixed communities also cut sprawl and emissions. But the policy must be paired with meaningful tax incentives and faster planning approvals, or the risk of stalled construction will negate the benefits.",
+      "score": 3.063
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support this \u2014 making sure new developments include real affordable units and giving first-home buyers a $25k boost actually helps people like me get into the city where the jobs, study and creative/fashion scenes are. It matters because rent near the CBD is crazy and without changes I\u2019ll be stuck living at home forever or paying way too much just to be close to opportunities. I get the worries about slower construction, but tax offsets and clear rules are a fair trade if it actually makes renting and buying possible for young people.",
+      "score": 3.91
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it \u2014 heavy\u2011handed quotas and rent caps will scare off builders, slow supply and just shift costs onto taxpayers and existing homeowners. The $25,000 grant sounds nice but will probably just push prices up in many areas. As a proud, long\u2011time homeowner I don't want my rates or property values used to prop up poorly thought\u2011out engineering \u2014 we need sensible supply\u2011side fixes, not blanket mandates.",
+      "score": 2.435
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support it. As a young Indian-Australian working in tech who wants to buy near the city, the 30% affordable units plus the $25,000 first-home grant actually make a real difference for being able to live close to work, gym and social life. I\u2019m a bit worried stricter rules could slow construction, but the developer tax offsets and a direct buyer grant make this a practical, necessary step to tackle the housing crunch.",
+      "score": 3.175
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I support it \u2014 as someone on about $40k a year renting in Sydney, anything that forces new builds to have cheap units close to jobs actually matters to me instead of empty promises. I don\u2019t trust giving developers tax breaks or a $25k handout that won\u2019t even buy anything near here, but if it gets me a shot at paying less than half my pay to live near work I\u2019m for it even if it slows some building.",
+      "score": 2.927
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support the policy \u2014 it\u2019s a necessary step to keep essential workers and younger families near jobs and services rather than pushing them to the fringes. It matters to me because I care about social equity, vibrant mixed communities, and making home ownership genuinely attainable for the next generation. I do worry the rules could slow construction unless paired with streamlined approvals and practical incentives, so the government should guard against unintended delays.",
+      "score": 2.533
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I oppose the mandatory 30% affordable-unit rule as written \u2014 it risks choking off new supply and hiking costs by making developments less viable, which in the end makes rents worse. I\u2019m fine with targeted support like the $25,000 first\u2011home grant and sensible tax offsets, but only if paired with genuine deregulation and faster approvals so more housing actually gets built. This matters to me because I want practical fixes that increase supply and keep cities liveable, not headline policies that sound bold but backfire.",
+      "score": 2.423
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose it \u2014 well-intentioned but likely to slow new inner-city development and shrink supply, which will push rents and prices up rather than help. The 75%-of-median-rent cap and 30% requirement will hit developer viability even with tax offsets, and the $650k first-home limit is basically meaningless for Sydney \u2014 so it won't help the people who actually need it. This matters to me because I live and invest in Sydney, enjoy renovating and the vibrancy of inner suburbs, and I don't want policy that makes housing scarcer and our city less liveable.",
+      "score": 1.901
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Forcing developers to set aside 30% at a steep rent cut and then sweetening the deal with tax offsets is heavy-handed \u2014 it\u2019ll deter builders, slow supply and ultimately push prices up for everyone while taxpayers pick up the bill; the $25,000 grant with a $650k cap sounds good on paper but won\u2019t fix underlying supply problems. It matters to me because I\u2019m practical and self-reliant \u2014 I want sensible policies that boost housing supply and let people afford homes without heavy-handed mandates or higher taxes.",
+      "score": 2.021
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it in principle \u2014 families like mine need more affordable homes near work and schools, and the $25,000 first\u2011home buyer grant will genuinely help young buyers get a start. But it matters to me that the policy doesn\u2019t choke off new supply or reduce build quality, so the government must closely monitor outcomes and stop tax offsets from becoming windfalls for developers.",
+      "score": 3.422
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. Forcing 30% of new inner\u2011city housing to be capped and waving tax offsets and big grants will probably slow construction, shift costs around and hand taxpayer money to developers \u2014 the $25,000 grant risks just inflating prices. It matters to me because I'm cautious about Canberra meddling with markets, I don't want my taxes wasted, and I worry these clumsy fixes will make housing less stable for everyone.",
+      "score": 1.86
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support this \u2014 we need genuinely affordable housing near CBDs so nurses, baristas, teachers and young couples can actually afford to live close to the city that supports them. As a Melbourne resident who loves theatre, cafes and weekends out, it matters to me that our city stays diverse and accessible rather than becoming only for the wealthy; we should just design the scheme carefully so it doesn\u2019t unduly slow construction.",
+      "score": 2.883
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support it \u2014 we desperately need more genuinely affordable places near the city, and as a renting parent of a big family in Brisbane cheaper rentals within 10km would make work, school and getting out easier on our tight budget. I\u2019m worried the 75%-of-median rule and the $650k first\u2011home cap won\u2019t cover family-sized homes near the CBD and that developers might slow building, so the policy needs stronger safeguards to actually deliver homes we can afford.",
+      "score": 3.117
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I mostly support it \u2014 anything that forces developers to build cheaper homes and gives first-home buyers a $25,000 leg-up helps people like me on a low income who've been priced out for years. I'm damned wary it'll slow construction or let builders hide the costs elsewhere, and I don't trust government tax offsets to stop them gaming the system. Still, if it genuinely creates more affordable places near the city for ordinary folks, it's worth backing.",
+      "score": 2.957
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support this package overall \u2014 forcing a meaningful share of genuinely affordable units and helping first\u2011home buyers tackles a real social problem that affects my family and community. It matters to me that younger people and renters have a foothold near jobs and services, but the policy must be carefully designed (strong tax offsets and streamlined approvals) so it doesn\u2019t unintentionally slow construction and make supply worse.",
+      "score": 3.646
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support it \u2014 requiring 30% affordable units at about 75% of local median rent and offering a $25,000 first\u2011home grant would actually help families like mine. As a renting young parent in Brisbane with a big household, we\u2019re constantly squeezed by rent and need cheaper, nearby options for work, schools and childcare so we can get ahead. Critics say it might slow construction, but with tax offsets for developers this kind of push is necessary to ease the cost\u2011of\u2011living pressure we feel every week.",
+      "score": 3.272
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support it \u2014 we need more genuinely affordable homes near the city so my big family can afford decent space and cut long, expensive commutes. It might slow some building, but the 30% affordable units and the $25,000 grant actually give families like mine a real chance to find or buy somewhere within reach.",
+      "score": 3.839
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it. As someone living in Melbourne who loves theatre, caf\u00e9s and a diverse inner city, this kind of requirement and the $25,000 first\u2011home grant help keep artists, young families and renters in the places that make our cities vibrant rather than forcing everyone to the outer suburbs. It matters to me because affordability underpins cultural life and social mobility \u2014 just please design it so planning red tape doesn\u2019t slow the homes actually going up.",
+      "score": 3.906
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose this. Sounds like another well-meaning but clumsy government fix that'll slow down building and make developers pass costs on somewhere else \u2014 meaning fewer homes and higher rents for folks like me on a tight income. I need practical solutions that actually increase supply and keep rents down, not more red tape and giveaways that end up costing taxpayers.",
+      "score": 2.367
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. As an older homeowner on a fixed income I sympathise with young people, but forcing 30% affordable units and price caps will scare off builders, slow construction and shove costs onto taxpayers like me \u2014 I don't trust more heavy-handed meddling. A $25,000 grant sounds nice, but I'd rather see sensible incentives than big new rules that change neighbourhoods and create more red tape.",
+      "score": 2.305
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 as a student living near the city on a tight budget, more guaranteed affordable units and a first\u2011home grant actually matter to people like me who want to stay close to work, uni and friends. That said, the $650k cap seems unrealistic for inner Sydney/Melbourne and developers could slow building if incentives aren\u2019t strong enough, so the government needs to make sure the policy doesn\u2019t backfire.",
+      "score": 3.11
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support the goal of more affordable housing, but I oppose this blunt 30% mandate within 10 km of CBDs because it risks slowing construction, reducing build quality and making projects financially unviable. Tax offsets and a $25,000 first\u2011home grant are sensible, but forcing units to rent at 75% of the median will deter developers and ultimately worsen the supply shortage that keeps prices high \u2014 that directly affects my property investments and neighbourhoods I choose to live in. I want smarter, supply\u2011boosting incentives and faster approvals, not one\u2011size\u2011fits\u2011all rules that sound good on paper but could backfire.",
+      "score": 3.378
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support this policy \u2014 making at least 30% of new inner\u2011city housing genuinely affordable matters to keep our cities diverse and livable so baristas, teachers and nurses can actually afford to live near the theatres, cafes and jobs that make city life worth loving. As someone who lives in Melbourne/Sydney and values cultural vibrancy, this helps sustain the communities I enjoy, though we must watch planning red tape and ensure the tax offsets actually prevent construction slowdowns.",
+      "score": 3.672
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 forcing 30% genuinely affordable units near the CBD and helping first-home buyers is the kind of pragmatic, progressive policy we need to rein in rent gouging and cut urban sprawl and emissions. As a renter in Sydney this would actually change people\u2019s lives, but the government must guard against loopholes in the tax offsets and speed up planning approvals so the rules don\u2019t perversely slow construction.",
+      "score": 2.817
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 as a young family trying to break into the Sydney market, the $25,000 grant and guaranteed affordable units near the CBD actually make home ownership and reasonable commutes achievable for us. It also matters socially and economically: getting more workers and families living close to jobs reduces stress and childcare costs. I\u2019m wary developers might slow projects, but the tax offsets and tighter rules are a necessary push to fix a market that\u2019s been stacked against buyers like me.",
+      "score": 3.214
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support it \u2014 we need more genuinely affordable homes so families like mine can afford to live near work and schools, and the $25,000 first\u2011home grant would actually help get young families into the market. I just hope the government gets the balance right so the new rules and tax offsets don\u2019t slow construction and make the overall shortage worse.",
+      "score": 3.743
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support it \u2014 we need concrete moves to make living near work affordable, and the 30% affordable units plus a $25k first\u2011home grant would actually help people like me get into the market instead of being priced out. It matters because I\u2019m saving to buy close to the CBD for work and lifestyle reasons (less commuting, gym and community access), and the developer tax offsets seem a reasonable trade so long as they don\u2019t choke off construction.",
+      "score": 3.716
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Forcing 30% capped-price units and tossing out big grants will scare off builders, slow new supply and end up shifting costs onto taxpayers and homeowners, while the $25,000 handout risks just driving up prices. My home is my nest egg and I care about keeping our neighbourhoods safe and well maintained \u2014 we need sensible supply-side fixes, not schemes that tinker with markets and punish ordinary owners.",
+      "score": 1.848
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose the compulsory 30% affordable-unit rule because it will likely slow construction, push up overall prices and lower quality as developers pass costs on, though I support the $25,000 first\u2011home buyer grant for properties under $650k. This matters to me as a family-focused buyer near the CBD \u2014 we need more supply and sensible, targeted help for new buyers, not blunt rules that risk making the housing problem worse and leave taxpayers on the hook.",
+      "score": 2.7
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 Sydney is becoming unbearable for the people who keep our cafes, restaurants and events running, and forcing more genuinely affordable homes within 10km of the CBD helps keep the city liveable and diverse. It matters to me because my weekends, social life and local businesses rely on those workers being able to afford to live nearby; we should back policies that keep the city vibrant even if developers whinge.",
+      "score": 2.955
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it \u2014 I\u2019m not keen on heavy-handed 30% mandates because they\u2019ll scare off builders, slow supply and end up pushing costs onto regular buyers like me while concentrating potential social problems near the CBD. I\u2019m all for helping first-home buyers with sensible grants, but this package risks wrecking housing supply and my neighbourhood\u2019s amenity.",
+      "score": 2.921
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support it \u2014 we need concrete steps to make living near work and services affordable for younger families and essential workers, not just empty pledges. It matters to me because stable, diverse neighbourhoods keep our cities liveable and give the next generation a real chance to get a foothold. I do worry about slowing construction, so the tax offsets and the $25,000 grant must be tightly enforced and monitored so the policy actually delivers homes, not just planning delays.",
+      "score": 3.728
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose this policy as written. It\u2019s well-meaning, but forcing 30% of new CBD-area units to rent at 75% of median and capping first-home grants at $650k will likely deter developers, slow supply, and push new projects further out\u2014making inner\u2011city living scarcer and hurting both renters and property owners like me who value a vibrant CBD lifestyle and investment growth. I\u2019d back targeted, market-friendly fixes (faster approvals, density reform and calibrated incentives) instead of blunt quotas that could backfire.",
+      "score": 3.35
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 requiring 30% affordable units and offering targeted first\u2011home grants are sensible, progressive steps to keep workers, teachers, artists and young families in our cities. It matters to me because housing that\u2019s only for the wealthy hollowed out Melbourne\u2019s cultural vibrancy and social mix, and I\u2019d rather accept sensible developer incentives than keep watching our communities become exclusive.",
+      "score": 3.506
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support it \u2014 as a renting parent with a big family in Brisbane, cheaper homes close to the CBD would cut our commute, childcare stress and weekly rent that\u2019s eating into everything else. I\u2019m worried developers might slow construction and the $650k cap won\u2019t help in all areas, but I\u2019d rather see rules that actually force more affordable places to be built than keep doing nothing while families like mine struggle.",
+      "score": 2.716
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose it. Forcing builders to set aside 30% of units at below\u2011market rents and dangling grants will only make projects harder to pencil and is likely to push up prices or slow building, while the $25,000 handout will just inflate prices for first buyers. It matters to me because on a fixed pension I rely on steady property values and sensible, gradual change \u2014 I don't want heavy\u2011handed schemes that make housing scarcer or pricier in the long run.",
+      "score": 1.894
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I generally support the goal \u2014 more genuinely affordable units and a $25,000 boost for first-home buyers would make a real difference for people trying to get into the market here in Melbourne. That said, I'm sceptical of heavy-handed quotas and price caps slowing construction or forcing lower-quality builds, so the government needs tight oversight and smarter incentives to make sure developers can still deliver modern, tech-ready homes.",
+      "score": 3.283
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 we need healthier social mix close to our CBDs so nurses, teachers and young families can actually live near work and culture, cutting commutes and emissions. I do worry it could slow construction unless paired with stronger incentives and faster approvals, but the tax offsets and first\u2011home grants are sensible steps toward a fairer city. This matters to me because I love living in a vibrant, accessible Sydney and want housing policy that preserves that while being socially responsible.",
+      "score": 2.547
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it \u2014 well\u2011meaning, but heavy\u2011handed. Mandating 30% at below\u2011market rents and dangling grants will scare off builders, slow construction and lower the quality of new developments, and in the long run that\u2019ll hurt property values and local amenity. As a retired homeowner in regional NSW who\u2019s worked hard to pay off my place, I want sensible, market\u2011friendly solutions, not policies that punish builders and risk higher taxes or shoddy housing.",
+      "score": 2.081
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 we need real action to stop inner-city displacement and make room for teachers, nurses, artists and young families who keep our neighbourhoods alive. Requiring 30% genuinely affordable units near the CBD and offering tax offsets strikes a reasonable balance between social need and keeping development viable, and it also reduces long commutes and emissions. As someone who lives in the city and values vibrant, diverse urban life, this matters because I want our communities to stay inclusive and culturally rich, not just unaffordable enclaves.",
+      "score": 3.081
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support this policy because we desperately need affordable, secure homes near the city \u2014 as a young person on a modest income in outer Sydney I want a stable place for my future and my faith/community to thrive. The $25,000 grant helps first-home buyers, but I worry the 30% mandate could slow construction or push costs onto buyers if developers pass them on, and the tax offsets must be managed so they don\u2019t just add to wasteful spending. Overall I back it but only if paired with smart incentives to keep building fast and responsibly.",
+      "score": 3.681
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support it \u2014 we desperately need more genuinely affordable places close to the CBD so families like ours, renting on about $86k a year, don't spend half our pay on rent and waste hours commuting. For us, being near work, school and public transport matters, and forcing 30% affordable units with tax offsets is a practical way to get developers building for ordinary people. I do worry developers might slow projects or push new housing further out, and the $25,000 first\u2011home grant under $650k might not stretch far in some suburbs, but on balance this would help my family more than doing nothing.",
+      "score": 3.627
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support the goal of forcing more genuinely affordable units into new developments, but I\u2019m wary of heavy-handed rules that could slow building or let developers skimp on quality and pass costs onto buyers. The $25,000 first\u2011home grant sounds helpful, though a $650k cap is useless in parts of Sydney and Melbourne \u2014 it needs smarter regional calibration. This matters to me because high rents squeeze my ability to kit out a proper home and keep friends and young people living near work, and I don\u2019t trust government to get the details right without unintended consequences.",
+      "score": 3.454
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. Forcing developers to set aside big chunks of new builds and handing out big grants will slow construction, jack up costs and leave taxpayers like me \u2014 on a modest income out in the regions \u2014 footing the bill. It matters because I value steady, affordable housing and don't want more meddling that risks fewer homes being built and higher taxes.",
+      "score": 1.739
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose this. Forcing developers to set aside 30% discounted units so close to CBDs will deter building, slow supply and ultimately push up prices and reduce quality \u2014 that directly hurts home owners and renovators like me who rely on a healthy market and steady stock for projects and investment. The $25,000 grant sounds nice but the $650,000 cap is unrealistic for inner areas and won\u2019t fix the underlying supply problem.",
+      "score": 2.645
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 cities need a real mix of incomes to stay liveable, and forcing 30% affordable units near the CBD helps keep cafes, bars and services staffed by people who can actually afford to live nearby. It matters to me because I work and socialise in the inner city and want short commutes and diverse neighbourhoods, and I\u2019d rather see policy nudges than watch whole precincts get unaffordable. That said, the $650k first\u2011home cap feels a bit low for inner\u2011city stock and the tax offsets must be strong so builders don\u2019t just slow projects.",
+      "score": 3.09
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 forcing 30% affordable units near the CBD and the $25k first-home grant actually gives people like me a shot at living close to work, events and my social life instead of wasting hours on trains. It matters because rent eats half my pay and keeping young, creative people in the city helps the culture and economy; the tax offsets seem fair to avoid choking off construction.",
+      "score": 3.564
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support it. We\u2019re juggling a mortgage and a big household in Queensland, so locking in affordable units near work and giving first-home buyers a $25,000 helping hand could actually get our kids or mates into a place instead of being stuck renting forever. I do worry it could slow building or push up costs elsewhere, but making life easier for families like mine matters more.",
+      "score": 3.178
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support it \u2014 we need more genuinely affordable homes and that $25,000 grant could actually help families like mine get into a place near work and the kids\u2019 schools. I just worry developers might slow or water down building and shift costs onto buyers, which would make the whole problem worse for people trying to buy and keep a mortgage.",
+      "score": 3.569
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m more opposed if big tax offsets just pad developer profits while doing nothing for housing affordability \u2014 I don\u2019t want my taxes becoming a developer bonus when I\u2019m juggling a mortgage and kids. I\u2019d back incentives only if they\u2019re tightly targeted, transparently tied to delivering genuinely affordable homes and include clawbacks if targets aren\u2019t met.",
+      "score": 3.182
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "I\u2019m wary \u2014 big tax offsets only win me over if they match genuine extra costs and are tied to clear public outcomes like affordable housing or net\u2011zero construction. If they just swell developer margins, I\u2019m opposed; I\u2019ll back targeted, time\u2011limited incentives with transparency and clawbacks, not blanket giveaways.",
+      "score": 2.827
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "If developers get huge tax offsets while housing costs keep climbing, I'm more opposed \u2014 feels like public money just padding profits. I\u2019m more supportive of smaller, targeted incentives that actually force delivery of affordable homes and transparency. Give me results, not giveaways.",
+      "score": 3.175
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "That makes me more opposed \u2014 I don't want my tax dollars padding developers' pockets while they already make a quid. If incentives are needed they should be small, tightly targeted and only paid once real community benefits and housing outcomes are delivered. I worked hard for my home and I won't back giveaways that just encourage waste.",
+      "score": 3.756
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I\u2019m more opposed if the tax offsets are huge and just soak up developer risk \u2014 that just shifts the bill to taxpayers without guaranteeing real public benefit. I\u2019ll support incentives that are sized so developers still have skin in the game and the community actually gets affordable housing or clean jobs in return.",
+      "score": 2.72
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Opposed \u2014 it stinks when big tax offsets turn into another handout for developers while I\u2019m still scraping rent and bills. They\u2019ll hike prices or the government\u2019ll lose revenue and cut services I rely on, so why should the rich get another leg-up? I\u2019m not for anything that helps builders more than people like me.",
+      "score": 2.426
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I\u2019m wary \u2014 if tax offsets are large compared with actual developer costs it makes me more opposed, because it looks like handing public money to private profit without clear public benefit. I\u2019m more supportive when incentives are modest, tightly targeted to fix real market failures, and come with transparency and clawbacks so taxpayers see value. Fairness and measurable community outcomes are what would win me over.",
+      "score": 2.61
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "If the tax offsets just bridge a genuine gap between developer cost and viable returns, I\u2019m supportive \u2014 they can unlock projects and private capital without bloating govt balance sheets. But if offsets are so generous they create windfalls for developers and shove the bill onto everyday taxpayers, I\u2019m firmly opposed. Make them transparent, time\u2011limited and clawback\u2011ready, not permanent sweetheart deals.",
+      "score": 2.883
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m more opposed when tax offsets are outsized compared with actual developer costs \u2014 feels like handing developers a windfall while taxpayers pick up the tab and it can just push prices up. If offsets are tightly targeted to cover genuine extra costs and actually speed up building the homes we need, I\u2019d be more supportive. Keep it efficient, not a giveaway.",
+      "score": 3.331
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "If the plan hands big tax offsets to developers I\u2019m opposed \u2014 don\u2019t want taxpayers subsidising developers\u2019 profits while we foot the bill. I\u2019d be more supportive if offsets were modest, targeted and proved to actually deliver homes, not just pad margins. Fair go: make them take some of the risk, not offload it onto the rest of us.",
+      "score": 2.701
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "It makes me more opposed \u2014 I don\u2019t want taxpayers footing big windfalls for developers while housing stays expensive for families like mine. I\u2019d only support modest, tightly targeted offsets that are conditional on delivering genuinely affordable homes or clear community benefits, not broad giveaway tax breaks.",
+      "score": 2.401
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "I reckon I\u2019d be pretty opposed if the tax offsets are big and just pad developers\u2019 pockets \u2014 feels like a giveaway paid for by the rest of us. If developers genuinely can\u2019t build without modest, tightly\u2011conditioned offsets that deliver real local benefits, I might back that, but no blank cheques.",
+      "score": 3.122
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m more opposed if huge tax offsets just boost developer profits while doing nothing for housing affordability or sustainability \u2014 that feels like poor value for taxpayers. I\u2019m supportive when incentives are tightly calibrated to cover only the genuine extra cost of delivering public benefits (like affordable units or green standards) and are transparent and time-limited. Get the balance right and I\u2019m happy to back sensible, outcome-driven incentives.",
+      "score": 3.151
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I\u2019m more opposed if developers are handed big tax offsets just because they cry high costs \u2014 feels like renters and taxpayers (like me, with kids and tight cash) end up paying for their margins. I\u2019d only support modest, tightly conditional incentives that actually deliver lower rents or more social housing, not blanket giveaways.",
+      "score": 2.32
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "If developers are getting big tax offsets while I\u2019m scraping by on a pension, I\u2019m opposed. I might tolerate small, tightly\u2011conditioned incentives that actually deliver real affordable homes, not just boost profits. Otherwise it\u2019s another handout to big business on my dime.",
+      "score": 2.768
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I\u2019m more opposed to very generous tax offsets for developers \u2014 it feels like taxpayers picking up the tab for private profit with no guaranteed community benefit. I\u2019d support modest, transparent incentives only when they\u2019re tightly tied to real public outcomes like affordable housing or public space. Big offsets to cover developers\u2019 cost blowouts would lose my support.",
+      "score": 2.77
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "Makes me more opposed. If big tax offsets just pad developers\u2019 pockets and don\u2019t actually bring down rents or deliver affordable homes for families like mine, it\u2019s a raw deal. I\u2019d back smaller, conditional incentives that actually lead to cheaper housing or real community benefits.",
+      "score": 2.805
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I\u2019m pretty opposed to huge tax offsets for developers unless they actually bring down rents or build proper affordable homes \u2014 we can\u2019t afford giveaways that just swell developer profits while families keep struggling. I\u2019d back smaller, targeted incentives that only kick in if they deliver real, long-term affordable housing for people like us.",
+      "score": 3.249
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m more opposed if the tax offsets are so generous they simply underwrite developer profits \u2014 that feels like taxpayers footing a private windfall. I\u2019d support incentives only when they\u2019re modest and clearly tied to public benefits like genuinely affordable housing, better sustainability outcomes, or community facilities.",
+      "score": 3.046
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "If the developers are actually taking the risk and incentives are small and targeted, I\u2019d be more supportive \u2014 we need homes and sensible help can nudge them along. But if it hands big tax offsets that let builders pocket windfalls while ordinary taxpayers and services pay the price, I\u2019m strongly opposed. Don\u2019t give fat cats a free ride.",
+      "score": 2.535
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I\u2019m more opposed \u2014 I don\u2019t like the idea of big tax giveaways to developers while regular folk foot the bill. If any incentive\u2019s needed it should be modest and strictly tied to real community benefits, not a blank cheque. I want value for money and proper accountability, that\u2019s all.",
+      "score": 3.733
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "I\u2019m more opposed \u2014 massive tax offsets just feel like a giveaway to developers, not a fix for real affordability. If developer costs are high, any incentives should be modest and conditional on long-term affordable rents or social housing outcomes. As a student on a tight budget, I want public money to help people, not pad profits.",
+      "score": 2.935
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m skeptical \u2014 if big tax offsets just fatten developer margins without cutting prices or delivering real affordable homes, I\u2019m opposed. I\u2019ll support generosity only when it\u2019s tightly targeted, requires measurable affordable-housing outcomes, and includes transparency/clawbacks so taxpayers see value.",
+      "score": 2.755
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "It makes me more opposed if tax offsets are wildly generous compared with developer costs \u2014 that just looks like subsidising profit with public money. I\u2019m much more comfortable with modest, transparent offsets that reduce genuine risk and deliver clear community benefits rather than windfalls.",
+      "score": 2.626
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "Plainly: I'm supportive if offsets just cover the genuine incremental cost of delivering real climate and social benefits, with tight conditions and measurement \u2014 but strongly opposed if they become oversized windfalls that look like corporate welfare. I want transparent, time\u2011limited incentives tied to measurable emissions cuts and lasting affordability, not blank cheques that inflate developers' profits.",
+      "score": 3.05
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m more opposed if offsets are huge \u2014 they just hand developers windfalls without guaranteeing cheaper or more homes. I\u2019d back modest, tightly targeted tax offsets tied to clear outcomes (affordable units delivered on time) so taxpayers like me actually get value. Transparency and clawbacks if targets aren\u2019t met are non\u2011negotiable.",
+      "score": 2.208
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Makes me more opposed \u2014 if big tax offsets just fatten developers' profits while house prices stay up, that's not fair to families trying to pay a mortgage. I\u2019d back incentives only if they\u2019re modest and tied to actually delivering cheaper homes or lower rents, not just a payout to builders.",
+      "score": 2.735
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I\u2019m supportive only if incentives are tightly tied to real extra costs and clear public benefits \u2014 like affordable homes or local jobs \u2014 so taxpayers see value. I\u2019m firmly opposed if offsets are overly generous and just create windfalls for developers while pushing up prices.",
+      "score": 3.306
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "It makes me more opposed \u2014 if those tax offsets are so generous they cover most developer costs, it\u2019s just a big giveaway to property firms using hard\u2011earned taxpayer dollars and invites shonky shortcuts. I\u2019d only back modest, tightly targeted offsets that demand clear community benefits, not blanket handouts.",
+      "score": 3.065
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m wary of big, open\u2011ended tax offsets for developers \u2014 I don\u2019t want my taxes funding windfalls for companies while families pick up the bill. If incentives are modest, time\u2011limited and tied to real outcomes (affordable housing, infrastructure delivered on time), I\u2019d back them; if they\u2019re generous and permanent, I\u2019m opposed.",
+      "score": 3.448
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "If the offsets are modest and actually get more homes built in Sydney, I'm broadly supportive \u2014 pragmatic incentives beat nothing. But if they turn into massive tax giveaways that pad developer profits without guaranteed affordable units or delivery timelines, I'm firmly opposed.",
+      "score": 2.956
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Honestly, if developers are getting huge tax offsets while ordinary homeowners foot the bill, I\u2019m opposed \u2014 feels like rewarding big business at the expense of the neighbourhood. I\u2019d back modest, targeted incentives that actually deliver affordable homes or better amenities, but not blanket giveaways that encourage overdevelopment or shoddy builds.",
+      "score": 2.974
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I\u2019m more supportive when incentives just cover real extra costs and actually deliver public benefits like affordable housing or greener buildings. I\u2019m opposed if tax offsets are overly generous and simply boost developer profits at taxpayers\u2019 expense \u2014 that feels like corporate welfare. Make it transparent and targeted, and I\u2019ll back it.",
+      "score": 3.601
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m more opposed if the offsets are overly generous \u2014 I don\u2019t want my tax dollars creating developer windfalls or inflating housing costs. I\u2019d back modest, targeted tax offsets that clearly match extra developer costs and deliver measurable public benefits; anything beyond that loses my support.",
+      "score": 2.632
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I'm more opposed if tax offsets are large compared with genuine developer costs \u2014 public money shouldn't be padding corporate profits. I'll support modest, tightly targeted incentives only where they clearly lower costs to deliver affordable housing or green outcomes, with transparency and clawbacks.",
+      "score": 2.882
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "Makes me more opposed. Big tax offsets for developers feel like handouts that won\u2019t help families like mine \u2014 they just pad profits and can push up prices. If there are incentives, tie them to real affordable housing outcomes, not just cheque-writing.",
+      "score": 3.32
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I'm more opposed. Handing developers big tax offsets feels like subsidising wealthy builders while we lose revenue for local services and ordinary folks pay the bill. A small, tightly\u2011conditioned incentive that only covers real extra costs and forces genuine community benefits might be acceptable, but I don't trust generous giveaways.",
+      "score": 2.714
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "If the tax offsets actually cover the real development costs, I\u2019d be more supportive \u2014 it\u2019d help local studios get projects off the ground without weird grant paperwork. But if offsets are oversized and hand more to big players than they need, I\u2019m opposed \u2014 that\u2019s just taxpayers funding rent-seeking. I\u2019d want strict transparency and clawbacks, because I don\u2019t trust government giveaways to industry unless they\u2019re tightly controlled.",
+      "score": 2.897
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m more supportive when tax offsets are modest, clearly targeted and tied to real public outcomes (affordable homes, high sustainability standards); I\u2019m opposed when they\u2019re huge and uncapped. Big, generous offsets just pad developer margins at the taxpayers\u2019 expense and divert money from hospitals, schools and climate action. Give me conditional, transparent incentives that actually deliver community benefit.",
+      "score": 3.071
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "If the scheme hands big tax breaks to developers so they keep making tidy profits, I\u2019m opposed \u2014 taxpayers shouldn\u2019t be subsidising wealthy builders. I\u2019d be more supportive if offsets were modest, tightly tied to delivering genuinely affordable homes and the extra costs they face, not a blank cheque.",
+      "score": 2.137
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "If the tax offsets dwarf the developer\u2019s real costs, I\u2019m opposed \u2014 it starts to look like corporate welfare that robs funding from schools, transport and climate action. I\u2019m more supportive when incentives are modest, tightly targeted to deliver public benefits (affordable housing, genuine green standards), transparent and time\u2011limited with clawbacks if targets aren\u2019t met.",
+      "score": 2.753
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Aspirationals",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Leading Lifestyles",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Doing Fine",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Fair Go",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Metrotechs",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    },
+    {
+      "type": "survey_response",
+      "round": 3,
+      "community": "Hearth and Home",
+      "content": "[no response]",
+      "score": 2.586
+    }
+  ],
+  "community_scores": {
+    "Leading Lifestyles": {
+      "mean": 2.858,
+      "std_dev": 0.405,
+      "pct_positive": 33.3,
+      "pct_negative": 7.1,
+      "count": 42
+    },
+    "Metrotechs": {
+      "mean": 2.803,
+      "std_dev": 0.282,
+      "pct_positive": 27.8,
+      "pct_negative": 5.6,
+      "count": 18
+    },
+    "Aspirationals": {
+      "mean": 3.026,
+      "std_dev": 0.522,
+      "pct_positive": 41.7,
+      "pct_negative": 0.0,
+      "count": 12
+    },
+    "Hearth and Home": {
+      "mean": 2.737,
+      "std_dev": 0.484,
+      "pct_positive": 21.2,
+      "pct_negative": 18.2,
+      "count": 33
+    },
+    "Doing Fine": {
+      "mean": 2.882,
+      "std_dev": 0.443,
+      "pct_positive": 36.7,
+      "pct_negative": 6.7,
+      "count": 30
+    },
+    "Fair Go": {
+      "mean": 2.548,
+      "std_dev": 0.353,
+      "pct_positive": 6.7,
+      "pct_negative": 26.7,
+      "count": 15
+    }
+  },
+  "simulation_mode": "survey"
+}

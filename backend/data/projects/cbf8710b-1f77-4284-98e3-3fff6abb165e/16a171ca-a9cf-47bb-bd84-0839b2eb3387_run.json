@@ -1,0 +1,13 @@
+{
+  "id": "16a171ca-a9cf-47bb-bd84-0839b2eb3387",
+  "project_id": "cbf8710b-1f77-4284-98e3-3fff6abb165e",
+  "status": "running",
+  "config": {
+    "population_size": 50,
+    "rounds": 4,
+    "seed_text": "Australia has enacted a law banning children under 16 from using social media, forbidding parental override, and requiring platforms to verify age with government ID under threat of fines up to $50M. Proponents point to youth mental health evidence to justify the measure, while critics cite privacy risks and practical enforcement obstacles.",
+    "simulation_mode": "full",
+    "demo_mode": false
+  },
+  "created_at": "2026-03-16T01:42:53.899543"
+}
