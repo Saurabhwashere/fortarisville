@@ -45,12 +45,12 @@
             <label class="label">Category</label>
             <select v-model="category" class="field-select">
               <option value="">Select a category…</option>
-              <option>Consumer Product</option>
-              <option>Policy / Regulation</option>
-              <option>Employer Brand / Workplace</option>
-              <option>FMCG</option>
-              <option>Financial Services</option>
-              <option>Pricing / Fee Change</option>
+              <option>Work Arrangements</option>
+              <option>Compensation &amp; Benefits</option>
+              <option>Team Structure</option>
+              <option>HR Policy</option>
+              <option>Technology &amp; Tools</option>
+              <option>Strategy &amp; Direction</option>
               <option>Communications / Messaging</option>
               <option>Other</option>
             </select>
@@ -462,7 +462,7 @@ function exportComparison() {
   const url = URL.createObjectURL(blob)
   const a = document.createElement('a')
   a.href = url
-  a.download = `fortaris-compare-${Date.now()}.json`
+  a.download = `kaya-compare-${Date.now()}.json`
   a.click()
   URL.revokeObjectURL(url)
 }

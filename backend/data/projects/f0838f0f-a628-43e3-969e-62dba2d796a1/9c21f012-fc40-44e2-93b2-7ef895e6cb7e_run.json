@@ -1,0 +1,13 @@
+{
+  "id": "9c21f012-fc40-44e2-93b2-7ef895e6cb7e",
+  "project_id": "f0838f0f-a628-43e3-969e-62dba2d796a1",
+  "status": "running",
+  "config": {
+    "population_size": 50,
+    "rounds": 2,
+    "seed_text": "The federal government has introduced a policy requiring at least 30% affordable units in new developments within 10km of a CBD, with those units rented at no more than 75% of median rent, plus tax offsets for developers. It also offers a $25,000 first-home buyer grant restricted to properties under $650,000; critics warn the rules will slow construction while supporters say the measures are necessary to tackle the housing crisis. The policy balances supply-side mandates with financial incentives and targeted buyer support, creating trade-offs between affordability goals and developer economics.",
+    "simulation_mode": "full",
+    "demo_mode": false
+  },
+  "created_at": "2026-04-11T04:13:03.148474"
+}

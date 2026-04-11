@@ -46,9 +46,9 @@
         </ul>
       </section>
 
-      <!-- Helix community breakdown -->
+      <!-- Segment breakdown -->
       <section class="section" v-if="communityRows.length">
-        <h2 class="section-heading">Helix Community Population Distribution</h2>
+        <h2 class="section-heading">Workforce Segment Distribution</h2>
         <div class="community-bars">
           <div
             v-for="row in communityRows"

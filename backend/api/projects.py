@@ -1,7 +1,7 @@
 """
 projects.py — FastAPI router for /api/projects endpoints.
 
-Provides full CRUD-like operations for Fortaris simulation projects:
+Provides full CRUD-like operations for Kaya simulation projects:
   POST   /api/projects          — create a project and build its knowledge graph
   GET    /api/projects          — list all projects
   GET    /api/projects/{id}     — retrieve a single project with its graph

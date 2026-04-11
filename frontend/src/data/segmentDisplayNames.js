@@ -1,34 +1,44 @@
 export const DISPLAY_NAMES = {
-  '101': { name: 'Affluent city professional',     income: '$182k avg', population_k: 666,  tags: ['sustainability-driven', 'big spender', 'culturally engaged'],      group: 'high' },
-  '102': { name: 'Wealthy inner-city resident',    income: '$170k avg', population_k: 357,  tags: ['progressive', 'Melbourne/Sydney', 'socially aware'],                group: 'high' },
-  '103': { name: 'Inner-city progressive',         income: '$162k avg', population_k: 276,  tags: ['environmentally conscious', 'left-leaning', 'experience seeker'],   group: 'high' },
-  '104': { name: 'Dual-income family',             income: '$138k avg', population_k: 219,  tags: ['young parents', 'career peak', 'big spender'],                      group: 'high' },
-  '105': { name: 'Achievement-focused family',     income: '$132k avg', population_k: 666,  tags: ['family-first', 'brand loyal', 'tech adopter'],                      group: 'high' },
-  '109': { name: 'Socially conscious high earner', income: '$125k avg', population_k: 642,  tags: ['values-driven', 'Melbourne-based', 'experience spender'],           group: 'high' },
-  '201': { name: 'Young urban achiever',           income: '$124k avg', population_k: 266,  tags: ['trend-first', 'digital native', 'fashion & food'],                  group: 'high' },
-  '202': { name: 'Active healthy professional',    income: '$117k avg', population_k: 212,  tags: ['health-obsessed', 'outdoor lifestyle', 'Sydney'],                   group: 'high' },
-  '203': { name: 'Cultural creative',              income: '$118k avg', population_k: 124,  tags: ['anti-mainstream', 'Netflix', 'climate conscious'],                  group: 'high' },
-  '204': { name: 'City nightlife devotee',         income: '$102k avg', population_k: 351,  tags: ['fashion-forward', 'nightlife', 'left-leaning'],                     group: 'high' },
-  '301': { name: 'Aspirational outer-suburban',    income: '$125k avg', population_k: 190,  tags: ['bargain hunter', 'QLD/WA', 'wealth builder'],                       group: 'mid'  },
-  '302': { name: 'Aspiring immigrant family',      income: '$111k avg', population_k: 519,  tags: ['Melbourne', 'achievement-focused', 'open to advertising'],          group: 'mid'  },
-  '303': { name: 'Forward-focused family',         income: '$109k avg', population_k: 436,  tags: ['tech adopter', 'QLD/WA/NT', 'risk-taker'],                         group: 'mid'  },
-  '304': { name: 'Established lifestyle seeker',   income: '$100k avg', population_k: 874,  tags: ['50+', 'socially aware', 'not status-driven'],                       group: 'mid'  },
-  '401': { name: 'Home-proud DIY family',          income: '$109k avg', population_k: 954,  tags: ['house proud', 'right-leaning', 'self-employed'],                    group: 'mid'  },
-  '402': { name: 'Working-class young family',     income: '$97k avg',  population_k: 838,  tags: ['mortgage pressure', 'QLD', 'large household'],                      group: 'mid'  },
-  '404': { name: 'Conservative regional worker',   income: '$88k avg',  population_k: 725,  tags: ['traditional values', 'regional', 'Liberal voter'],                  group: 'mid'  },
-  '407': { name: 'House-proud mainstream',         income: '$82k avg',  population_k: 977,  tags: ['deeply Australian', 'conservative', 'light internet'],               group: 'mid'  },
-  '501': { name: 'Struggling young parent',        income: '$86k avg',  population_k: 341,  tags: ['Brisbane', 'cost-of-living anxious', 'mobile-first'],               group: 'low'  },
-  '502': { name: 'Tech-savvy young migrant',       income: '$85k avg',  population_k: 300,  tags: ['Indian heritage', 'health-conscious', 'religious'],                 group: 'low'  },
-  '503': { name: 'Fun First',                      income: '$80k avg',  population_k: 119,  tags: ['entertainment-focused', 'social', 'urban'],                          group: 'low'  },
-  '504': { name: 'Home entertainment fan',         income: '$76k avg',  population_k: 800,  tags: ['home tech focused', 'city & country', 'socially aware'],            group: 'low'  },
-  '508': { name: 'Frugal retired homebody',        income: '$44k avg',  population_k: 660,  tags: ['65+', 'avoids internet', 'change-averse'],                          group: 'low'  },
-  '601': { name: 'Simple country life',            income: '$70k avg',  population_k: 461,  tags: ['rural NSW/VIC/QLD', 'conservative', 'light spender'],               group: 'low'  },
-  '602': { name: 'Financially pressured parent',   income: '$64k avg',  population_k: 777,  tags: ['high unemployment area', 'resentful', 'commercial TV'],             group: 'low'  },
-  '607': { name: 'Financially excluded',           income: '$40k avg',  population_k: 639,  tags: ['lowest income', 'urban renter', 'deeply resentful'],                group: 'low'  },
+  // Individual Contributor
+  'ic_pragmatist':       { name: 'The Pragmatist IC',          role: 'Individual Contributor', tags: ['evidence-driven', 'practical', 'clear rationale'],    group: 'ic' },
+  'ic_skeptic':          { name: 'The Skeptic IC',             role: 'Individual Contributor', tags: ['cautious', 'asks hard questions', 'been burned before'], group: 'ic' },
+  'ic_advocate':         { name: 'The Advocate IC',            role: 'Individual Contributor', tags: ['optimistic', 'early adopter', 'trusts leadership'],     group: 'ic' },
+  'ic_loyalist':         { name: 'The Loyalist IC',            role: 'Individual Contributor', tags: ['trusting', 'stabilising', 'long tenure'],               group: 'ic' },
+  'ic_burnout_risk':     { name: 'The Burnout-Risk IC',        role: 'Individual Contributor', tags: ['exhausted', 'overloaded', 'low change capacity'],       group: 'ic' },
+
+  // Senior Lead IC
+  'senior_ic_pragmatist':  { name: 'The Pragmatist Senior IC',  role: 'Senior Lead IC', tags: ['influential', 'credible', 'calls things accurately'],    group: 'senior_ic' },
+  'senior_ic_skeptic':     { name: 'The Skeptic Senior IC',     role: 'Senior Lead IC', tags: ['institutional memory', 'evidence-based', 'rigorous'],     group: 'senior_ic' },
+  'senior_ic_advocate':    { name: 'The Advocate Senior IC',    role: 'Senior Lead IC', tags: ['champion', 'credible optimist', 'research-backed'],       group: 'senior_ic' },
+  'senior_ic_loyalist':    { name: 'The Loyalist Senior IC',    role: 'Senior Lead IC', tags: ['constructive', 'trusted voice', 'paths forward'],         group: 'senior_ic' },
+  'senior_ic_burnout_risk':{ name: 'The Burnout-Risk Senior IC',role: 'Senior Lead IC', tags: ['depleted', 'honest about capacity', 'crunch mode'],       group: 'senior_ic' },
+
+  // Manager
+  'manager_pragmatist':    { name: 'The Pragmatist Manager',    role: 'Manager', tags: ['team-focused', 'execution lens', 'implementation questions'],  group: 'manager' },
+  'manager_skeptic':       { name: 'The Skeptic Manager',       role: 'Manager', tags: ['protective', 'names what he sees', 'channel for concerns'],    group: 'manager' },
+  'manager_advocate':      { name: 'The Advocate Manager',      role: 'Manager', tags: ['energised by change', 'translator', 'constructive partner'],   group: 'manager' },
+  'manager_loyalist':      { name: 'The Loyalist Manager',      role: 'Manager', tags: ['trusted', 'team care', 'conversation not resistance'],         group: 'manager' },
+  'manager_burnout_risk':  { name: 'The Burnout-Risk Manager',  role: 'Manager', tags: ['stretched thin', 'surfaces costs', 'operational reality'],     group: 'manager' },
+
+  // Senior Manager / Director
+  'director_pragmatist':   { name: 'The Pragmatist Director',   role: 'Senior Manager Director', tags: ['systems thinker', 'second-order effects', 'wide scope'],   group: 'director' },
+  'director_skeptic':      { name: 'The Skeptic Director',      role: 'Senior Manager Director', tags: ['long memory', 'requires rigor', 'can say unpopular things'], group: 'director' },
+  'director_advocate':     { name: 'The Advocate Director',     role: 'Senior Manager Director', tags: ['builds momentum', 'constructive optimist', 'change expert'],group: 'director' },
+  'director_loyalist':     { name: 'The Loyalist Director',     role: 'Senior Manager Director', tags: ['deep context', 'measured', 'institutional knowledge'],       group: 'director' },
+  'director_burnout_risk': { name: 'The Burnout-Risk Director', role: 'Senior Manager Director', tags: ['firefighting mode', 'makes costs visible', 'depleted'],       group: 'director' },
+
+  // Executive
+  'exec_pragmatist':       { name: 'The Pragmatist Executive',  role: 'Executive', tags: ['COO lens', 'theory of change', 'implementation path'],       group: 'exec' },
+  'exec_skeptic':          { name: 'The Skeptic Executive',     role: 'Executive', tags: ['cross-org experience', 'asks hard questions', 'reversibility'], group: 'exec' },
+  'exec_advocate':         { name: 'The Advocate Executive',    role: 'Executive', tags: ['mandate for change', 'visible champion', 'conviction + pragmatism'], group: 'exec' },
+  'exec_loyalist':         { name: 'The Loyalist Executive',    role: 'Executive', tags: ['CEO trust', 'stabilising voice', 'trust & execute'],          group: 'exec' },
+  'exec_burnout_risk':     { name: 'The Burnout-Risk Executive',role: 'Executive', tags: ['depleted leadership', 'honest on capacity', 'high performer'], group: 'exec' },
 }
 
 export const SEGMENT_GROUPS = [
-  { label: 'High income · $100k+',   ids: ['101', '102', '103', '104', '105', '109', '201', '202', '203', '204'] },
-  { label: 'Middle income · $70–100k', ids: ['301', '302', '303', '304', '401', '402', '404', '407'] },
-  { label: 'Budget · Under $70k',    ids: ['501', '502', '503', '504', '508', '601', '602', '607'] },
+  { label: 'Individual Contributor', ids: ['ic_pragmatist', 'ic_skeptic', 'ic_advocate', 'ic_loyalist', 'ic_burnout_risk'] },
+  { label: 'Senior Lead IC',         ids: ['senior_ic_pragmatist', 'senior_ic_skeptic', 'senior_ic_advocate', 'senior_ic_loyalist', 'senior_ic_burnout_risk'] },
+  { label: 'Manager',                ids: ['manager_pragmatist', 'manager_skeptic', 'manager_advocate', 'manager_loyalist', 'manager_burnout_risk'] },
+  { label: 'Senior Manager / Director', ids: ['director_pragmatist', 'director_skeptic', 'director_advocate', 'director_loyalist', 'director_burnout_risk'] },
+  { label: 'Executive',              ids: ['exec_pragmatist', 'exec_skeptic', 'exec_advocate', 'exec_loyalist', 'exec_burnout_risk'] },
 ]

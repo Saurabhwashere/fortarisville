@@ -6,7 +6,7 @@
       <div class="cascade-header">
         <div class="cascade-badge">📈 Opinion Cascade</div>
         <h1 class="cascade-title">Model opinion shifts across time</h1>
-        <p class="cascade-sub">Inject information events between simulation phases to see how community sentiment shifts. What happens after 3 months of negative media?</p>
+        <p class="cascade-sub">Inject events between simulation phases to see how employee sentiment shifts. What happens after 3 months of uncertainty, or a town hall, or a manager briefing?</p>
       </div>
 
       <!-- Builder -->
@@ -190,14 +190,13 @@ const chartSvg = ref(null)
 const chartW = 700
 const chartH = 280
 
-const HELIX_COMMUNITIES = ['Leading Lifestyles', 'Metrotechs', 'Aspirationals', 'Hearth and Home', 'Doing Fine', 'Fair Go']
+const HELIX_COMMUNITIES = ['Individual Contributor', 'Senior Lead IC', 'Manager', 'Senior Manager Director', 'Executive']
 const COMMUNITY_COLORS = {
-  'Leading Lifestyles': '#4a90d9',
-  'Metrotechs': '#7b6fda',
-  'Aspirationals': '#e8a03a',
-  'Hearth and Home': '#4caf7d',
-  'Doing Fine': '#e85d26',
-  'Fair Go': '#c85050',
+  'Individual Contributor': '#4a90d9',
+  'Senior Lead IC': '#7b6fda',
+  'Manager': '#e8a03a',
+  'Senior Manager Director': '#4caf7d',
+  'Executive': '#e85d26',
 }
 
 const canRun = computed(() => {
@@ -293,7 +292,7 @@ function interpretCascade() {
   )
 
   const direction = biggestDelta < 0 ? 'declined' : 'improved'
-  return `${biggestCommunity} showed the largest shift: ${formatDelta(biggestDelta)} SSR across all phases.`
+  return `${biggestCommunity} showed the largest shift: ${formatDelta(biggestDelta)} points across all phases.`
 }
 
 async function startCascade() {

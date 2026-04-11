@@ -1,79 +1,84 @@
 <template>
   <div class="hub">
     <div class="hub-header">
-      <h1 class="hub-title">Synthetic Consumer Intelligence</h1>
-      <p class="hub-sub">Powered by 28 calibrated Helix segments · SSR-validated methodology</p>
+      <h1 class="hub-title">Test decisions before you make them</h1>
+      <p class="hub-sub">Simulate how your workforce thinks — before you announce anything</p>
     </div>
 
-    <!-- Quick Scan — primary entry point -->
-    <router-link to="/quick-scan" class="quickscan-strip">
-      <div class="qs-strip-left">
-        <span class="qs-icon">⚡</span>
-        <div>
-          <div class="qs-strip-title">Quick Scan</div>
-          <div class="qs-strip-sub">One text field · 60 seconds · 3 directional bullets + 5 focus group questions</div>
-        </div>
+    <!-- Decision prompt strip — primary entry point -->
+    <div class="prompt-strip">
+      <label class="prompt-label">What are you thinking about changing?</label>
+      <div class="prompt-row">
+        <input
+          v-model="promptText"
+          class="prompt-input"
+          type="text"
+          placeholder="e.g. 4-day work week · return to office · new bonus structure · team restructure"
+          @keydown.enter="runQuickTest"
+        />
+        <button class="prompt-btn" :disabled="!promptText.trim()" @click="runQuickTest">
+          Quick Test →
+        </button>
       </div>
-      <div class="qs-strip-cta">Start here →</div>
-    </router-link>
+    </div>
 
-    <!-- Main simulation tiles -->
+    <!-- Main mode tiles -->
     <div class="hub-tiles">
-      <!-- Social Simulation tile -->
-      <router-link to="/social" class="tile tile-social">
+      <!-- Decision Test tile -->
+      <router-link to="/decision-test" class="tile tile-decision">
         <div class="tile-icon">◈</div>
-        <h2 class="tile-name">Social Simulation</h2>
+        <h2 class="tile-name">Decision Test</h2>
         <div class="tile-divider"></div>
         <p class="tile-desc">
-          Multi-round population dynamics. Watch opinions form and spread across 6 communities as 500 synthetic agents interact, debate, and influence one another.
+          Full simulation. See how every segment of your workforce reacts, what they'll say, and where the friction will come from.
         </p>
         <ul class="tile-features">
           <li>500 agents</li>
           <li>Multi-round interaction</li>
-          <li>Knowledge graph</li>
+          <li>Segment breakdown</li>
         </ul>
-        <div class="tile-cta">Create Project →</div>
+        <div class="tile-cta">Run Decision Test →</div>
       </router-link>
 
-      <!-- Agent Survey tile -->
+      <!-- Pulse Survey tile -->
       <router-link to="/wizard" class="tile tile-survey">
         <div class="tile-icon">◉</div>
-        <h2 class="tile-name">Agent Survey</h2>
+        <h2 class="tile-name">Pulse Survey</h2>
         <div class="tile-divider"></div>
         <p class="tile-desc">
-          Structured insights in minutes. Select segments, ask your questions, and get SSR-calibrated scores with representative quotes and recommendations.
+          Structured questions across role segments. Get scored responses with representative quotes in minutes.
         </p>
         <ul class="tile-features">
-          <li>27 segments</li>
-          <li>AI-recommended targeting</li>
+          <li>25 segments</li>
+          <li>AI-targeted</li>
           <li>Live response feed</li>
         </ul>
-        <div class="tile-cta">Start Survey →</div>
+        <div class="tile-cta">Start Pulse Survey →</div>
       </router-link>
 
-      <!-- A/B Compare tile -->
+      <!-- Message Compare tile -->
       <router-link to="/compare" class="tile tile-compare">
         <div class="tile-icon">↔</div>
-        <h2 class="tile-name">A/B Compare</h2>
+        <h2 class="tile-name">Message Compare</h2>
         <div class="tile-divider"></div>
         <p class="tile-desc">
-          Test two framings side by side. See which message lands better and exactly where communities diverge.
+          Test two framings of the same change side by side. See which lands better and exactly where each segment diverges.
         </p>
         <ul class="tile-features">
           <li>Side-by-side scoring</li>
-          <li>Community divergence map</li>
+          <li>Segment divergence map</li>
           <li>Message optimisation</li>
         </ul>
         <div class="tile-cta">Compare →</div>
       </router-link>
 
-      <!-- Cascade tile -->
+      <!-- Opinion Cascade tile -->
       <router-link to="/cascade" class="tile tile-cascade">
         <div class="tile-icon">📈</div>
         <h2 class="tile-name">Opinion Cascade</h2>
         <div class="tile-divider"></div>
         <p class="tile-desc">
-          Model opinion shifts across time. Inject information events — media campaigns, crises, endorsements — and watch how community sentiment evolves.
+          Model how sentiment shifts as you roll out the change in phases. Inject events — comms campaigns, manager briefings, town halls.
         </p>
         <ul class="tile-features">
           <li>Up to 3 phases</li>
@@ -83,22 +88,20 @@
         <div class="tile-cta">Model cascade →</div>
       </router-link>
     </div>
-
-    <!-- Validate strip -->
-    <router-link to="/validate" class="validate-strip">
-      <div class="validate-strip-left">
-        <span class="validate-icon">✓</span>
-        <div>
-          <div class="validate-strip-title">Validation Mode</div>
-          <div class="validate-strip-sub">Back-test against real Australian data — Voice referendum, EV policy, cost of living. Generate proof-point case studies.</div>
-        </div>
-      </div>
-      <div class="validate-strip-cta">Validate →</div>
-    </router-link>
   </div>
 </template>
 
 <script setup>
+import { ref } from 'vue'
+import { useRouter } from 'vue-router'
+
+const router = useRouter()
+const promptText = ref('')
+
+function runQuickTest() {
+  if (!promptText.value.trim()) return
+  router.push({ name: 'quicktest', query: { q: promptText.value.trim() } })
+}
 </script>
 
 <style scoped>
@@ -129,6 +132,74 @@
   font-size: 0.9375rem;
 }
 
+/* Decision prompt strip */
+.prompt-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.375rem 1.75rem;
+  background: rgba(232, 93, 38, 0.08);
+  border: 1px solid rgba(232, 93, 38, 0.3);
+  border-radius: var(--radius-lg);
+}
+
+.prompt-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text2);
+}
+
+.prompt-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.prompt-input {
+  flex: 1;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.9375rem;
+  padding: 0.625rem 0.875rem;
+  transition: border-color 0.15s;
+}
+
+.prompt-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.prompt-input::placeholder {
+  color: var(--text3);
+  font-size: 0.875rem;
+}
+
+.prompt-btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  padding: 0.625rem 1.25rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+  flex-shrink: 0;
+}
+
+.prompt-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.prompt-btn:not(:disabled):hover {
+  opacity: 0.88;
+}
+
+/* Mode tiles */
 .hub-tiles {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -159,8 +230,10 @@
   line-height: 1;
 }
 
-.tile-social .tile-icon { color: #4a90d9; }
-.tile-survey .tile-icon { color: var(--accent); }
+.tile-decision .tile-icon { color: #4a90d9; }
+.tile-survey .tile-icon  { color: var(--accent); }
+.tile-compare .tile-icon { color: #4caf7d; }
+.tile-cascade .tile-icon { color: #7b6fda; }
 
 .tile-name {
   font-size: 1.25rem;
@@ -209,121 +282,15 @@
   letter-spacing: 0.02em;
 }
 
-.tile-social .tile-cta { color: #4a90d9; }
-.tile-survey .tile-cta { color: var(--accent); }
-
-.tile-social:hover { border-color: #4a90d9; }
-.tile-survey:hover { border-color: var(--accent); }
-
-/* Quick Scan strip */
-.quickscan-strip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 1.375rem 1.75rem;
-  background: rgba(232, 93, 38, 0.1);
-  border: 1px solid rgba(232, 93, 38, 0.35);
-  border-radius: var(--radius-lg);
-  text-decoration: none;
-  color: inherit;
-  transition: opacity 0.15s, transform 0.12s, border-color 0.15s;
-}
-
-.quickscan-strip:hover {
-  opacity: 0.95;
-  transform: translateY(-1px);
-  border-color: var(--accent);
-}
-
-.qs-strip-left {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-
-.qs-icon {
-  font-size: 1.5rem;
-  flex-shrink: 0;
-}
-
-.qs-strip-title {
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--text);
-  margin-bottom: 0.2rem;
-}
-
-.qs-strip-sub {
-  font-size: 0.8125rem;
-  color: var(--text3);
-}
-
-.qs-strip-cta {
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: var(--accent);
-  white-space: nowrap;
-}
-
-/* Additional tile colors */
-.tile-compare .tile-icon { color: #4caf7d; }
+.tile-decision .tile-cta { color: #4a90d9; }
+.tile-survey .tile-cta  { color: var(--accent); }
 .tile-compare .tile-cta { color: #4caf7d; }
-.tile-compare:hover { border-color: #4caf7d; }
-
-.tile-cascade .tile-icon { color: #7b6fda; }
 .tile-cascade .tile-cta { color: #7b6fda; }
-.tile-cascade:hover { border-color: #7b6fda; }
 
-/* Validate strip */
-.validate-strip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 1.25rem 1.75rem;
-  background: rgba(76, 175, 125, 0.07);
-  border: 1px solid rgba(76, 175, 125, 0.25);
-  border-radius: var(--radius-lg);
-  text-decoration: none;
-  color: inherit;
-  transition: opacity 0.15s, transform 0.12s, border-color 0.15s;
-}
-
-.validate-strip:hover {
-  opacity: 0.95;
-  transform: translateY(-1px);
-  border-color: #4caf7d;
-}
-
-.validate-strip-left {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-
-.validate-icon {
-  font-size: 1.5rem;
-  color: #4caf7d;
-  flex-shrink: 0;
-}
-
-.validate-strip-title {
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--text);
-  margin-bottom: 0.2rem;
-}
-
-.validate-strip-sub {
-  font-size: 0.8125rem;
-  color: var(--text3);
-}
-
-.validate-strip-cta {
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: #4caf7d;
-  white-space: nowrap;
-}
+.tile-decision:hover { border-color: #4a90d9; }
+.tile-survey:hover   { border-color: var(--accent); }
+.tile-compare:hover  { border-color: #4caf7d; }
+.tile-cascade:hover  { border-color: #7b6fda; }
 
 @media (max-width: 640px) {
   .hub-tiles {
@@ -334,11 +301,8 @@
     padding: 1.5rem;
   }
 
-  .quickscan-strip,
-  .validate-strip {
+  .prompt-row {
     flex-direction: column;
-    align-items: flex-start;
-    gap: 1rem;
   }
 }
 </style>

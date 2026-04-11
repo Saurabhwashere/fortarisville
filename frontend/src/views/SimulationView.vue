@@ -126,21 +126,19 @@ const activeNodes = ref([])
 const selectedNode = ref(null)
 
 const COMMUNITY_COLORS = {
-  'Leading Lifestyles': '#4a90d9',
-  'Metrotechs': '#7b5ea7',
-  'Aspirationals': '#e67e22',
-  'Hearth and Home': '#27ae60',
-  'Doing Fine': '#c0392b',
-  'Fair Go': '#16a085',
+  'Individual Contributor': '#4a90d9',
+  'Senior Lead IC': '#7b5ea7',
+  'Manager': '#e67e22',
+  'Senior Manager Director': '#27ae60',
+  'Executive': '#c0392b',
 }
 
 const HELIX_COMMUNITIES = [
-  'Leading Lifestyles',
-  'Metrotechs',
-  'Aspirationals',
-  'Hearth and Home',
-  'Doing Fine',
-  'Fair Go',
+  'Individual Contributor',
+  'Senior Lead IC',
+  'Manager',
+  'Senior Manager Director',
+  'Executive',
 ]
 
 const communityCards = ref(

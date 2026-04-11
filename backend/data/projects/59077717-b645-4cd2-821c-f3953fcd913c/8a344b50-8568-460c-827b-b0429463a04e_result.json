@@ -1,0 +1,878 @@
+{
+  "simulation_id": "8a344b50-8568-460c-827b-b0429463a04e",
+  "rounds": [
+    {
+      "round": 1,
+      "question": "The following scenario has been presented to you:\n\nThe federal government requires all new housing developments within 10km of a CBD to include at least 30% affordable units capped at 75% of median rent, and offers tax offsets to developers alongside a $25,000 grant for first home buyers on properties under $650,000. Critics warn the rules will slow construction and reduce supply, while supporters say the measures are necessary to tackle the housing affordability crisis.\n\nRespond as yourself \u2014 in your own voice, not as an analyst. Say clearly whether you personally support or oppose this, and why it matters to you. Be direct and specific. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Leading Lifestyles": {
+          "mean": 2.96,
+          "std_dev": 0.7,
+          "pct_positive": 66.7,
+          "pct_negative": 25.0,
+          "count": 12
+        },
+        "Metrotechs": {
+          "mean": 3.385,
+          "std_dev": 0.244,
+          "pct_positive": 100.0,
+          "pct_negative": 0.0,
+          "count": 4
+        },
+        "Aspirationals": {
+          "mean": 2.873,
+          "std_dev": 0.622,
+          "pct_positive": 50.0,
+          "pct_negative": 25.0,
+          "count": 8
+        },
+        "Hearth and Home": {
+          "mean": 2.345,
+          "std_dev": 0.747,
+          "pct_positive": 27.3,
+          "pct_negative": 63.6,
+          "count": 11
+        },
+        "Doing Fine": {
+          "mean": 2.738,
+          "std_dev": 0.592,
+          "pct_positive": 50.0,
+          "pct_negative": 50.0,
+          "count": 4
+        },
+        "Fair Go": {
+          "mean": 2.323,
+          "std_dev": 0.562,
+          "pct_positive": 18.2,
+          "pct_negative": 63.6,
+          "count": 11
+        }
+      },
+      "world_state": "Survey round 1 of 2 complete."
+    },
+    {
+      "round": 2,
+      "question": "Still thinking about that scenario \u2014 focus on this specific aspect:\n\nDeveloper cost sensitivity vs adequacy of tax offsets (how much incentives offset lost revenue)\n\nDoes this make you more supportive or more opposed? Speak plainly, in your own voice. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Leading Lifestyles": {
+          "mean": 2.525,
+          "std_dev": 0.298,
+          "pct_positive": 0.0,
+          "pct_negative": 58.3,
+          "count": 12
+        },
+        "Metrotechs": {
+          "mean": 2.493,
+          "std_dev": 0.444,
+          "pct_positive": 25.0,
+          "pct_negative": 50.0,
+          "count": 4
+        },
+        "Aspirationals": {
+          "mean": 2.908,
+          "std_dev": 0.205,
+          "pct_positive": 37.5,
+          "pct_negative": 0.0,
+          "count": 8
+        },
+        "Hearth and Home": {
+          "mean": 2.667,
+          "std_dev": 0.49,
+          "pct_positive": 36.4,
+          "pct_negative": 36.4,
+          "count": 11
+        },
+        "Doing Fine": {
+          "mean": 2.728,
+          "std_dev": 0.45,
+          "pct_positive": 25.0,
+          "pct_negative": 50.0,
+          "count": 4
+        },
+        "Fair Go": {
+          "mean": 2.539,
+          "std_dev": 0.336,
+          "pct_positive": 18.2,
+          "pct_negative": 54.5,
+          "count": 11
+        }
+      },
+      "world_state": "Survey round 2 of 2 complete."
+    }
+  ],
+  "community_breakdown": {
+    "Leading Lifestyles": {
+      "count": 12,
+      "pct": 24.0
+    },
+    "Metrotechs": {
+      "count": 4,
+      "pct": 8.0
+    },
+    "Aspirationals": {
+      "count": 8,
+      "pct": 16.0
+    },
+    "Hearth and Home": {
+      "count": 11,
+      "pct": 22.0
+    },
+    "Doing Fine": {
+      "count": 4,
+      "pct": 8.0
+    },
+    "Fair Go": {
+      "count": 11,
+      "pct": 22.0
+    }
+  },
+  "raw_responses": [
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose it as written \u2014 a blunt 30% mandate and 75% rent cap will make inner\u2011city projects harder to pencil, slow construction and shrink supply, which ultimately hurts affordability and the vibrant caf\u00e9s, bars and renovation market I pay into in Sydney. It matters to me because I live and invest close to the CBD, and I want practical policies that increase real supply and mix of housing, not rules that risk killing new builds. If the government wants fairness, target smart incentives and zoning fixes rather than heavy-handed mandates.",
+      "score": 1.723
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 we need more genuinely affordable places close to the CBD so young workers, creatives and nightlife people like me can actually afford to live near where we work and socialise. It matters because if rents keep forcing us to the outer suburbs I lose time, money and the spontaneity of city life (and the city dies a little); critics\u2019 supply worries are real but shouldn\u2019t be an excuse for doing nothing.",
+      "score": 3.355
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support it \u2014 as a young family in Melbourne paying off a mortgage, the 30% affordable units and a $25,000 first-home grant would make living closer to the city and getting ahead much more achievable for people like us. It matters because access to affordable homes near work is key to our kids\u2019 future and our ability to build wealth. We do need to make sure the tax offsets are strong so developers don\u2019t slow construction and reduce supply.",
+      "score": 3.633
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose this. Forcing 30% of new builds to be capped at below\u2011market rents will scare off developers, slow construction and shrink supply \u2014 making it harder for people like me to buy or move and putting strain on my ability to keep paying the mortgage and protect my family\u2019s secure home. The $25,000 grant sounds good, but it won\u2019t fix a supply problem that ultimately matters more for affordability and stability.",
+      "score": 2.75
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose it \u2014 I\u2019m all for making housing affordable, but mandating 30% capped units within 10km of CBDs will scare off builders, slow construction and actually make supply worse. It matters to me because I\u2019m trying to keep a stable, tech-filled home without rents or prices ballooning, and I don\u2019t trust heavy-handed government rules to fix complex market problems; better to boost incentives and cut planning red tape.",
+      "score": 1.965
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I support it \u2014 as someone on about $56k who spends most weekends at the pubs and clubs, being able to actually afford to live within 10km of the CBD matters heaps. The 30% affordable units capped at 75% of median rent plus a $25k first-home boost would make it possible for me and my mates to stop wasting money on long commutes and actually be near the nightlife and jobs. Just hope they roll it out without strangling new builds.",
+      "score": 3.28
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. Forcing developers to set aside 30% and tossing tax breaks and big grants at buyers will just scare off builders or shove costs into the rest of us \u2014 and the $25,000 kicker will likely push prices up, not down. It matters to me because I\u2019m already on a tight income and need more homes and stable rents, not more government tinkering that wastes taxpayers\u2019 money and risks making the shortage worse.",
+      "score": 1.986
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. Heavy-handed rules and rent caps will scare off builders, slow new construction and ultimately reduce supply \u2014 the sort of top-down tinkering from Canberra that usually makes housing less affordable, not more. It matters to me as someone settled in a regional town: I want stable property values, well-built homes and sensible incentives, not policies that risk fewer houses and more hassle for ordinary people.",
+      "score": 1.887
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose this. As a single parent renting in outer Sydney, I know any rule that scares off builders will make supply worse and push prices up \u2014 developers will just pass costs on or stop building, and that hurts people like me more than it helps. The $25,000 grant and rent caps sound good on a flyer, but they\u2019ll just turbocharge prices unless they actually encourage more homes to be built.",
+      "score": 2.504
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support it \u2014 forcing at least 30% affordable units and a $25,000 first\u2011home grant helps get younger people and workers into inner suburbs and reduces the social and transport costs of long commutes. As someone who cares about social equity and has adult kids facing housing pressure, this matters to me because secure, mixed communities are better for families and neighborhoods. I\u2019d still want guardrails so the rules don\u2019t unduly stall construction, but the goal of affordability is worth pursuing.",
+      "score": 3.32
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 we need bold intervention so nurses, teachers and creative workers can afford to live near the city that they keep vibrant. It matters to me because good cultural life and a low-carbon, connected city depend on mixed-income communities, though the policy must be implemented carefully so incentives don\u2019t unintentionally choke off supply.",
+      "score": 3.078
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 we need meaningful, near\u2011CBD affordable housing to keep Sydney diverse, cut commuting and emissions, and give young people a real chance to live near work and culture. It matters to me as a Sydney resident who values social equity and sustainable cities, though the policy must be implemented with sensible incentives and oversight so it doesn\u2019t unintentionally choke supply.",
+      "score": 2.931
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Forcing developers to lock up 30% of units and capping rents will push up costs, slow builds and discourage new supply \u2014 the last thing we need if we want more homes. It matters to me as a taxpayer and homeowner who wants sensible policy that boosts supply and keeps prices down, not heavy-handed mandates that make housing worse.",
+      "score": 1.689
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support this policy because as a mortgage\u2011paying parent on a tight budget, anything that gets more genuinely affordable homes and a $25,000 boost for first home buyers helps families like mine get secure, safer housing closer to work. It matters to me because stable, affordable housing is how I protect my family and keep our finances manageable. I do worry the 30% cap and rent limits could slow construction and reduce supply, which would backfire and push prices up \u2014 so the rules need careful design and monitoring.",
+      "score": 3.647
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I oppose the policy as written \u2014 forcing 30% at 75% of median rent within 10km will likely push developers to slow or shift projects, shrinking supply and making it harder for people like me to buy and build equity for my kids. I support the aim of more affordable housing and the $25k grant, but the mandate needs flexibility (density bonuses, staged requirements or targeted subsidies) so it doesn't backfire and damage long\u2011term affordability.",
+      "score": 2.769
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 we need affordable units close to CBDs so nurses, teachers and hospitality staff can actually live near work, keeping the city vibrant and the restaurants and cafes I love open and staffed. As a busy professional who travels and values lively, diverse neighbourhoods, this policy helps preserve the workforce and lifestyle that make city living worth it.",
+      "score": 3.879
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it \u2014 as a homeowner and DIY renovator I reckon forcing 30% capped-rent units will scare off builders, slow construction and squeeze the supply of decent new homes, which will ultimately push prices up for the rest of us. If the government wants action, give smarter incentives and targeted help for genuine first-home buyers instead of blunt mandates that risk fewer homes and poorer-quality builds.",
+      "score": 1.874
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support this \u2014 forcing 30% affordable homes near CBDs and capping rents at 75% of median is the sort of practical step we need to stop young families and workers being priced out of cities. It matters to me because I watch my kids\u2019 generation struggle with long commutes and insecure rental markets, and decent, nearby housing keeps communities healthy and reduces needless driving. I do hope the tax offsets and the $25,000 grant really are enough to keep developers building rather than just pushing up prices.",
+      "score": 3.64
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support it \u2014 forcing 30% affordable units and giving first-home grants makes living near the city feel possible for someone like me in Sydney starting out. It matters because I want to build a life and career close to friends and work without being completely priced out, though the rollout should watch for any slow-down in construction.",
+      "score": 3.16
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it. I need to live near the city for work, gigs and nightlife \u2014 locking in 30% affordable units and a $25k first-home boost actually gives young people like me a shot at staying close to the action instead of being pushed to the fringes. The tax offsets are smart to keep developers onboard, but the government must guard against delays so supply doesn't dry up.",
+      "score": 3.638
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Forcing 30% capped\u2011rent units within 10km of CBDs will make a lot of projects unviable, slow construction and shrink supply \u2014 which hits tradies, suppliers and renovators like me who rely on a busy building sector. If the government wants affordability, backbuilders and speed up approvals or offer targeted incentives rather than heavy\u2011handed quotas that risk driving prices higher elsewhere.",
+      "score": 1.6
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose the current blanket mandate. I want more affordable homes, but forcing 30% of new builds at capped rents within 10km will deter developers, slow construction and shrink supply, which would hurt affordability long-term \u2014 and as a professional who invests in property and plans to upgrade my home, I need smart, targeted incentives (not blunt quotas) that boost supply while protecting buyers.",
+      "score": 3.192
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 forcing 30% affordable units near the CBD and capping rents helps real people get a foothold in the city, cuts commuting and emissions, and aligns with my values on social equity and the environment. That said, it matters to me that the policy be implemented smartly: adequate tax offsets, faster approvals and realistic cost-sharing are essential so it doesn\u2019t unintentionally choke off supply or stall construction.",
+      "score": 3.001
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. Forcing 30% affordable units and rent caps near CBDs will scare off builders or raise costs elsewhere, slowing construction and likely making housing scarcer, while the grants and tax breaks will just feed price inflation. It matters to me because I've worked hard for my home and don\u2019t want heavy\u2011handed government tinkering to destabilise the market or waste taxpayers' money.",
+      "score": 1.828
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support this policy \u2014 mandating 30% affordable units and the first-home grant is the kind of progressive intervention we need to keep artists, nurses, teachers and young families in our cities instead of forcing everyone into long commutes or sprawl. It matters to me because vibrant cultural life and social diversity are what make Melbourne worth living in, and housing should be a right, not only an investment vehicle. We should, however, pair the mandate with smart incentives and streamlined approvals so it doesn\u2019t unintentionally choke off supply.",
+      "score": 3.944
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose it as written \u2014 the 30% mandate and rent caps will scare off builders, slow construction and shrink supply long-term, even if the grant and tax offsets sound nice on paper. As someone in Melbourne who buys new tech-forward homes, I worry mandates will gag quality (less smart-home wiring, cheaper finishes) and push costs onto taxpayers and buyers. Targeted incentives for affordable stock would be smarter than blunt government rules.",
+      "score": 2.371
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support it \u2014 housing near the city is becoming impossible for young families and those starting out, and the 30% affordable units plus the $25,000 first\u2011home grant will actually help people like us and our kids get a foothold. As a Melbourne family paying a mortgage and building a future, I\u2019d rather see bold action now to protect opportunity than gradual inaction that leaves the next generation locked out.",
+      "score": 3.555
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support these measures \u2014 the 30% affordable units at 75% of median rent, together with tax offsets and the $25,000 first\u2011home buyer grant for properties under $650,000, will help keep young workers, artists and hospitality staff living near the city so theatres, caf\u00e9s and communities thrive. It matters to me because I love living near culture and want a mixed, inclusive city, though the government should carefully monitor and tweak incentives so construction doesn\u2019t stall.",
+      "score": 3.316
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I support it \u2014 forcing 30% affordable units and capping rent at 75% gives people like me and my mates a real shot at living near the pubs and clubs instead of chucking half our pay at rent. The $25k first-home grant for places under $650k actually helps someone on my income, and even if it slows builders a bit, it\u2019s worth it so we don\u2019t get priced out of the city.",
+      "score": 3.339
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 the housing emergency needs redistributive action, and having 30% affordable units close to the CBD both gives young people real access to jobs and cuts commute emissions. As a home-owning, environmentally-conscious Melbournian who watches the economy, it matters to me that the policy is paired with streamlined approvals and properly calibrated tax offsets so it doesn\u2019t choke off supply or stall construction.",
+      "score": 3.546
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I support it \u2014 anything that forces developers to lock in 30% affordable units at 75% of median rent helps people like me stuck renting in Sydney on about $40k a year. I don't trust politicians or builders, but cheaper rent would actually stop me choosing the pub over heating, and that $25,000 grant might be the only realistic shot at getting a foot in the door.",
+      "score": 2.877
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support it \u2014 I\u2019m tired of living with my parents and renting far from work, so 30% affordable units near the CBD and a $25k first\u2011home grant would make getting my own place actually possible. With our household on about $64k and me counting coupons, the 75% rent cap and grant matter a lot, though the government should watch developers so they don\u2019t just avoid building or shrink projects.",
+      "score": 3.406
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I oppose it. Forcing 30% affordable units and strict rent caps near CBDs will deter developers, slow construction and shrink supply \u2014 exactly the opposite of what we need \u2014 and the $25k/<$650k grant and tax offsets are too blunt to fix that. It matters to me as a parent building property wealth for my kids: we need smarter incentives that boost supply and keep prices stable, not rules that punish development and risk making housing worse.",
+      "score": 1.81
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. Mandating 30% affordable units and dangling tax offsets will slow building, push developers to avoid inner areas or skimp on quality, and the costs will get passed on to buyers or taxpayers \u2014 the $25,000 grant sounds good but\u2019ll just be rolled into prices. It matters to me because I\u2019m on a tight, fixed income and need more supply and lower rents, not more government tinkering that ends up hurting ordinary people.",
+      "score": 2.261
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Forcing developers to set aside 30% at steeply reduced rents and slapping on more red tape will discourage building, shrink supply and end up hiking prices or cutting quality \u2014 the $650,000 cap and tax offsets won't make up the shortfall. It matters to me because I own my home outright, rely on stable property values for my retirement and want sensible, market\u2011friendly solutions that keep new homes coming without punishing builders or buyers.",
+      "score": 1.825
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 we need concrete rules to keep teachers, nurses, artists and caf\u00e9 staff living near the city so our theatres, restaurants and cultural life survive. The 30% cap at 75% of median rent, plus developer offsets and a first\u2011home grant, is a pragmatic mix that balances fairness with incentives, though officials should monitor impacts on supply and streamline approvals to avoid slowdowns.",
+      "score": 3.238
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose it. Mandating 30% affordable units with rent caps will likely deter developers, slow construction and reduce supply, which in the long run makes housing less affordable and lowers build quality \u2014 tax offsets and targeted grants are better than heavy-handed quotas. This matters to me because I'm trying to secure a quality, affordable home for my family and we need more predictable supply and prices, not policies that risk making the problem worse.",
+      "score": 2.121
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 forcing at least 30% genuinely affordable units (capped at 75% of median rent) and helping first-home buyers will keep teachers, nurses, baristas and young creatives able to live near the city so our theatres, cafes and neighbourhoods stay vibrant and diverse. As a city-dwelling theatre-lover who wants the people who run our cultural life to actually be able to afford to live here, this matters a lot to me. Critics worry about slower construction, but a well-designed package of offsets and grants makes this a fair trade for long-term social and economic health.",
+      "score": 3.158
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Forcing 30% capped units and layering on offsets and grants will scare off builders, slow construction and jack up prices \u2014 and it's a city-centric fiddle that wastes taxpayers' money while leaving the bush to fend for itself. If you want affordable homes, cut red tape and boost supply right across the country instead of heavy-handed price controls.",
+      "score": 1.655
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support these rules \u2014 mandating 30% affordable units with rent caps and helping first-home buyers is a practical way to keep our inner cities mixed and livable, so nurses, teachers, baristas and actors can afford to live near their work. It matters to me because I love the vibrancy of theatre, cafes and neighbourhood life in Sydney/Melbourne and want the communities that make that possible to stick around, even while we should watch implementation to avoid needless delays to construction.",
+      "score": 3.189
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support it \u2014 making at least 30% of new homes genuinely affordable and helping first home buyers is the sort of practical nudge we need to stop young people being forced miles out of town. It matters to me because I own my place outright and want our towns and cities to stay mixed and alive, not turn into commuter sprawl that eats up the countryside I love. The government should, though, watch for unintended hits to supply so builders don\u2019t simply slow down or shift development further out.",
+      "score": 3.023
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. Forcing 30% of new units to be rent\u2011capped near CBDs will scare off builders, slow construction and squeeze supply \u2014 and taxpayers like me will end up footing the bill for well\u2011intentioned but poorly thought\u2011out plans. It matters because I\u2019m on a fixed income and want stable property values and sensible, practical solutions rather than more government tinkering that creates new problems.",
+      "score": 1.861
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I oppose it. Forcing 30% affordable units and rent caps near CBDs \u2014 even with tax offsets and a $25k buyer grant \u2014 will deter builders, slow construction and squeeze supply, which ultimately hurts families trying to buy or rent decent housing. Housing security for my family matters most, and heavy-handed mandates risk lowering quality, pushing costs onto ordinary buyers and making things worse, not better.",
+      "score": 1.75
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. Forcing 30% set\u2011asides and price caps will deter builders, slow construction and ultimately reduce supply (developers will pass costs on or walk away), while the grants and offsets are a bung that will just distort the market. It matters to me because I pay taxes and want a stable, sensible housing market \u2014 not expensive, last\u2011minute federal meddling that could push prices up or leave projects unfinished.",
+      "score": 1.894
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Forcing 30% capped-rent units near CBDs will make many developments unprofitable, slow construction and reduce supply \u2014 that just pushes prices up and hurts families like mine who are already stretched paying a mortgage. I\u2019m all for helping first-home buyers with grants and tax offsets, but not if it creates fewer homes and higher costs for ordinary buyers.",
+      "score": 2.127
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it \u2014 it sounds well-meaning, but forcing developers to set aside 30% of new units at capped rents will discourage building, reduce supply and just shift costs onto buyers and taxpayers. I live in regional NSW, own my home, and worry heavy-handed rules like this will make housing worse, not better, even if I sympathise with first-home buyers.",
+      "score": 1.841
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Forcing 30% of new inner\u2011city dwellings to be rent\u2011capped will deter builders, slow construction and cut supply, which in the long run pushes prices up and loads costs onto taxpayers and homeowners like me who\u2019ve worked hard to pay off our place. If the government really wants affordability it should free up supply and offer smart incentives, not heavy\u2011handed mandates that wreck incentives and suburb character.",
+      "score": 1.962
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I oppose this policy \u2014 forcing 30% affordable units with rent caps will discourage developers, slow construction and reduce supply, which ultimately risks making housing less affordable, not more. As someone building wealth for my family's future and relying on a healthy property market and steady new supply to keep entry points and investment options open, this feels like the wrong tool. If the government wants to help first-home buyers, I\u2019d back stronger supply-side incentives and targeted subsidies rather than blunt mandates that could backfire.",
+      "score": 2.612
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I oppose it. Forcing 30% capped-rent units inside 10km of CBDs will squeeze developer returns, slow construction and reduce overall supply \u2014 which makes it harder for me to build wealth through property and for new homes to actually reach the market. The tax offsets and $25k grant are well-meaning but won\u2019t fully offset the disincentive to build; we need policies that boost supply and innovation, not blunt mandates that risk chilling new development.",
+      "score": 2.124
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support it \u2014 we need help getting a foot on the property ladder. Living with my parents and saving on a household income of about $64k, rents in Sydney/Melbourne are crushing us, so capped affordable units and a $25k grant would actually make buying or renting properly possible. I worry developers might slow building, but I\u2019d rather see strong rules than keep being priced out while waiting for market fixes.",
+      "score": 3.209
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Plain and simple: it makes me more opposed. If developers are cost-sensitive and the tax offsets don\u2019t actually replace the lost revenue, projects will stall or get scaled back \u2014 that just tightens supply and pushes prices up for buyers and renovators like me. If offsets are genuinely adequate, fine, but half-measures aren\u2019t acceptable.",
+      "score": 2.414
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "If the tax offsets genuinely cover developers\u2019 lost revenue so projects stack up without hollowing out public coffers, I\u2019m more supportive \u2014 better to get good housing and infrastructure built than sit on petty ideological purity. But if the offsets are half-arsed and developers still cry poor while we lose taxes for hospitals and trains, I\u2019m opposed \u2014 no interest in subsidising private windfalls.",
+      "score": 2.1
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I\u2019m more opposed if the tax offsets don\u2019t actually cover developers\u2019 lost revenue \u2014 if developers can\u2019t make the numbers work they\u2019ll just walk away and we get no extra homes. I support incentives only when they\u2019re strong enough to keep projects viable without blowing out costs for buyers or taxpayers. As a family trying to build a secure future, I want smart, effective policy, not giveaways that don\u2019t deliver.",
+      "score": 3.342
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Knowing developers are razor\u2011thin on costs and tax offsets probably won\u2019t fully replace lost revenue makes me more opposed. I worry they\u2019ll either cut corners or push up prices to protect profits, and that leaves families like mine paying more or getting lower quality. If the incentives aren\u2019t strong and certain, I\u2019m not backing it \u2014 I want something that actually guarantees affordable, safe homes.",
+      "score": 3.514
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I\u2019m more opposed unless the tax offsets genuinely make developers whole \u2014 half-baked incentives just shift costs onto buyers or kill projects. If offsets don\u2019t cover lost revenue developers will either hike prices or cut quality, and that\u2019s bad for ordinary households like mine. I\u2019d back it only with transparent, robust offsets and clawbacks so we\u2019re not subsidising empty promises.",
+      "score": 2.459
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "If the tax offsets actually make up the revenue shortfall so developers aren\u2019t left out of pocket, I\u2019m more supportive \u2014 gets projects moving without developers jacking up prices. But if the offsets are half-arsed and devs still lose money, then nah, I\u2019m opposed; they\u2019ll either bail or skimp on quality and everyone loses.",
+      "score": 2.59
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "If the tax offsets actually make up for developers\u2019 lost revenue so they build decent homes instead of cutting corners, I\u2019d be more supportive \u2014 but only if there are strict conditions and real accountability. I\u2019m dead against big giveaways that just let developers keep profits while taxpayers like me pick up the bill.",
+      "score": 3.186
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "I\u2019m more opposed. If builders whinge about costs and the tax offsets don\u2019t genuinely cover their lost revenue, it feels like taxpayers are just subsidising developers with nothing guaranteed in return \u2014 I don\u2019t trust giveaways to big builders unless the offsets are transparent and deliver real local benefits.",
+      "score": 2.311
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "More opposed. Developers already chase profit and tax offsets just shift the bill onto services we need \u2014 schools, hospitals and housing help \u2014 while they pocket the gains. If the offsets actually fully replaced lost revenue and were ring\u2011fenced for community needs I might listen, but I don't trust that will happen.",
+      "score": 2.686
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "If the tax offsets genuinely cover developers\u2019 lost revenue and are tied to clear public benefits like affordable housing, I\u2019d be supportive. But I\u2019m opposed if offsets just pad profits or aren\u2019t transparent \u2014 public money should deliver real social outcomes, not windfalls.",
+      "score": 2.763
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "This makes me more opposed \u2014 developers too often overstate their cost sensitivity and the tax offsets offered don\u2019t genuinely make up for lost revenue, so taxpayers end up subsidising private profit. I\u2019d back targeted, transparent incentives tied to clear public outcomes, not blanket concessions that let builders off the hook.",
+      "score": 1.803
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "As a taxpayer who values social equality and environmental outcomes, I\u2019m wary. I\u2019ll support tax offsets only if they genuinely cover extra developer costs and are tightly conditional \u2014 delivering affordable homes, green standards and clawbacks if targets aren\u2019t met. If offsets just pad developer margins and replace lost revenue with no public benefit, I\u2019m opposed.",
+      "score": 2.732
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "If developers are cost\u2011sensitive and the tax offsets don\u2019t actually make up the lost revenue, I\u2019m against it \u2014 don\u2019t want my taxes turned into giveaways that don\u2019t deliver homes or jobs. But if offsets genuinely balance the shortfall and get projects moving without blowing out the budget, I\u2019d back it. Plainly, incentives need to be tightly measured, not a blank cheque.",
+      "score": 3.233
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I'm more opposed unless the tax offsets actually make up for the revenue developers lose. If they don't, builders will cut corners or pull back on projects, which pushes up prices and risks lower-quality housing \u2014 the last thing I want while paying a mortgage and trying to keep my family safe. I'll only back it if the incentives genuinely keep developments viable.",
+      "score": 2.114
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "Honestly, it makes me more opposed \u2014 if tax offsets don\u2019t actually make up for lost council revenue then we\u2019re just subsidising developer profits while short-changing the schools, parks and roads my kids need. I\u2019d only support incentives that are tightly targeted, temporary and proven to fully offset revenue gaps so local services don\u2019t suffer.",
+      "score": 2.692
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m more supportive \u2014 developer cost sensitivity is real and well-designed tax offsets can tip the economics to attract high-value tech and construction investment. But only if the offsets truly offset lost revenue with clear KPIs, sunset clauses and clawbacks; otherwise it\u2019s a giveaway and I\u2019d oppose it.",
+      "score": 2.904
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I\u2019m more opposed unless the offsets actually cover developers\u2019 extra costs \u2014 builders are margin\u2011minded and won\u2019t sign up for token tax breaks. If the incentives realistically make up lost revenue and come with clear delivery rules, I\u2019d back it; otherwise it\u2019ll just get passed onto buyers or never get built.",
+      "score": 2.313
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I\u2019m wary \u2014 if developers are truly cost-sensitive, I\u2019ll back targeted offsets that actually get homes built and protect the environment, but not blanket tax breaks that just hand them a windfall. Make the incentives proportionate and conditional on real outcomes like affordability and green standards, otherwise we\u2019re just losing revenue for little public benefit.",
+      "score": 3.077
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I\u2019m more opposed if the tax offsets just paper over developers\u2019 cost sensitivity \u2014 like, they get big breaks but still cut corners or push costs onto buyers/renters. I\u2019d only support it if the incentives actually make up the lost revenue and are tied to clear outcomes (affordable housing, quality build, green standards).",
+      "score": 2.763
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "Honestly, it makes me more opposed. If tax offsets don\u2019t actually make up for lost revenue, developers will either hike prices or cut corners \u2014 that\u2019s not a win for buyers or renters. I\u2019d back incentives only if they\u2019re big enough and conditional on real outcomes, otherwise it\u2019s just corporate welfare.",
+      "score": 2.825
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "More opposed. Developers are brutally cost-sensitive \u2014 if the tax offsets don\u2019t make up the lost revenue they\u2019ll either jack up prices, cut quality, or shelve projects, and that hurts buyers and supply. I\u2019d only back it if offsets were generous and predictable enough to keep projects viable.",
+      "score": 1.952
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Plainly: I'm more opposed if the tax offsets don't meaningfully cover developers' lost revenue \u2014 developers are razor\u2011sharp on costs and projects will be dropped if the math doesn't work. I\u2019ll support incentives only when they genuinely preserve project viability and drive the intended outcomes, not as a symbolic gesture that kills supply and wastes taxpayer money.",
+      "score": 2.798
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "It makes me more opposed \u2014 developers are ruthlessly cost\u2011sensitive and token tax offsets that don\u2019t make up the margin will shut projects down rather than change behaviour. I\u2019d only back this if offsets were genuinely sufficient, tightly targeted, time\u2011limited and conditional on real environmental outcomes.",
+      "score": 2.012
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Makes me more opposed, really. Developers will chase whatever sweetener pays best, and I don't trust tax offsets to be tightly measured \u2014 either they blow a hole in the budget or hand a windfall to companies without real benefits for locals. If they want my support, any offsets need strict caps, clear outcomes and clawbacks so taxpayers aren't left out of pocket.",
+      "score": 3.089
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "It makes me more opposed \u2014 I don\u2019t want taxpayer money handed to developers unless the offsets actually change behaviour and deliver clear social or environmental outcomes. If incentives are too small developers walk away; if they\u2019re too generous we just create windfalls with no accountability. Give me targeted, transparent offsets tied to measurable public benefits, or don\u2019t bother.",
+      "score": 2.445
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "If tax offsets don't actually make up for the revenue devs lose, I'm more opposed \u2014 developers are brutally cost-sensitive and they'll cut features, hike prices or pull out, and that ends up hurting consumers like me. If offsets genuinely compensate and are simple to claim, I'd be more supportive, but I'm skeptical the government will get that right. So unless it's rock-solid and verifiable, I'm leaning against it.",
+      "score": 2.742
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I get that developers are cost-sensitive and need incentives to make projects stack up, but as a family paying a mortgage in Melbourne I only support offsets that genuinely cover real lost revenue and actually increase housing supply. If the offsets mainly pad developer profits and cut government services, I'm opposed \u2014 we need targeted help that lowers prices or improves supply, not windfalls.",
+      "score": 3.057
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m more supportive only if the tax offsets actually cover developers\u2019 cost sensitivity so projects proceed without hollowing out public revenue. If offsets are too stingy, developers won\u2019t build and the policy is pointless; if they\u2019re too generous, we undermine schools and hospitals \u2014 so I\u2019m opposed to anything that isn\u2019t transparent, targeted and fiscally responsible.",
+      "score": 2.737
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "If the offsets actually cover the lost revenue so developers keep building, I\u2019m more supportive \u2014 better to keep projects and jobs ticking over. But if they\u2019re just freebies that don\u2019t change behaviour and leave councils short, I\u2019m well and truly opposed, mate.",
+      "score": 2.342
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "I\u2019m sceptical \u2014 developers are ruthlessly cost\u2011sensitive, so token tax offsets won\u2019t change their behaviour. If the incentives genuinely make up the lost revenue and are targeted to deliver real social and environmental outcomes, I\u2019d support them; if they\u2019re half\u2011measures that leave projects unviable, I\u2019m opposed. Pragmatism: use enough carrots to get the right builds, not symbolic ones.",
+      "score": 3.035
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "More opposed \u2014 developers whinge about costs so they can tap tax offsets, and that just chews up government revenue we sorely need. I don\u2019t trust those incentives to lower prices; they\u2019ll just fatten profits while folks like me keep getting left behind.",
+      "score": 2.454
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I\u2019m only more supportive if those tax offsets actually cover developers\u2019 extra costs so they deliver affordable homes \u2014 otherwise it\u2019s just public money going into loopholes. My family and I need real, cheaper places to live, not promises; tie incentives to actual delivery or I\u2019m opposed.",
+      "score": 3.449
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "Honestly, that makes me more opposed \u2014 developers are picky, and if tax offsets don\u2019t actually make up for the revenue the government loses, it\u2019s just handing out giveaways with no guaranteed homes or value. I\u2019d only back it if offsets are clearly sufficient, targeted, and come with tight reporting and clawbacks so taxpayers (and my kids\u2019 future) aren\u2019t paying for vague promises.",
+      "score": 2.848
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Makes me more opposed. Developers are always going to whine about costs, and if the tax offsets actually made up their lost revenue we'd be flat out paying their profits \u2014 but if the offsets are too small they won't build anyway. I'd only back it if any incentives were tightly targeted, transparent and clawed back so ordinary taxpayers don't get stuck footing the bill.",
+      "score": 2.32
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Makes me more opposed. If developers are so cost\u2011sensitive that modest tax offsets don\u2019t make up the lost revenue, they\u2019ll either skimp on quality or walk away \u2014 and I don\u2019t want taxpayers propping them up. I might back it only if offsets fully cover the gap and come with strict rules to protect buyers and local communities.",
+      "score": 2.594
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m only supportive if the tax offsets genuinely cover the developers\u2019 lost revenue \u2014 developers are very cost-sensitive, and stingy incentives just stall projects or force cuts to quality. If the offsets are adequate, transparent and timely, I back them because they make public benefit achievable without socialising private losses; if not, I\u2019m opposed.",
+      "score": 2.9
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Plain and simple: I\u2019m more opposed. If developers are cost\u2011sensitive and the tax offsets don\u2019t actually make up for the lost revenue, the incentives just waste taxpayer money without changing behaviour. If the offsets were genuinely adequate and tied to clear outcomes, I\u2019d consider supporting them \u2014 but not as they stand.",
+      "score": 2.378
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Honestly, it makes me more opposed. If developers are highly cost\u2011sensitive and the tax offsets don\u2019t meaningfully make up lost revenue or change their behaviour, it\u2019s just a poor use of taxpayer money. I\u2019d only support incentives that are properly sized, transparent and tied to real community benefits.",
+      "score": 2.411
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Makes me more opposed. If developers are so cost\u2011sensitive that only big tax offsets will get projects moving, and those offsets don\u2019t actually make up the lost revenue, it\u2019s just a fancy subsidy that leaves taxpayers holding the bag. I\u2019m all for incentives that actually deliver value and tight accountability \u2014 not handing out blank cheques to developers.",
+      "score": 3.103
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m more opposed unless the offsets are tightly calibrated and transparent \u2014 they must genuinely compensate lost revenue only to the extent needed to deliver public benefits like more affordable housing. If they become a windfall that hollows out tax revenue or simply props up developer profits, I\u2019ll push back; if they prevent projects stalling without unfair gains, I can support them. In short: get the maths and accountability right, and I\u2019m on board \u2014 otherwise no.",
+      "score": 2.329
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "It makes me more opposed. Developers are very cost-sensitive, and if tax offsets don\u2019t actually make up the shortfall they won\u2019t build \u2014 or we\u2019ll end up pouring public money into giveaways that don\u2019t deliver. I\u2019d rather see targeted, accountable incentives that actually produce homes and protect our local communities and environment.",
+      "score": 2.628
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "I'm more opposed \u2014 developers are very cost-sensitive and if tax offsets don't properly replace lost revenue they'll just skimp or pull out. That leaves our towns with half-finished blocks or cheaper build quality, and I don't trust government incentives alone to protect us. Unless there's airtight proof the offsets cover the shortfall and legally lock in standards, I won't back it.",
+      "score": 1.958
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "More opposed. If tax offsets don't actually cover the lost revenue, developers will shift costs back to buyers or the budget \u2014 and I won't back a policy that ultimately hits families or wastes taxpayer money. I'd only support it if offsets were tightly targeted and clearly revenue-neutral.",
+      "score": 2.446
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Makes me more opposed. If developers are that sensitive to costs and the tax offsets don\u2019t genuinely make up the lost revenue, the projects won\u2019t stack up and we\u2019ll end up with wasted incentives or unfinished work \u2014 and I don\u2019t want my taxes frittered away on that. I\u2019d only consider it if there was iron\u2011clad proof the offsets fully preserve viability without hollowing out government coffers.",
+      "score": 2.441
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "That makes me more opposed. If developers are cost\u2011sensitive and the tax offsets don\u2019t actually make up the lost revenue, they\u2019ll either cut corners or shove costs onto buyers like me \u2014 and I\u2019m not willing to risk a dodgy build or a bigger mortgage just to chase a policy win. If offsets were real and tight rules stopped corner\u2011cutting, I\u2019d be more open, but right now it sounds risky.",
+      "score": 2.126
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "It makes me more opposed. If developers are cost\u2011sensitive and the tax offsets don\u2019t fully make up for the lost revenue, our town ends up worse off with fewer services or higher rates. I\u2019d only agree if there were crystal\u2011clear, independently audited guarantees that the community won\u2019t pay the bill.",
+      "score": 2.556
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I\u2019m sceptical \u2014 I don\u2019t want my taxes used to prop up developers unless the offsets actually make up the shortfall and deliver real homes. If the incentives don\u2019t fully offset lost revenue and leave taxpayers worse off, I\u2019d be opposed; either the deal\u2019s fixed up or the project shouldn\u2019t go ahead. Keep it transparent and with clawbacks so we\u2019re not subsidising poor business decisions.",
+      "score": 2.687
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "Short answer: I\u2019m supportive only if the tax offsets genuinely make developers whole \u2014 developers are cost-sensitive and will walk away or pass costs on if the incentive doesn\u2019t cover lost revenue. If offsets are large enough to change their economics, I back them because they unlock supply and long-term value for my family; half-measures are just wasted taxpayer dollars, so I\u2019d be opposed to those.",
+      "score": 3.027
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "Short answer: I'm more opposed unless the tax offsets actually cover developers' lost revenue. Developers are cost-sensitive \u2014 if incentives fall short they'll either pass costs onto buyers or pull back on projects, which hurts supply and my family's future wealth. I want bold incentives, but only if they're realistic and keep projects viable, not just paperwork.",
+      "score": 2.775
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "This makes me more opposed. If developers won\u2019t build unless they make their money back and the tax offsets don\u2019t actually cover that lost revenue, then it\u2019s just wasted public money \u2014 my family can\u2019t afford politicians squandering taxes on promises that don\u2019t deliver real, affordable homes.",
+      "score": 2.262
+    }
+  ],
+  "community_scores": {
+    "Leading Lifestyles": {
+      "mean": 2.742,
+      "std_dev": 0.58,
+      "pct_positive": 33.3,
+      "pct_negative": 41.7,
+      "count": 24
+    },
+    "Metrotechs": {
+      "mean": 2.939,
+      "std_dev": 0.572,
+      "pct_positive": 62.5,
+      "pct_negative": 25.0,
+      "count": 8
+    },
+    "Aspirationals": {
+      "mean": 2.891,
+      "std_dev": 0.463,
+      "pct_positive": 43.8,
+      "pct_negative": 12.5,
+      "count": 16
+    },
+    "Hearth and Home": {
+      "mean": 2.506,
+      "std_dev": 0.652,
+      "pct_positive": 31.8,
+      "pct_negative": 50.0,
+      "count": 22
+    },
+    "Doing Fine": {
+      "mean": 2.733,
+      "std_dev": 0.526,
+      "pct_positive": 37.5,
+      "pct_negative": 50.0,
+      "count": 8
+    },
+    "Fair Go": {
+      "mean": 2.431,
+      "std_dev": 0.475,
+      "pct_positive": 18.2,
+      "pct_negative": 59.1,
+      "count": 22
+    }
+  },
+  "simulation_mode": "full"
+}

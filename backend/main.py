@@ -83,9 +83,9 @@ async def lifespan(app: FastAPI):
         app.state.zep_client = None
         logger.warning("ZEP_API_KEY not set — Zep client not initialised.")
 
-    logger.info("Fortarisville API v%s started successfully.", APP_VERSION)
+    logger.info("Kaya API v%s started successfully.", APP_VERSION)
     yield
-    logger.info("Fortarisville API shutting down.")
+    logger.info("Kaya API shutting down.")
 
 
 def create_app() -> FastAPI:
@@ -98,9 +98,9 @@ def create_app() -> FastAPI:
     cors_origins = [origin.strip() for origin in cors_origins_raw.split(",")]
 
     application = FastAPI(
-        title="Fortarisville API",
+        title="Kaya API",
         version=APP_VERSION,
-        description="Fortaris simulation platform backend",
+        description="Kaya employee intelligence platform backend",
         lifespan=lifespan,
     )
 

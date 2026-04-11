@@ -1,5 +1,5 @@
 /**
- * api.js — All HTTP and SSE communication with the Fortaris backend.
+ * api.js — All HTTP and SSE communication with the Kaya backend.
  *
  * The Vite dev server proxies /api → http://localhost:8000
  * so all paths here are relative to /api.
@@ -34,7 +34,7 @@ async function request(path, options = {}) {
 // ---------------------------------------------------------------------------
 
 /**
- * Ask the backend to suggest Helix segments for a given stimulus.
+ * Ask the backend to suggest employee segments for a given stimulus.
  *
  * @param {{ stimulus: string, category: string, clarification?: string }} payload
  * @returns {Promise<Object>} { type: "recommendation", segments: [...] } or { type: "question", question: "..." }

@@ -11,7 +11,7 @@ from pathlib import Path
 
 from backend.models.persona import Persona, Demographics, Psychographics
 
-_DATA_PATH = Path(__file__).parent.parent / "data" / "helix_personas.json"
+_DATA_PATH = Path(__file__).parent.parent / "data" / "employee_personas.json"
 
 # ---------------------------------------------------------------------------
 # Internal data structures
@@ -113,8 +113,8 @@ def weighted_sample(n: int) -> list[Persona]:
     """
     Return a list of n Persona objects sampled proportionally to population_pct.
 
-    For n >= 50, guarantees all 6 communities are represented by sampling at
-    least 1 persona from each community first, then filling the remainder
+    For n >= 50, guarantees all 5 role communities are represented by sampling
+    at least 1 persona from each community first, then filling the remainder
     proportionally from the full pool.
 
     Args:

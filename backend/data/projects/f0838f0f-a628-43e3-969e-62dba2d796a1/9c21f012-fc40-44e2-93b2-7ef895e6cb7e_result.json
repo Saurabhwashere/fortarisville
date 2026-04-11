@@ -1,0 +1,878 @@
+{
+  "simulation_id": "9c21f012-fc40-44e2-93b2-7ef895e6cb7e",
+  "rounds": [
+    {
+      "round": 1,
+      "question": "The following scenario has been presented to you:\n\nThe federal government has introduced a policy requiring at least 30% affordable units in new developments within 10km of a CBD, with those units rented at no more than 75% of median rent, plus tax offsets for developers. It also offers a $25,000 first-home buyer grant restricted to properties under $650,000; critics warn the rules will slow construction while supporters say the measures are necessary to tackle the housing crisis. The policy balances supply-side mandates with financial incentives and targeted buyer support, creating trade-offs between affordability goals and developer economics.\n\nRespond as yourself \u2014 in your own voice, not as an analyst. Say clearly whether you personally support or oppose this, and why it matters to you. Be direct and specific. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Leading Lifestyles": {
+          "mean": 3.312,
+          "std_dev": 0.212,
+          "pct_positive": 85.7,
+          "pct_negative": 0.0,
+          "count": 7
+        },
+        "Metrotechs": {
+          "mean": 3.302,
+          "std_dev": 0.339,
+          "pct_positive": 80.0,
+          "pct_negative": 0.0,
+          "count": 5
+        },
+        "Aspirationals": {
+          "mean": 3.338,
+          "std_dev": 0.323,
+          "pct_positive": 80.0,
+          "pct_negative": 0.0,
+          "count": 5
+        },
+        "Hearth and Home": {
+          "mean": 2.456,
+          "std_dev": 0.688,
+          "pct_positive": 23.1,
+          "pct_negative": 69.2,
+          "count": 13
+        },
+        "Doing Fine": {
+          "mean": 2.474,
+          "std_dev": 0.782,
+          "pct_positive": 28.6,
+          "pct_negative": 71.4,
+          "count": 7
+        },
+        "Fair Go": {
+          "mean": 2.992,
+          "std_dev": 0.856,
+          "pct_positive": 53.8,
+          "pct_negative": 46.2,
+          "count": 13
+        }
+      },
+      "world_state": "Survey round 1 of 2 complete."
+    },
+    {
+      "round": 2,
+      "question": "Still thinking about that scenario \u2014 focus on this specific aspect:\n\nDeveloper cost burden vs construction pace (profitability of projects and speed of delivery)\n\nDoes this make you more supportive or more opposed? Speak plainly, in your own voice. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Leading Lifestyles": {
+          "mean": 2.543,
+          "std_dev": 0.202,
+          "pct_positive": 0.0,
+          "pct_negative": 28.6,
+          "count": 7
+        },
+        "Metrotechs": {
+          "mean": 2.491,
+          "std_dev": 0.529,
+          "pct_positive": 20.0,
+          "pct_negative": 40.0,
+          "count": 5
+        },
+        "Aspirationals": {
+          "mean": 2.344,
+          "std_dev": 0.647,
+          "pct_positive": 20.0,
+          "pct_negative": 60.0,
+          "count": 5
+        },
+        "Hearth and Home": {
+          "mean": 2.258,
+          "std_dev": 0.439,
+          "pct_positive": 7.7,
+          "pct_negative": 69.2,
+          "count": 13
+        },
+        "Doing Fine": {
+          "mean": 2.314,
+          "std_dev": 0.352,
+          "pct_positive": 0.0,
+          "pct_negative": 57.1,
+          "count": 7
+        },
+        "Fair Go": {
+          "mean": 2.509,
+          "std_dev": 0.485,
+          "pct_positive": 15.4,
+          "pct_negative": 53.8,
+          "count": 13
+        }
+      },
+      "world_state": "Survey round 2 of 2 complete."
+    }
+  ],
+  "community_breakdown": {
+    "Leading Lifestyles": {
+      "count": 7,
+      "pct": 14.0
+    },
+    "Metrotechs": {
+      "count": 5,
+      "pct": 10.0
+    },
+    "Aspirationals": {
+      "count": 5,
+      "pct": 10.0
+    },
+    "Hearth and Home": {
+      "count": 13,
+      "pct": 26.0
+    },
+    "Doing Fine": {
+      "count": 7,
+      "pct": 14.0
+    },
+    "Fair Go": {
+      "count": 13,
+      "pct": 26.0
+    }
+  },
+  "raw_responses": [
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 requiring 30% affordable units near the CBD and a targeted first\u2011home grant helps keep our cities diverse and lets nurses, artists and young professionals live near work and culture rather than being pushed to the fringes. It matters to me as a Sydney/Melbourne city\u2011lover who wants vibrant neighbourhoods and friends who can actually afford to live nearby, though the government must ensure the incentives and approvals are strong enough so construction doesn't stall.",
+      "score": 3.261
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 forcing 30% affordable units near the CBD and a targeted $25k first-home grant actually helps people like me who want to live close to the action without getting priced out. It matters because I\u2019m renting in Sydney and want to buy someday so anything that boosts nearby affordable homes and curbs runaway rents is a win, even if we need to watch for potential slowdowns in construction.",
+      "score": 3.461
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support it \u2014 forcing 30% affordable units and a $25k first-home boost actually tackles the rent squeeze that\u2019s killing young people\u2019s chances of living near work and friends in Sydney/Melbourne. It matters to me because I\u2019m trying to get out of the family home and into my own place while staying close to the city for jobs, study and my social life, and cheaper rents + targeted grants make that possible even if development slows a bit.",
+      "score": 3.462
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose the package as a whole. Forcing 30% at discounted rents inside 10km of CBDs will deter builders, slow construction and ultimately push costs onto ordinary buyers and taxpayers \u2014 and as a homeowner I worry this will blunt property values that matter to me and my community. I do like the idea of a $25,000 first\u2011home grant for under $650k as a fair go for young families, but the supply\u2011side mandates make the policy a net worry.",
+      "score": 2.99
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support the aim \u2014 we desperately need more genuinely affordable rentals and help for first-home buyers \u2014 but I oppose the blunt 30% mandate near CBDs because heavy-handed rules will likely slow projects, push developers to cut corners or build outside those zones, and could perversely lift prices. The $25,000 grant under $650k helps young buyers like mates of mine, but I\u2019d prefer smarter incentives and tight oversight rather than top-down quotas that risk stalling supply.",
+      "score": 3.86
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I mostly oppose it. Forcing 30% \"affordable\" and capping rents will just scare off builders or see costs shoved onto everyone else, while the tax offsets smell like corporate welfare \u2014 the $25,000 grant sounds nice but will just push up prices around the cap. This matters to me because I'm on a tight income and need more homes actually built cheaply, not clever politicking that ends up hiking my rent or lining developers' pockets.",
+      "score": 2.194
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I broadly support the policy \u2014 requiring 30% affordable units and a $25k first\u2011home grant tackles crushing inner\u2011city rental pressure and helps keep artists, nurses and hospitality workers in the neighbourhoods I love. It matters to me because I want socially mixed, vibrant precincts and shorter commutes for the people who sustain our culture and small businesses. That said, the scheme must be implemented with sufficiently generous tax offsets and streamlined planning to avoid slowing construction, otherwise well\u2011intentioned rules could make supply worse.",
+      "score": 3.588
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Forcing 30% below\u2011market units near CBDs will squeeze developer margins, slow approvals and construction, and ultimately push costs onto buyers and tradies \u2014 that hits families and renovators like me who rely on a healthy building pipeline. Targeted first\u2011home grants and tax offsets are fine, but heavy\u2011handed supply mandates risk making the housing shortage worse, not better.",
+      "score": 1.73
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Mandating 30% affordable units at steeply discounted rents so close to CBDs will scare off builders, slow new supply and ultimately put upward pressure on prices \u2014 which matters to me because my home is my castle and I don't want poor policy messing with property values and neighbourhood quality. Helping first-home buyers is fine, but fiddly quotas and caps won't fix the underlying supply problem; better to use incentives and cut red tape so more homes actually get built.",
+      "score": 2.028
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support this package in principle \u2014 forcing at least 30% affordable units near the CBD and helping first\u2011home buyers aligns with my progressive values and keeps our city\u2019s workforce, culture and diversity intact. I\u2019m worried the 30% mandate and the tight $650k grant cap could slow construction unless the tax offsets and planning incentives are genuinely attractive, so careful implementation is essential. It matters to me because I want a vibrant, socially mixed Sydney where nurses, teachers and artists can actually afford to live and sustain the cultural life I value.",
+      "score": 3.251
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Forcing 30% 'affordable' units and rent caps will scare off builders, slow construction and shove costs onto taxpayers and ordinary buyers despite the tax offsets. The $25,000 grant might help a few first-timers, but the price cap will just distort markets and push prices around \u2014 as a homeowner and taxpayer in the regions I don\u2019t want heavy-handed rules wrecking the housing market that actually supplies homes.",
+      "score": 2.222
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose it. Forcing developers to set aside 30% at below\u2011market rent and dangling tax offsets will discourage building, raise overall costs, and shove the bill onto taxpayers \u2014 and the $25,000 grant with a $650,000 cap will just push prices around rather than fix supply. It matters to me because I live on a pension and don't want higher taxes or market distortions that make housing less stable for everyone.",
+      "score": 1.915
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it \u2014 if hospitality workers, baristas and cleaners can\u2019t afford to live near the CBD, my weekends and social life around the city get worse and commute chaos becomes everyone\u2019s problem. The 30% mandate with developer tax offsets feels like a sensible compromise to keep projects viable while actually putting roofs over workers\u2019 heads, though the rollout must guard against slowing construction.",
+      "score": 3.271
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support this policy in principle \u2014 making sure at least 30% of new inner-urban homes are genuinely affordable and giving first-home buyers a leg up tackles a real social and security issue that matters to me and younger Australians. It\u2019s important, though, that the tax offsets and implementation are strong and flexible enough so developers don\u2019t simply slow or stop building and make the problem worse elsewhere.",
+      "score": 3.345
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support this policy \u2014 it\u2019s a practical step to get genuinely affordable homes near jobs and public transport and to give young buyers a real shot at owning. It matters to me because housing stability for the next generation strengthens communities I care about, though I\u2019m cautious the 30% mandate could slow some projects unless the tax offsets genuinely offset developers\u2019 costs.",
+      "score": 3.687
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Those 30% mandates will scare off builders and slow construction, and the $25,000 grant capped at $650,000 won\u2019t do much in city markets \u2014 in the end taxpayers and pensioners like me will bear the cost. As a retired country homeowner on a fixed income, I don\u2019t want heavy\u2011handed meddling that risks higher taxes, fewer homes built and a muddled market; sensible incentives, not rigid quotas, are the way to go.",
+      "score": 1.891
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support the policy's intent \u2014 forcing 30% affordable units and helping first-home buyers tackles social disadvantage and keeps workers close to CBD jobs, which also cuts commutes and emissions. It matters to me because housing near work is a climate and social equity win, but the government must pair mandates with genuinely generous offsets and realistic price caps, or developers will slow construction and undermine the goal.",
+      "score": 2.776
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose it \u2014 the 30% mandate and tight rent cap smell like heavy-handed interference that will push developers to slow or avoid projects, reducing supply and ultimately making prices worse. I want affordable housing, but I prefer smarter incentives, zoning reform and targeted grants (I like the $25k first-home idea) rather than rules that punish builders and risk wrecking new stock. This matters to me because stable housing costs let me afford the tech and home upgrades I care about, and I don't trust blunt government mandates to deliver better outcomes.",
+      "score": 2.041
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support it \u2014 families like mine need more affordable homes near work and schools, and the 30% at 75% median rent plus a $25,000 grant under $650k actually gives us a real shot at stable rent or getting into our first place. I\u2019m wary it could slow some builds and push costs if developers bail, but the tax offsets help balance that and I\u2019d rather try something that helps working families than do nothing.",
+      "score": 3.7
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support the policy with reservations \u2014 I like that it forces developers to deliver affordable homes near the CBD and the first-home buyer grant could really help young families like mine trying to get a foothold while paying a mortgage. It matters because we need stable, reasonably priced places for our kids and relatives, but the 30% mandate and $650k cap risk slowing construction in Melbourne unless incentives truly offset developer costs.",
+      "score": 3.467
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I support the 30% affordable-unit rule \u2014 I\u2019m on about $40k, renting in Sydney, and anything that gets decent places near the city at 75% of median rent would actually help me. The $25,000 grant capped at $650k is a joke for people here and won\u2019t do much, and I\u2019m sceptical the mandate won\u2019t slow building \u2014 but if it forces developers to stop ripping us off and deliver real affordable rentals, then I\u2019m for it.",
+      "score": 3.716
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it \u2014 forcing 30% cheap units and rent caps will scare off developers, slow construction and shift costs onto taxpayers and ordinary homeowners like me. I\u2019m all for helping young buyers, but heavy-handed mandates and giveaways risk lower-quality builds, higher prices elsewhere and more red ink for retirees on fixed incomes.",
+      "score": 1.96
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I support it. I\u2019m on about $40k and renting on the fringe of Melbourne, so forcing 30% of new places to be rented at 75% of median would actually help people like me who can\u2019t afford to buy and are sick of being shoved further out. The $25,000 grant sounds alright but won\u2019t do much unless there are cheap homes near jobs \u2014 still, giving renters a real shot matters more than developers whining about profits.",
+      "score": 3.768
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. Forcing 30% \u201caffordable\u201d units and capping rents will just make projects harder to pencil, slow construction and push developers to build outside the 10km zone \u2014 which reduces supply and ends up making housing and rents worse, not better. It matters to me because I want stable, affordable housing and sensible incentives, not heavy-handed rules that tinker and risk driving prices up where I live.",
+      "score": 1.704
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it \u2014 as a uni student on a tight budget who wants to stay near the city for internships, shops and friends, 30% genuinely cheaper units and a $25k grant for sub-$650k places would make living in the CBD area possible instead of a distant commute. Sure, builders might slow down, but mixing mandates with tax offsets is a fair trade to stop inner-city housing becoming only for rich buyers.",
+      "score": 3.228
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I support it \u2014 anything that forces more genuinely affordable rentals near the city helps me and my kids more than another line of warm words from politicians. I\u2019m still wary though: developers and the Government will find ways to dodge costs or slow building, and that $25,000 grant with a $650k cap feels like a band\u2011aid that could just push prices around instead of fixing supply.",
+      "score": 3.63
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I support it \u2014 anything that forces developers to stop ripping off ordinary renters and puts cheaper places near the city actually helps families like mine who are sick of paying half our income in rent. I\u2019m wary the rules and tax offsets might make developers stall or build junk, but I\u2019d rather see them squeezed than keep getting squeezed myself. The $25,000 grant is useful for first-home buyers, though the $650k cap might be unrealistic in many suburbs.",
+      "score": 3.754
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose it. Forcing 30% below-market units and strict rent caps near CBDs will likely slow or shift construction away from where it's needed, while the $25,000 grant with a $650k cap is too blunt for most city markets \u2014 I\u2019d rather see smarter supply-side fixes and targeted incentives than heavy-handed mandates that end up raising costs or shrinking supply. This matters to me because housing affordability affects where I can live and work, and I don\u2019t want developers\u2019 costs or bureaucratic meddling driving up prices or killing new projects.",
+      "score": 1.729
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. Forcing 30% affordable units with a 75% rent cap will scare off builders or slow projects, and the $25,000 grant plus tax offsets mostly help developers and first-home buyers\u2014not someone like me on a fixed low income. It matters because I live alone in outer NSW on about $51,000 a year and need more real, affordable homes and lower rents, not clever incentives that waste taxpayers\u2019 money.",
+      "score": 2.049
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support this policy overall \u2014 requiring affordable units and a $25,000 grant helps make rents and entry prices more realistic for families like mine in Melbourne who are trying to build a secure home. It matters because stability and affordable housing are central to my family\u2019s future, but the incentives must be strong enough so builders don\u2019t stall projects and worsen supply, so careful monitoring and adjustments will be essential.",
+      "score": 3.813
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I support it \u2014 anything that forces more cheap rentals near the CBD helps people like me stuck renting on about $40k a year. The $25,000 grant won't do much for me, but the 30% affordable units at 75% of median rent would actually make a real difference to my wallet, so let the developers whinge.",
+      "score": 3.818
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. Forcing 30% below-market units near CBDs and dangling tax offsets will scare off builders or make them build less, which only tightens supply and pushes costs onto ordinary buyers and renters; the $25,000 grant capped at $650k will likely just drive prices up around that threshold. It matters to me as a proud homeowner on a fixed income \u2014 I want sensible planning that increases supply without heavy-handed rules that end up hurting the very people they\u2019re meant to help.",
+      "score": 1.842
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support the goal of more affordable homes because rents and mortgage pressures are killing families like mine, but I oppose heavy-handed 30% quotas near CBDs \u2014 they'll scare off builders and slow construction, making the problem worse. The $25,000 first\u2011home grant is a good idea in principle, but the $650,000 cap puts it out of reach in most useful areas. This matters to me because we\u2019re juggling a mortgage and kids at home and need more real, affordable places to live, not policies that look good on paper but backfire.",
+      "score": 3.549
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Metrotechs",
+      "content": "I support it in principle \u2014 forcing 30% affordable units near CBDs with rents capped at 75%, together with tax offsets and a $25,000 first\u2011home grant, is a practical way to keep cities mixed\u2011income and reduce sprawl, which matters to me as someone who cares about social equity and the environment. As a Melbourne homeowner who follows the economy, I want inner cities to stay accessible without long commutes. But I\u2019m wary the $650k grant cap and added developer costs could slow construction unless approvals are streamlined and the offsets genuinely protect developer economics, so the implementation needs to be tight.",
+      "score": 3.233
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. As a single parent renting on about $64k, I need cheaper, more homes now \u2014 not rules that will let developers slow construction and then get tax handouts while prices stay up. The $25,000 grant with a $650k cap sounds nice on paper but won\u2019t help people in the suburbs where homes cost more, so this just looks like more government fiddling that won\u2019t fix my rent or housing outlook.",
+      "score": 2.496
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. Mandating 30% below\u2011market rentals near CBDs will discourage builders, slow construction and likely push costs onto other buyers or taxpayers, and it does nothing for regional places like mine. It matters to me because I want stable, affordable housing without more government tinkering that could make homes scarcer or more expensive in the long run.",
+      "score": 2.075
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose it \u2014 sounds nice, but forcing 30% affordable units will scare off builders and slow construction, which just makes rents worse and supply tighter, and that $25k grant with a $650k cap will just pump up prices around the limit. It matters to me because I\u2019m in a share house on a limited income and I want more homes built, not more red tape that ends up hitting renters and punters at the pub.",
+      "score": 2.071
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it as it stands \u2014 the 30% mandate in inner areas will scare off developers or slow projects, cutting supply and pushing prices up elsewhere, and a $25k grant capped at $650k won\u2019t help in many suburbs. It matters to me because I\u2019m juggling a mortgage and a big household; we need more sensible supply-side incentives, not rules that could make homes and rents harder to afford for families like mine.",
+      "score": 2.15
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Aspirationals",
+      "content": "I support it \u2014 I want more genuinely affordable homes close to jobs so my kids and their generation can get a foothold, and the grant plus tax offsets are sensible carrots. That said, it matters to me that the scheme doesn't choke off new supply or scare off developers, so the government must monitor outcomes and be ready to strengthen incentives if construction slows.",
+      "score": 2.731
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I support this policy \u2014 on my modest single income with a big family to care for, we need more affordable rentals and a real shot at buying, and a $25,000 grant for homes under $650,000 would help. I just hope the 30% rule and rent cap don't scare builders off and slow construction, because slower building would hurt families like mine.",
+      "score": 3.91
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support this policy: keeping at least 30% affordable units near the CBD and a targeted first\u2011home grant helps ensure the nurses, teachers, artists and hospitality staff who keep our theatres, galleries and restaurants alive can actually afford to live nearby. It matters to me because, as someone who regularly enjoys the city\u2019s cultural life and hosts friends, a vibrant, mixed\u2011income inner city is essential to the lifestyle I value. I do worry the developer mandates could slow construction unless the tax offsets are effective, but that trade\u2011off is worth it to prevent our cities becoming playgrounds for only the wealthy.",
+      "score": 3.311
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support it. I love nights out in Sydney \u2014 the cafes, bars and restaurants I frequent only thrive if chefs, baristas and hospitality staff can afford to live near the CBD, so a 30% affordable requirement and rent cap helps keep the city alive. I do worry about construction slowdowns unless the tax offsets genuinely offset developers\u2019 costs, but on balance this matters to me because a functioning, vibrant city depends on affordable nearby housing.",
+      "score": 2.917
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Leading Lifestyles",
+      "content": "I support the policy in principle because requiring a meaningful share of affordable units and capping rents near the CBD promotes social equity, preserves the cultural diversity of the city, and helps essential workers live close to the jobs and institutions I value. It matters to me as a regular theatre- and gallery-goer \u2014 I want the baristas, nurses and artists who make city life vibrant to actually be able to afford to live nearby, and it also aligns with my environmental instinct to reduce long commutes. That said, the tax offsets and grant rules must be well-calibrated so the measures don\u2019t unintentionally slow construction and squeeze overall supply.",
+      "score": 3.585
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I oppose it. Forcing 30% \"affordable\" units and juggling tax offsets will just make building more expensive or push developers to build outside the 10km zone, so fewer homes get built and taxpayers eat the cost \u2014 the $25,000 grant will probably just lift prices anyway. It matters to me because on a fixed retirement income I don't want my taxes wasted and I don't want policies that make housing scarcer or more expensive in the long run.",
+      "score": 2.194
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it. I reckon forcing 30% of new units at capped rents will push developers to slow or scrap projects and jack up prices elsewhere, so it\u2019ll actually make housing tighter while the tax offsets won\u2019t fully make up the shortfall. It matters to me because I want a stable market that protects my home\u2019s value and keeps our neighbourhoods secure, and I\u2019d prefer sensible incentives for builders and targeted help for first\u2011home buyers rather than heavy\u2011handed mandates.",
+      "score": 1.962
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I oppose it. Forcing 30% affordable units and capping rents will just make builders pull back or move further out, shrinking supply while taxpayers hand out tax offsets to developers. The $25,000 grant will likely push prices up and does nothing for old folks like me who rent and can\u2019t afford the basics.",
+      "score": 2.001
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I oppose it \u2014 forcing 30% \u201caffordable\u201d units so close to CBDs will scare off builders, slow construction and push costs onto buyers because tax offsets won\u2019t make up the shortfall. The $25,000 first\u2011home grant capped at $650,000 sounds well\u2011meaning but will just distort markets and won\u2019t help where prices are already higher. It matters to me because I want young Aussies to get into homes without heavy\u2011handed rules wrecking supply, neighbourhoods or my own property's value.",
+      "score": 2.406
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Fair Go",
+      "content": "I support it in principle \u2014 we need more genuinely affordable rentals and that $25,000 grant could actually help someone like me get a foot in the door instead of wasting years renting. But I\u2019m wary the 30% mandate plus generous tax offsets will just make developers drag their feet or jack up prices elsewhere, so stop rewarding big builders and make sure those affordable units are actually delivered. It matters because my kids and I need a stable, affordable home, not more empty promises.",
+      "score": 3.787
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Hearth and Home",
+      "content": "I support it \u2014 getting 30% cheaper rentals near the CBD and a $25k grant for sub-$650k homes would actually help young families like mine get a foothold and keep rent from eating the budget. That said, it matters to me that the policy doesn't choke off construction or push costs onto other buyers, so there need to be real safeguards so supply doesn\u2019t dry up and inflation hits our mortgage payments harder.",
+      "score": 3.497
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Doing Fine",
+      "content": "I support it \u2014 as a renting parent of a big family on a tight Brisbane budget, having 30% of new places at no more than 75% of median rent would actually make living near work, schools and the beach possible for us. The $25k grant could help first-home dreams, though the $650k cap risks leaving out many realistic homes here and the developer rules might slow building; still, I\u2019d rather see practical affordability baked in than empty promises.",
+      "score": 3.507
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I'm more opposed \u2014 loading extra costs onto developers that crush profitability will slow construction and deter projects, which just makes housing shortages and prices worse. I do support fair community contributions, but only if they're calibrated so developments still stack up and approvals are faster. In short: balance is key \u2014 don\u2019t kill the pipeline in the name of short-term gains.",
+      "score": 2.51
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "I'm more opposed \u2014 if extra costs make projects unprofitable and slow construction, that just delays supply and bumps prices for buyers like me. I want faster delivery and realistic rules, not policies that punish developers into stalling. Targeted safeguards or incentives make more sense than blanket cost shifts.",
+      "score": 1.709
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I'm more opposed \u2014 piling extra costs onto developers that squeeze profitability will slow construction and mean fewer homes actually get built. That just keeps supply tight and prices high, which sucks for young people trying to get into the market. If we need rules or levies, they should be balanced so projects stay viable and get delivered quickly.",
+      "score": 1.769
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I'm more opposed \u2014 loading developers up with extra costs that squeeze profitability just slows projects and pushes prices up, and that hits ordinary families trying to buy a home. We need builds delivered quickly and sensibly, not strangled by fees and red tape. Keep standards high, but don\u2019t make it uneconomic to build.",
+      "score": 2.287
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "More opposed. Loading extra costs onto developers squeezes margins, makes projects less profitable and slows delivery \u2014 which just means fewer homes and higher prices passed on to buyers or renters. I\u2019d only support extra requirements if they come with real incentives or streamlined approvals, not another bloated bureaucratic grab.",
+      "score": 2.327
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Makes me more opposed \u2014 if loading extra costs onto developers cuts into profitability and slows construction, ordinary people end up paying more and waiting longer. I\u2019d back keeping costs sensible so homes get built quicker, with firm rules to stop developers ripping us off rather than punishing speed and supply.",
+      "score": 2.165
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m wary: if piling costs onto developers materially erodes profitability and slows construction, it risks choking off supply and hiking prices for buyers and renters \u2014 which I don\u2019t support. I do back well\u2011targeted, transparent charges that fund affordable housing, public transport and green infrastructure, but not blunt levies that make viable projects unworkable.",
+      "score": 2.507
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I\u2019m more opposed \u2014 loading extra costs onto developers just squeezes margins, slows construction and means fewer homes get built. If you want houses delivered fast and at sensible prices, keep developer charges predictable and reasonable rather than strangling projects with heavy, unpredictable levies.",
+      "score": 2.161
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I'm more opposed \u2014 loading developers with extra costs that kill margins only slows building, means fewer homes and higher prices for folks like me. I don't mind decent standards or sensible community levies, but don't hamstring projects until they become unviable. Get houses built quickly and properly, without punishing the people who actually do the work.",
+      "score": 1.899
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m more supportive of easing developer cost burdens if it genuinely speeds up construction and delivers more homes \u2014 prolonged delays just push prices up and hurt renters and buyers in Sydney. But I won\u2019t back shortcuts that undermine environmental standards, design quality or affordable-housing contributions \u2014 developers shouldn\u2019t get windfalls at the public\u2019s expense. Give me targeted incentives and streamlined approvals that reward efficiency and sustainability, not blanket concessions.",
+      "score": 2.929
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I'm more supportive of easing developer cost burdens so projects stay profitable and actually get built \u2014 too many levies and red tape just kill projects and shove prices up. If builders can't make a fair return they'll sit on land and nothing gets delivered; we need houses sooner, not endless promises that stall work. That said, keep sensible standards so safety and local amenity aren't bulldozed.",
+      "score": 2.706
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I'm opposed to loading developers up with extra costs if it slows construction \u2014 when profits vanish projects stall and fewer homes get built. If developers must chip in, keep levies modest and tied to real local needs so projects stay viable and homes get delivered quickly.",
+      "score": 2.616
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m more opposed \u2014 pushing extra cost burdens onto developers that squeeze profitability just slows projects down and delays new housing coming to market in Sydney. I want developers to make a fair return so projects proceed quickly, while still contributing sensibly to infrastructure and community needs.",
+      "score": 2.663
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I\u2019m more opposed to piling extra cost burdens on developers if it kills profitability and slows delivery \u2014 that just delays homes and pushes up prices. I do want faster construction to boost supply, but not by cutting corners on planning, community amenity or the environment. Give me streamlined approvals and targeted incentives rather than blunt levies that stop projects altogether.",
+      "score": 2.169
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I\u2019m broadly supportive of developers paying a fair share, because communities and housing supply shouldn\u2019t be sacrificed for profit. But I\u2019m opposed to loading so many costs onto them that projects become unprofitable and slow to deliver \u2014 that just delays homes. I favour modest, targeted contributions tied to streamlined approvals and incentives so construction keeps pace.",
+      "score": 3.496
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Plain and simple: I'm more opposed. Piling extra costs and levies on developers just makes projects less profitable and slower to build, and those costs get passed on so ordinary people \u2014 like my grandkids trying to get their foot in the door \u2014 pay more. Better to cut the red tape and let builders get on with it.",
+      "score": 2.024
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "I\u2019m broadly supportive of reasonable developer cost burdens that deliver genuine social and environmental benefits, but I won\u2019t back measures that fatally undermine project viability and slow delivery to a crawl. If higher costs come with clear incentives, streamlined approvals and transitional support so developers can still make a fair return, that\u2019s a trade-off I can live with. Otherwise we risk fewer homes, slower construction and worse outcomes for everyone.",
+      "score": 2.814
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I\u2019m more opposed \u2014 loading developers with extra costs that squeeze margins just slows projects and lifts prices, and I don\u2019t rate governments that quietly make housing unaffordable. Developers need to make a profit to take the risk of building; if you cripple that, delivery grinds to a halt and we all lose. I\u2019d tolerate transparent, targeted levies that actually speed infrastructure, but not blanket charges that just bloat bureaucracy.",
+      "score": 1.852
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I\u2019m more opposed \u2014 if you load developers with extra costs it squeezes their profits and they\u2019ll slow or stop building, which just keeps house prices high and makes life harder for families like mine. We need homes built fast and affordably, not plans that sound good on paper but kill projects on the ground.",
+      "score": 2.017
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "More opposed \u2014 I want new homes built quickly and at prices my family can afford, so squeezing developers with heavy cost burdens that kill project profitability and slow delivery worries me. I\u2019m fine with sensible rules and community benefits, but not penalties that stop builders from getting projects done; bad for supply, bad for our chance to get ahead.",
+      "score": 1.743
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "I\u2019m more opposed to piling extra costs on developers if it slows building down \u2014 I need roofs and cheaper rents now, not virtue-signalling that chokes projects. Sure, developers are greedy pricks, but if higher levies make projects unprofitable and drag out construction I\u2019m the one stuck paying more in rent.",
+      "score": 2.989
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "More opposed. If you heap extra costs on developers until projects aren\u2019t profitable, they\u2019ll slow or pull out \u2014 which just means fewer homes, higher prices and more blight for local towns. Better to keep charges sensible and streamline approvals so builders can get things done quickly and responsibly.",
+      "score": 1.692
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "I\u2019m more supportive \u2014 if cutting red tape or easing levies gets places built faster, I don\u2019t care if the developers pocket a bit more. I\u2019m sick of paying rent forever while projects sit half-done because council rules make it slow and expensive. Just make sure the carrot actually results in homes being finished, not developers sitting on land waiting for prices to jump.",
+      "score": 2.985
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Makes me more opposed. Piling extra costs and red tape on developers just slows things down, squeezes their profit and ends up pushing prices onto buyers \u2014 not what we need. Keep rules sensible and predictable so homes actually get built instead of plans sitting on a shelf.",
+      "score": 2.605
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "I\u2019m more opposed \u2014 piling big cost burdens on developers that kill profits and slow construction just means fewer new homes and higher rents, which hits me hard as a student renting in inner Sydney. I\u2019m fine with fair contributions, but not if it stalls projects; keeping supply moving is the fastest way to make housing affordable.",
+      "score": 2.035
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "Plain and simple: if jacking up the costs on developers just makes projects unprofitable and slows building, I'm opposed \u2014 my kids and I need more homes and cheaper rents now, not policies that sound fair but mean fewer houses. I'm no fan of developers milking people, but squeezing them so projects stall just props up landlords and keeps prices high. So I'd rather see sensible incentives to get things built fast and rules to stop blatant profiteering, not extra levies that kill construction.",
+      "score": 2.136
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "As a parent renting on a tight budget, I\u2019m opposed to loading extra costs onto developers if it slows construction \u2014 we need homes built fast so rents and prices don\u2019t keep going up. I don\u2019t trust developers or their big profits, but clipping them only makes sense if it doesn\u2019t choke off the pace of building and leave families like mine worse off.",
+      "score": 3.182
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "More opposed. Piling extra cost burdens onto developers just eats into profitability and slows construction, which means fewer homes get built and prices or rents go up for buyers and renters. I\u2019m fine with sensible contributions, but not heavy-handed charges or red tape that make projects unviable or stall delivery \u2014 that just backfires on the people it\u2019s meant to help.",
+      "score": 2.582
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "I'm more opposed \u2014 every extra cost shoved onto developers just eats into profits and slows construction. That means fewer projects, slower delivery and higher prices for folks like me who can't afford to wait. Fine to expect decent standards and fair contributions, but don't kill the goose that lays the golden egg \u2014 keep projects viable so houses actually get built.",
+      "score": 1.829
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "I\u2019m more opposed to piling extra costs on developers if it slows construction \u2014 my priority is getting homes built quickly and affordably for families like mine. Developers should contribute fairly, but not so much that projects become unprofitable and stall. A balanced approach with targeted charges and clear timeframes makes more sense.",
+      "score": 2.78
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "I'm more opposed \u2014 shoving more costs onto developers that eats into profits and slows building just means fewer new homes and higher rents for folks like me. I don't care if builders make a quid, but I care more about places getting built fast so I can get a roof I can afford. Make them pay fair charges, fine, but not if it kills projects and leaves us stuck renting forever.",
+      "score": 2.354
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "Makes me more opposed. Piling extra costs and red tape on developers just slows building, kills profitability and pushes prices up for ordinary buyers \u2014 we need homes delivered quickly and sensibly. If developers are gouging, sure, hold them to account, but blanket levies and delays are the wrong way to fix it.",
+      "score": 2.72
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I\u2019m more opposed to piling extra costs onto developers if it slows projects down \u2014 when profits get squeezed builds stall and that just keeps prices and rents up for families like mine. I want homes delivered quickly and reliably, even if it means fair returns for builders rather than big new levies. A bit of sensible regulation is fine, but not anything that kills the pace of construction.",
+      "score": 2.524
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Metrotechs",
+      "content": "I\u2019m more supportive of reasonable developer cost burdens if the money actually pays for social and environmental infrastructure \u2014 even if it trims profits and slows some projects \u2014 because long\u2011term liveability matters. I\u2019m opposed to punitive, opaque charges that make projects unviable and choke off supply. Get the balance right with transparent, targeted levies and incentives for faster, greener delivery.",
+      "score": 3.118
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "More opposed. If you load developers up with extra costs they\u2019ll slow or stop projects \u2014 fewer homes get built, rents and house prices stay high, and people like me just keep struggling. If the government wants faster, cheaper housing they should cut the levies and red tape, not keep squeezing builders for every last dollar.",
+      "score": 1.729
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "I\u2019m more supportive of easing the cost burden if it actually gets homes built sooner \u2014 empty promises and slow brickworks don\u2019t help folks waiting for a place to live. But only so long as it doesn\u2019t become a free pass for oversized developer profits or poorer quality work; I want decent, safe homes, not corners cut. In short: speed and viability matter, but not at the expense of affordability or standards.",
+      "score": 2.935
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "More opposed \u2014 loading developers up with extra costs just crushes profitability and slows the whole building pipeline. That means fewer new places, higher prices for renters and buyers, and projects that stall while everyone squabbles. I'd rather see approvals sped up and sensible incentives than more taxes and levies that stop things happening.",
+      "score": 2.282
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "I'm more supportive of easing developer cost burdens if it actually speeds up construction and helps keep homes affordable \u2014 with a big household and a mortgage, I want houses built sooner for my kids, not drawn-out projects. Just don\u2019t let that become a free pass for poor quality or huge developer windfalls; I want accountability and decent standards kept.",
+      "score": 3.254
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Aspirationals",
+      "content": "I\u2019m more opposed \u2014 piling extra cost burdens on developers that eat into profitability and slow construction will choke supply, push up prices, and reduce returns for investors like me who fund growth. I want faster delivery so families get homes sooner and projects remain attractive to fund; sensible, targeted charges are okay, but anything that kills pace and profit is a no-go.",
+      "score": 2.545
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "I'm more opposed to piling extra costs on developers if it slows building down. As someone with a big family on one income, we need houses delivered sooner so rents and prices don't keep rising \u2014 developers can make a fair profit, but not at the expense of pace. Fast, affordable homes matter more to families like mine than squeezing every last dollar out of projects.",
+      "score": 3.185
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "It makes me more opposed to policies that heap costs onto developers and so erode profitability \u2014 when margins vanish, projects stall and fewer homes get built. I\u2019d prefer sensible incentives and clear timeframes that speed delivery without wrecking viability, because we need more supply rather than driving builders out of the market.",
+      "score": 2.478
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "Plainly, I'm more opposed \u2014 loading developers with extra cost burdens kills margins and makes projects less viable, so they either stall starts or hike prices. That slows delivery and reduces supply in Sydney, which ultimately hurts buyers and renters; I\u2019d back sensible obligations for quality and infrastructure, but not punitive costs that stop projects happening.",
+      "score": 2.205
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Leading Lifestyles",
+      "content": "I\u2019m broadly supportive of developers shouldering reasonable costs to cover social and environmental impacts, but not at the expense of killing project viability and slowing much\u2011needed supply. If levies are calibrated and paired with streamlined approvals or incentives to accelerate construction, that\u2019s fair; punitive, blanket hikes that erode profitability and delay delivery I oppose.",
+      "score": 2.508
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I'm more opposed. If you pile extra costs and red tape on developers, they'll slow down or pull out \u2014 fewer homes get built and that just keeps prices up for the rest of us. I don't mind fair rules, but strangling profitability until projects stall does nobody any good.",
+      "score": 1.776
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "It makes me more opposed \u2014 heaping extra costs on developers just squeezes profits and slows construction, which means fewer homes and higher prices for blokes like me. I\u2019m not against fair levies for infrastructure, but if it kills the pace of delivery or makes projects unviable it\u2019s a bad deal for the community.",
+      "score": 1.622
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "More opposed \u2014 I'm on a fixed, tight budget and I want homes built, not developers driven off projects by extra costs. Squeezing their profits just slows construction and keeps rents and prices up, which hurts people like me. Hold them to account, sure, but don't punish speed of delivery in the name of short\u2011term revenue.",
+      "score": 2.395
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "It makes me more opposed \u2014 if you pile on costs and red tape so developers can\u2019t make a fair return, projects slow or stop and we end up with fewer homes and higher prices for ordinary Aussies. I want sensible standards, but not so many extra charges that builders can\u2019t turn a profit and can\u2019t finish work on time. Plenty of common-sense trimming of costs would speed delivery without sacrificing quality.",
+      "score": 2.074
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Fair Go",
+      "content": "More opposed. I don\u2019t care about punishing developers if it just slows down building \u2014 my kid needs a roof and I\u2019m not waiting for some virtue-signalling tax to take effect. If developers need to make a fair profit to actually build quickly, so be it \u2014 faster, cheaper homes for families like mine matter more than sticking it to them.",
+      "score": 2.134
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Hearth and Home",
+      "content": "More opposed. If piling costs on developers makes projects unprofitable and slows building, that just means fewer homes and higher prices \u2014 and my mortgage and kids don't need that. I'm fine with reasonable contributions for roads and parks, but not at the expense of speed and affordability.",
+      "score": 2.379
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Doing Fine",
+      "content": "I\u2019m more opposed \u2014 if heavier cost burdens on developers make projects less profitable and slow down building, that just means fewer homes and higher rents for families like mine. I get developers should chip in fairly, but not if it kills the pace of delivery we need to ease the rental squeeze. Faster, cheaper supply matters more to people on tight budgets.",
+      "score": 2.761
+    }
+  ],
+  "community_scores": {
+    "Leading Lifestyles": {
+      "mean": 2.927,
+      "std_dev": 0.437,
+      "pct_positive": 42.9,
+      "pct_negative": 14.3,
+      "count": 14
+    },
+    "Metrotechs": {
+      "mean": 2.897,
+      "std_dev": 0.602,
+      "pct_positive": 50.0,
+      "pct_negative": 20.0,
+      "count": 10
+    },
+    "Aspirationals": {
+      "mean": 2.841,
+      "std_dev": 0.713,
+      "pct_positive": 50.0,
+      "pct_negative": 30.0,
+      "count": 10
+    },
+    "Hearth and Home": {
+      "mean": 2.357,
+      "std_dev": 0.586,
+      "pct_positive": 15.4,
+      "pct_negative": 69.2,
+      "count": 26
+    },
+    "Doing Fine": {
+      "mean": 2.394,
+      "std_dev": 0.612,
+      "pct_positive": 14.3,
+      "pct_negative": 64.3,
+      "count": 14
+    },
+    "Fair Go": {
+      "mean": 2.751,
+      "std_dev": 0.737,
+      "pct_positive": 34.6,
+      "pct_negative": 50.0,
+      "count": 26
+    }
+  },
+  "simulation_mode": "full"
+}

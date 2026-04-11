@@ -2,7 +2,7 @@
   <div class="screen">
     <div class="screen-header">
       <h1 class="page-title">Define your stimulus</h1>
-      <p class="page-sub">Describe the product, policy, or concept you want to test with Australian consumers.</p>
+      <p class="page-sub">Describe the decision, policy, or change you want to test with your workforce.</p>
     </div>
 
     <div class="card">
@@ -12,26 +12,23 @@
           <label class="label">Category</label>
           <select v-model="category" class="field-select">
             <option value="">Select a category…</option>
-            <option>Consumer Product</option>
-            <option>Policy / Regulation</option>
-            <option>Employer Brand / Workplace</option>
-            <option>FMCG</option>
-            <option>Financial Services</option>
-            <option>Pricing / Fee Change</option>
+            <option>Work Arrangements</option>
+            <option>Compensation &amp; Benefits</option>
+            <option>Team Structure</option>
+            <option>HR Policy</option>
+            <option>Technology &amp; Tools</option>
+            <option>Strategy &amp; Direction</option>
             <option>Communications / Messaging</option>
             <option>Other</option>
           </select>
         </div>
         <div>
-          <label class="label">Geography</label>
+          <label class="label">Role Focus</label>
           <select v-model="geography" class="field-select">
-            <option value="">Select geography…</option>
-            <option>Australia-wide</option>
-            <option>Sydney metro</option>
-            <option>Melbourne metro</option>
-            <option>Brisbane metro</option>
-            <option>Regional Australia</option>
-            <option>Other</option>
+            <option value="">All roles</option>
+            <option>Individual Contributors only</option>
+            <option>Managers and above</option>
+            <option>Leadership team only</option>
           </select>
         </div>
       </div>
@@ -42,7 +39,7 @@
         ref="conceptRef"
         v-model="concept"
         class="field-textarea concept-textarea"
-        placeholder="Describe the concept in plain language. Include who it affects, what it costs or provides, and any key details a consumer would want to know…"
+        placeholder="Describe the decision or change in plain language. Include who it affects, what it means day-to-day, and any key details an employee would want to know…"
         @input="autoGrow"
       ></textarea>
 

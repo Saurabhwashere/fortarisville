@@ -1,0 +1,11 @@
+{
+  "simulation_id": "9605ad9f-43ee-468a-a7d9-0f24ea561d82",
+  "round_current": 0,
+  "round_total": 2,
+  "agents_complete": 0,
+  "agents_total": 500,
+  "status": "failed",
+  "message": "Both runners failed. Survey: initialization of _pywrap_checkpoint_reader raised unreported exception. Social: No module named 'oasis'",
+  "community_sentiment": null,
+  "active_nodes": []
+}

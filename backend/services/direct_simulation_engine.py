@@ -21,7 +21,7 @@ from backend.services.report_generator import generate_report
 
 logger = logging.getLogger(__name__)
 
-_DATA_PATH = pathlib.Path(__file__).parent.parent / "data" / "helix_personas.json"
+_DATA_PATH = pathlib.Path(__file__).parent.parent / "data" / "employee_personas.json"
 
 
 # ---------------------------------------------------------------------------
@@ -45,7 +45,7 @@ def _sse_done() -> str:
 
 def load_personas(segment_ids: list[str], segment_roles: dict[str, str]) -> dict:
     """
-    Load Helix persona dicts for the given segment IDs from helix_personas.json.
+    Load Helix persona dicts for the given segment IDs from employee_personas.json.
 
     Returns {segment_id: persona_dict} with display_name and role_type injected.
     """
@@ -60,7 +60,7 @@ def load_personas(segment_ids: list[str], segment_roles: dict[str, str]) -> dict
     result: dict[str, dict] = {}
     for sid in segment_ids:
         if sid not in flat:
-            logger.warning("Persona id=%s not found in helix_personas.json — skipping.", sid)
+            logger.warning("Persona id=%s not found in employee_personas.json — skipping.", sid)
             continue
         p = flat[sid].copy()
         display_info = DISPLAY_NAMES.get(sid, {})

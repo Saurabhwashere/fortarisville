@@ -1,14 +1,13 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
-import SocialView from '../views/SocialView.vue'
+import DecisionTestView from '../views/DecisionTestView.vue'
 import ProjectView from '../views/ProjectView.vue'
 import SimulationView from '../views/SimulationView.vue'
 import ReportView from '../views/ReportView.vue'
 import WizardView from '../views/WizardView.vue'
 import CompareView from '../views/CompareView.vue'
-import QuickScanView from '../views/QuickScanView.vue'
+import QuickTestView from '../views/QuickTestView.vue'
 import CascadeView from '../views/CascadeView.vue'
-import ValidationView from '../views/ValidationView.vue'
 
 const routes = [
   {
@@ -17,9 +16,9 @@ const routes = [
     component: HomeView,
   },
   {
-    path: '/quick-scan',
-    name: 'quickscan',
-    component: QuickScanView,
+    path: '/quick-test',
+    name: 'quicktest',
+    component: QuickTestView,
   },
   {
     path: '/cascade',
@@ -27,14 +26,9 @@ const routes = [
     component: CascadeView,
   },
   {
-    path: '/validate',
-    name: 'validate',
-    component: ValidationView,
-  },
-  {
-    path: '/social',
-    name: 'social',
-    component: SocialView,
+    path: '/decision-test',
+    name: 'decision-test',
+    component: DecisionTestView,
   },
   {
     path: '/wizard',

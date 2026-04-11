@@ -1,0 +1,18 @@
+{
+  "simulation_id": "9c21f012-fc40-44e2-93b2-7ef895e6cb7e",
+  "round_current": 2,
+  "round_total": 2,
+  "agents_complete": 50,
+  "agents_total": 50,
+  "status": "complete",
+  "message": "Survey round 2 of 2 complete.",
+  "community_sentiment": {
+    "Leading Lifestyles": "2.5/5 (0% positive)",
+    "Metrotechs": "2.5/5 (20% positive)",
+    "Aspirationals": "2.3/5 (20% positive)",
+    "Hearth and Home": "2.3/5 (8% positive)",
+    "Doing Fine": "2.3/5 (0% positive)",
+    "Fair Go": "2.5/5 (15% positive)"
+  },
+  "active_nodes": []
+}

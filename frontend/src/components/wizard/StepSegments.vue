@@ -2,7 +2,7 @@
   <div class="screen">
     <div class="screen-header">
       <h1 class="page-title">Select segments</h1>
-      <p class="page-sub">Choose which Helix segments to include in your simulation.</p>
+      <p class="page-sub">Choose which employee segments to include in your simulation.</p>
     </div>
 
     <!-- AI Recommendation panel -->

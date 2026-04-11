@@ -1,5 +1,5 @@
 """
-conftest.py — Shared pytest fixtures for Fortarisville backend tests.
+conftest.py — Shared pytest fixtures for Kaya backend tests.
 
 Sets required environment variables before any app lifespan runs so that
 FastAPI's startup validator does not call sys.exit(1) during test collection.

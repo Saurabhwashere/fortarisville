@@ -9,7 +9,12 @@
       "Bash(pip list:*)",
       "Bash(find:*)",
       "Bash(python:*)",
-      "Bash(npx vitest:*)"
+      "Bash(npx vitest:*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3 -c \":*)",
+      "Bash(.venv/bin/python -c \":*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m ':*)"
     ]
   }
 }

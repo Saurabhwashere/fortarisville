@@ -1,5 +1,5 @@
 """
-helpers.py — Shared test helpers for Fortarisville backend tests.
+helpers.py — Shared test helpers for Kaya backend tests.
 
 Provides SSE event parsing used by quickscan and cascade API tests.
 """

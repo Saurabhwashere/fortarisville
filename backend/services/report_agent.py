@@ -16,13 +16,12 @@ from backend.services import llm_client
 
 logger = logging.getLogger(__name__)
 
-HELIX_COMMUNITIES = [
-    "Leading Lifestyles",
-    "Metrotechs",
-    "Aspirationals",
-    "Hearth and Home",
-    "Doing Fine",
-    "Fair Go",
+EMPLOYEE_COMMUNITIES = [
+    "Individual Contributor",
+    "Senior Lead IC",
+    "Manager",
+    "Senior Manager Director",
+    "Executive",
 ]
 
 
@@ -60,7 +59,7 @@ def _extract_community_themes(
 
     # Keep at most 5 excerpts per community (truncated to ~200 chars each)
     trimmed: dict[str, list[str]] = {}
-    for community in HELIX_COMMUNITIES:
+    for community in EMPLOYEE_COMMUNITIES:
         excerpts = community_themes.get(community, [])[:5]
         trimmed[community] = [e[:200] for e in excerpts]
 
@@ -72,7 +71,7 @@ def _find_notable_divergences(community_themes: dict[str, list[str]]) -> str:
     Build a brief narrative of which communities diverged most in their responses.
     Returns a plain-text summary for inclusion in the prompt.
     """
-    populated = [c for c in HELIX_COMMUNITIES if community_themes.get(c)]
+    populated = [c for c in EMPLOYEE_COMMUNITIES if community_themes.get(c)]
     if len(populated) < 2:
         return "Insufficient community data to identify divergences."
 
@@ -104,11 +103,11 @@ def _build_confidence_section(
     if not community_scores:
         return "No quantitative scores available for this simulation (social-only mode)."
 
-    lines = ["**Quantitative Score Summary (SSR-calibrated, 1–5 scale)**\n"]
+    lines = ["**Score Summary (1–5 scale)**\n"]
     lines.append("| Community | Mean Score | Std Dev | % Positive | % Negative | n | Std Error |")
     lines.append("|-----------|-----------|---------|------------|------------|---|-----------|")
 
-    for community in HELIX_COMMUNITIES:
+    for community in EMPLOYEE_COMMUNITIES:
         cs = community_scores.get(community)
         if not cs:
             continue
@@ -144,10 +143,7 @@ def _build_confidence_section(
             lines.extend(stability_lines)
             lines.append("\nHigh stability = strong consensus. Low stability = emerging or contested opinion.")
 
-    lines.append(
-        "\n*SSR methodology validated by PyMC Labs on 9,300 real survey responses "
-        "across 57 product concepts (90% correlation with actual data).*"
-    )
+    pass  # no footnote needed
     return "\n".join(lines)
 
 
@@ -221,10 +217,12 @@ async def generate_report(
     # Build system prompt
     # ------------------------------------------------------------------
     system_prompt = (
-        f"You are a senior research analyst specialising in Australian consumer and public opinion research. "
-        f"You have been given the results of a simulation where {n_agents} synthetic Australians, "
-        f"sampled to match the Roy Morgan Helix population distribution, responded to the following scenario "
-        f"across {n_rounds} rounds of interaction. Write a structured research report."
+        f"You are a senior organisational psychologist and change management specialist. "
+        f"You are helping a leadership team anticipate how their employees will react to "
+        f"a major decision or policy change. You have been given the results of a simulation where "
+        f"{n_agents} synthetic employees — sampled across role levels and psychological profiles — "
+        f"responded to the following scenario across {n_rounds} rounds of interaction. "
+        f"Write a structured decision readout."
     )
 
     # ------------------------------------------------------------------
@@ -234,7 +232,7 @@ async def generate_report(
 
     # Community breakdown stats
     breakdown_lines = []
-    for community in HELIX_COMMUNITIES:
+    for community in EMPLOYEE_COMMUNITIES:
         data = community_breakdown.get(community, {})
         pct = data.get("population_pct", data.get("pct", 0))
         count = data.get("count", 0)
@@ -243,7 +241,7 @@ async def generate_report(
 
     # Community response themes
     themes_lines = []
-    for community in HELIX_COMMUNITIES:
+    for community in EMPLOYEE_COMMUNITIES:
         excerpts = community_themes.get(community, [])
         if excerpts:
             themes_lines.append(f"\n  {community}:")
@@ -282,19 +280,19 @@ QUANTITATIVE CONFIDENCE DATA (pre-calculated — include verbatim in the Confide
 
 ---
 
-Please write the full structured research report. Include ALL of the following sections in order, using the exact headings shown:
+Please write the full structured decision readout. Include ALL of the following sections in order, using the exact headings shown:
 
-## Executive Summary
-## Scenario Context
-## Population Response by Helix Community
-(Include one subsection per community: Leading Lifestyles, Metrotechs, Aspirationals, Hearth and Home, Doing Fine, Fair Go)
-## Key Themes
-## Points of Divergence
-## Confidence Assessment
+## Decision Readout
+## What We Tested
+## How Each Group Responds
+(Include one subsection per role group: Individual Contributor, Senior Lead IC, Manager, Senior Manager Director, Executive)
+## What They Care About
+## Where You'll Face Pushback
+## How Confident Should You Be
 (Include the quantitative score table and stability data provided above. Add brief interpretation — do not replace the data with qualitative prose.)
-## Recommended Actions
+## What to Do Before You Announce
 
-Write in formal research register. Be specific about community differences. Cite population percentages and SSR scores where relevant. The report should be comprehensive and suitable for a senior stakeholder audience."""
+Write in clear, direct language suitable for a leadership audience. Be specific about differences between role groups. Cite population percentages where relevant. The report should be actionable and suitable for a senior leadership team making a major decision."""
 
     # ------------------------------------------------------------------
     # Stream LLM response

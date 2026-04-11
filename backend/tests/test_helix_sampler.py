@@ -1,7 +1,7 @@
 """
 Tests for backend/services/helix_sampler.py.
 
-Uses the real helix_personas.json — no mocking needed.
+Uses the real employee_personas.json — no mocking needed.
 """
 
 import json
@@ -19,7 +19,7 @@ from backend.services.helix_sampler import (
 # Helpers / fixtures
 # ---------------------------------------------------------------------------
 
-_DATA_PATH = Path(__file__).parent.parent / "data" / "helix_personas.json"
+_DATA_PATH = Path(__file__).parent.parent / "data" / "employee_personas.json"
 
 # Computed once from the raw JSON so tests stay in sync with the source file.
 def _load_community_expected_pcts() -> dict[str, float]:

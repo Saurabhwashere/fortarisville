@@ -2,15 +2,14 @@
   <div id="app-shell">
     <nav class="app-nav">
       <div class="nav-brand">
-        <router-link to="/" class="brand-link">Fortaris</router-link>
-        <span class="brand-tag">Population Simulation</span>
+        <router-link to="/" class="brand-link">Kaya</router-link>
+        <span class="brand-tag">Employee Intelligence</span>
       </div>
       <div class="nav-links">
-        <router-link to="/quick-scan" class="nav-link">Quick Scan</router-link>
+        <router-link to="/quick-test" class="nav-link">Quick Test</router-link>
         <router-link to="/wizard" class="nav-link">Survey</router-link>
         <router-link to="/compare" class="nav-link">Compare</router-link>
         <router-link to="/cascade" class="nav-link">Cascade</router-link>
-        <router-link to="/validate" class="nav-link">Validate</router-link>
       </div>
     </nav>
 

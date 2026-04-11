@@ -16,7 +16,7 @@ from backend.services import llm_client
 
 logger = logging.getLogger(__name__)
 
-_DATA_PATH = pathlib.Path(__file__).parent.parent / "data" / "helix_personas.json"
+_DATA_PATH = pathlib.Path(__file__).parent.parent / "data" / "employee_personas.json"
 
 # Display name overrides for the 26 key Helix segments used in the wizard
 DISPLAY_NAMES: dict[str, dict] = {
