@@ -8,6 +8,24 @@
       </p>
     </div>
 
+    <!-- Demo scenarios -->
+    <div class="demo-section">
+      <div class="demo-label">Try a demo hypothesis</div>
+      <div class="demo-cards">
+        <button
+          v-for="demo in DEMOS"
+          :key="demo.name"
+          class="demo-card"
+          type="button"
+          @click="loadDemo(demo)"
+        >
+          <span class="demo-card-icon">{{ demo.icon }}</span>
+          <span class="demo-card-name">{{ demo.name }}</span>
+          <span class="demo-card-hint">{{ demo.hint }}</span>
+        </button>
+      </div>
+    </div>
+
     <div class="form-card">
       <h2 class="form-heading">New Decision Test</h2>
 
@@ -110,12 +128,48 @@ import { createProject } from '../services/api.js'
 
 const router = useRouter()
 
+const DEMOS = [
+  {
+    icon: '📅',
+    name: '4-Day Work Week',
+    hint: 'Compressed schedule, same pay',
+    projectName: '4-Day Work Week Proposal',
+    seedText: `We are considering moving to a 4-day work week (Monday–Thursday, 32 hours) with no reduction in pay. Fridays would become optional — employees can work if they need to, but are not expected to. The goal is to improve wellbeing, reduce burnout, and attract talent in a competitive market.\n\nAll client-facing commitments will be honoured through better scheduling and reduced internal meetings. Managers will be empowered to decide how their teams implement the change. The pilot would run for 3 months before a formal review.\n\nHow will employees across different levels and roles respond to this change? Where will we face resistance, and what concerns should we address before the announcement?`,
+  },
+  {
+    icon: '🏠',
+    name: 'Return to Office',
+    hint: '3 days in-office mandate',
+    projectName: 'Return-to-Office Policy',
+    seedText: `We are planning to introduce a mandatory 3-day in-office policy starting next quarter. Employees will be expected to be in the office Tuesday, Wednesday, and Thursday each week. Mondays and Fridays remain flexible.\n\nThe rationale is to strengthen collaboration, onboard new hires faster, and rebuild company culture that has weakened since remote work became the default. Desks will be allocated on a hotdesk basis and we are upgrading office facilities.\n\nHow will different employee groups react to this mandate? Which segments are most at risk of attrition, and what messaging will be most effective for each group?`,
+  },
+  {
+    icon: '💸',
+    name: 'Pay Freeze',
+    hint: 'No salary increases this cycle',
+    projectName: 'Salary Freeze Communication',
+    seedText: `Due to macroeconomic headwinds and a need to preserve runway, we are planning to freeze base salaries for the next 12 months. No merit increases, cost-of-living adjustments, or promotions with pay changes will occur during this period.\n\nBonuses remain intact for high performers, and equity grants are still available for senior staff. The executive team will also freeze their own compensation. Leadership wants to be transparent about the decision and communicate it proactively rather than waiting for the annual review cycle.\n\nHow will employees across different levels respond to this news? What are the highest-risk groups for disengagement or attrition, and what supporting actions would reduce negative impact?`,
+  },
+  {
+    icon: '🤖',
+    name: 'AI Tool Rollout',
+    hint: 'Company-wide AI assistant mandate',
+    projectName: 'AI Tools Adoption',
+    seedText: `We are rolling out an AI-assisted workflow platform across the entire company. All employees will be expected to use it for drafting, summarising, and routine task automation. Training will be provided, and productivity benchmarks will be set in partnership with each team.\n\nThe intent is to increase output capacity without increasing headcount. Some repetitive roles may be restructured as a result. Leadership believes this will free employees to focus on higher-value work, but we recognise there may be anxiety about job security.\n\nHow will different employee segments respond to the rollout and the implicit message about headcount? What communication strategy will reduce fear and drive genuine adoption?`,
+  },
+]
+
 const formData = reactive({
   name: '',
   seedText: '',
   populationSize: 500,
   rounds: 10,
 })
+
+function loadDemo(demo) {
+  formData.name = demo.projectName
+  formData.seedText = demo.seedText
+}
 
 const loading = ref(false)
 const validationError = ref('')
@@ -197,6 +251,75 @@ async function handleSubmit() {
 .social-subtitle {
   color: var(--text3);
   font-size: 0.9375rem;
+}
+
+/* Demo scenarios */
+.demo-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.demo-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text3);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.demo-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.demo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.875rem 1rem;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.1s;
+  font-family: inherit;
+}
+
+.demo-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(232, 93, 38, 0.1);
+  transform: translateY(-1px);
+}
+
+.demo-card-icon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.demo-card-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.demo-card-hint {
+  font-size: 0.78rem;
+  color: var(--text3);
+}
+
+@media (max-width: 700px) {
+  .demo-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 420px) {
+  .demo-cards {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Card */

@@ -1,0 +1,145 @@
+{
+  "id": "bd0f7679-8c9d-40c0-8f5e-e4960985d458",
+  "name": "employee burnout",
+  "status": "graph_ready",
+  "created_at": "2026-04-11T07:04:30.791678+00:00",
+  "graph_id": "bd0f7679-8c9d-40c0-8f5e-e4960985d458",
+  "graph": {
+    "project_id": "bd0f7679-8c9d-40c0-8f5e-e4960985d458",
+    "entities": [
+      {
+        "name": "Mid-level teams",
+        "type": "Group",
+        "description": "Employees in middle-management or individual contributor roles who are showing increased burnout and disengagement."
+      },
+      {
+        "name": "Employee burnout",
+        "type": "Problem",
+        "description": "High levels of exhaustion, reduced efficacy, and stress among employees."
+      },
+      {
+        "name": "Employee disengagement",
+        "type": "Problem",
+        "description": "Declining motivation, commitment, and discretionary effort from employees."
+      },
+      {
+        "name": "Exit interviews",
+        "type": "Feedback mechanism",
+        "description": "Structured conversations with departing employees that capture reasons for leaving."
+      },
+      {
+        "name": "Lack of flexibility",
+        "type": "Work condition",
+        "description": "Insufficient options for flexible hours, remote work, or adaptable schedules reported by employees."
+      },
+      {
+        "name": "Poor work-life balance",
+        "type": "Work condition",
+        "description": "Employees experiencing imbalance between job demands and personal life responsibilities."
+      },
+      {
+        "name": "Formal flexible work policy",
+        "type": "Policy",
+        "description": "A clear, documented organizational policy enabling flexible work arrangements (currently absent)."
+      },
+      {
+        "name": "High-performing employees",
+        "type": "Resource",
+        "description": "Talented or valuable staff members who are leaving the organization."
+      },
+      {
+        "name": "Turnover",
+        "type": "Outcome",
+        "description": "The rate at which employees are leaving the organization, increasing as a result of current issues."
+      },
+      {
+        "name": "Morale",
+        "type": "Organizational metric",
+        "description": "Overall employee sentiment and collective motivation, currently declining and visibly affected."
+      },
+      {
+        "name": "Management / Organization",
+        "type": "Actor",
+        "description": "Leadership and HR responsible for policy, culture, and retention decisions."
+      }
+    ],
+    "relationships": [
+      {
+        "from": "Lack of flexibility",
+        "to": "Employee burnout",
+        "relationship": "contributes_to"
+      },
+      {
+        "from": "Poor work-life balance",
+        "to": "Employee burnout",
+        "relationship": "contributes_to"
+      },
+      {
+        "from": "Employee burnout",
+        "to": "Employee disengagement",
+        "relationship": "leads_to"
+      },
+      {
+        "from": "Employee disengagement",
+        "to": "Morale",
+        "relationship": "reduces"
+      },
+      {
+        "from": "Exit interviews",
+        "to": "Lack of flexibility",
+        "relationship": "identify_as_top_reason"
+      },
+      {
+        "from": "Exit interviews",
+        "to": "Poor work-life balance",
+        "relationship": "identify_as_top_reason"
+      },
+      {
+        "from": "Formal flexible work policy",
+        "to": "Lack of flexibility",
+        "relationship": "absence_exacerbates"
+      },
+      {
+        "from": "Management / Organization",
+        "to": "Formal flexible work policy",
+        "relationship": "has_not_implemented"
+      },
+      {
+        "from": "Employee burnout",
+        "to": "Turnover",
+        "relationship": "increases"
+      },
+      {
+        "from": "Turnover",
+        "to": "High-performing employees",
+        "relationship": "includes"
+      },
+      {
+        "from": "Turnover",
+        "to": "Morale",
+        "relationship": "lowers"
+      },
+      {
+        "from": "Mid-level teams",
+        "to": "Employee burnout",
+        "relationship": "are_experiencing"
+      },
+      {
+        "from": "Mid-level teams",
+        "to": "Employee disengagement",
+        "relationship": "are_experiencing"
+      }
+    ],
+    "scenario_summary": "Mid-level teams are experiencing a sharp rise in burnout and disengagement. Exit interviews consistently cite lack of flexibility and poor work-life balance as leading causes, and the organization has no formal flexible work policy to address them, resulting in increased turnover, loss of high-performing employees, and declining morale.",
+    "simulation_axes": [
+      "Degree of formal flexibility (strict in-office policy to fully flexible remote/hybrid)",
+      "Workload expectations (high intensity/always-on to capped, sustainable workloads)",
+      "Centralized policy vs. team-level autonomy in implementing flexible arrangements",
+      "Short-term productivity emphasis vs. long-term retention and well-being",
+      "Investment/cost of flexibility measures vs. expected reduction in turnover"
+    ],
+    "zep_graph_id": "bd0f7679-8c9d-40c0-8f5e-e4960985d458"
+  },
+  "population_size": 50,
+  "rounds": 2
+}

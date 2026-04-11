@@ -1,0 +1,853 @@
+{
+  "simulation_id": "a0d8c8df-b764-4001-a507-cfafc8d8e112",
+  "rounds": [
+    {
+      "round": 1,
+      "question": "The following scenario has been presented to you:\n\nMid-level teams are experiencing a sharp rise in burnout and disengagement. Exit interviews consistently cite lack of flexibility and poor work-life balance as leading causes, and the organization has no formal flexible work policy to address them, resulting in increased turnover, loss of high-performing employees, and declining morale.\n\nRespond as yourself \u2014 in your own voice, not as an analyst. Say clearly whether you personally support or oppose this, and why it matters to you. Be direct and specific. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Individual Contributor": {
+          "mean": 3.377,
+          "std_dev": 0.309,
+          "pct_positive": 87.5,
+          "pct_negative": 0.0,
+          "count": 16
+        },
+        "Senior Lead IC": {
+          "mean": 3.277,
+          "std_dev": 0.347,
+          "pct_positive": 72.2,
+          "pct_negative": 0.0,
+          "count": 18
+        },
+        "Manager": {
+          "mean": 3.444,
+          "std_dev": 0.442,
+          "pct_positive": 71.4,
+          "pct_negative": 0.0,
+          "count": 7
+        },
+        "Senior Manager Director": {
+          "mean": 3.43,
+          "std_dev": 0.245,
+          "pct_positive": 100.0,
+          "pct_negative": 0.0,
+          "count": 6
+        },
+        "Executive": {
+          "mean": 3.793,
+          "std_dev": 0.224,
+          "pct_positive": 100.0,
+          "pct_negative": 0.0,
+          "count": 3
+        }
+      },
+      "world_state": "Survey round 1 of 2 complete."
+    },
+    {
+      "round": 2,
+      "question": "Still thinking about that scenario \u2014 focus on this specific aspect:\n\nDegree of formal flexibility (strict in-office policy to fully flexible remote/hybrid)\n\nDoes this make you more supportive or more opposed? Speak plainly, in your own voice. 2-4 sentences.",
+      "agent_count": 50,
+      "community_scores": {
+        "Individual Contributor": {
+          "mean": 3.237,
+          "std_dev": 0.301,
+          "pct_positive": 81.2,
+          "pct_negative": 0.0,
+          "count": 16
+        },
+        "Senior Lead IC": {
+          "mean": 3.081,
+          "std_dev": 0.364,
+          "pct_positive": 66.7,
+          "pct_negative": 11.1,
+          "count": 18
+        },
+        "Manager": {
+          "mean": 3.246,
+          "std_dev": 0.365,
+          "pct_positive": 71.4,
+          "pct_negative": 0.0,
+          "count": 7
+        },
+        "Senior Manager Director": {
+          "mean": 3.028,
+          "std_dev": 0.207,
+          "pct_positive": 33.3,
+          "pct_negative": 0.0,
+          "count": 6
+        },
+        "Executive": {
+          "mean": 3.285,
+          "std_dev": 0.394,
+          "pct_positive": 66.7,
+          "pct_negative": 0.0,
+          "count": 3
+        }
+      },
+      "world_state": "Survey round 2 of 2 complete."
+    }
+  ],
+  "community_breakdown": {
+    "Individual Contributor": {
+      "count": 16,
+      "pct": 32.0
+    },
+    "Senior Lead IC": {
+      "count": 18,
+      "pct": 36.0
+    },
+    "Manager": {
+      "count": 7,
+      "pct": 14.0
+    },
+    "Senior Manager Director": {
+      "count": 6,
+      "pct": 12.0
+    },
+    "Executive": {
+      "count": 3,
+      "pct": 6.0
+    }
+  },
+  "raw_responses": [
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I strongly support creating a formal flexible work policy to tackle the burnout and turnover. This matters to me because retaining mid-level talent and protecting work\u2013life balance directly affect our team's creativity, product quality, and ability to deliver\u2014losing people is a product risk. I'm optimistic we can design a policy with clear guardrails (core hours, async norms, and measurable outcomes) so flexibility becomes a sustainable advantage, not chaos.",
+      "score": 3.61
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support adopting a formal flexible work policy \u2014 it\u2019s the practical lever we need to stop losing high performers and to begin repairing morale. It matters because unchecked burnout destroys long-term velocity and code quality, but the policy must include clear guardrails (core hours, async expectations, and measurable outcomes) or it\u2019ll create coordination chaos and manager pushback.",
+      "score": 3.478
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Manager",
+      "content": "I support creating a formal flexible work policy. It directly addresses the burnout and turnover that's costing us high performers and damaging morale, and as someone who\u2019s been developed and promoted here, I want to preserve that investment and trust. I\u2019ll help translate leadership\u2019s intent into clear day-to-day practices so teams can actually benefit without sacrificing customer outcomes.",
+      "score": 4.056
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Manager Director",
+      "content": "I support implementing a formal flexible work policy. We\u2019re bleeding mid-level engineers and that directly harms team capacity, product velocity, and morale \u2014 fixing flexibility is the fastest lever to retain high performers. That said, the policy must include concrete guardrails (core overlap hours, coverage/on-call rules, expectations for collaboration and measurable outcomes) so we don\u2019t create coordination problems or shift burnout onto other teams.",
+      "score": 3.217
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Executive",
+      "content": "I strongly support implementing a formal flexible work policy. Mid-level burnout and the resulting loss of high performers is actively degrading our ability to execute \u2014 we need flexibility to retain talent, restore morale, and protect institutional knowledge. Given how stretched leadership is after the relaunch and restructure, we should do this as a pragmatic, phased rollout with clear guardrails so it\u2019s effective without collapsing already overloaded teams.",
+      "score": 3.477
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Manager Director",
+      "content": "I support adopting a formal flexible work policy. The current turnover and loss of high performers is bleeding real dollars and institutional knowledge \u2014 a thoughtfully designed policy will reduce replacement costs, improve productivity and morale, and stabilize delivery. I expect clear guardrails, equity across teams, and measurable outcomes so we can manage risk and track impact.",
+      "score": 3.682
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support implementing a formal, well-defined flexible work policy \u2014 the exit interviews and rising burnout are real, measurable drivers of turnover and lost productivity, and continuing to ignore them will keep costing us talent and product momentum. That said, it must be piloted with clear guardrails, success metrics (retention, engagement, delivery quality), and accountable owners so it doesn't become a vague perk that fails in execution. This matters to me because we've already lost strong contributors and are seeing downstream impacts on morale and product outcomes.",
+      "score": 3.857
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I strongly support implementing a formal flexible work policy. It matters to me because we\u2019ve invested years in developing people and product knowledge, and losing high performers to avoidable work-life conflicts erodes quality, morale, and institutional memory. A clear, equitable policy will reduce burnout, improve retention, and give managers consistent tools to balance flexibility with accountability.",
+      "score": 3.231
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Manager Director",
+      "content": "I strongly support implementing a formal flexible work policy. The organization is losing high performers and morale because of predictable, fixable problems \u2014 lack of autonomy and clarity \u2014 and this policy is the lever that will stop the turnover and restore engagement. To actually work, it must include clear expectations, manager training, and measurable outcomes so flexibility increases productivity and equity rather than creating chaos.",
+      "score": 3.09
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Manager",
+      "content": "I support creating a formal flexible work policy \u2014 we\u2019re literally losing good people and killing team focus by pretending this isn\u2019t a real problem. It matters to me because retention, morale, and sustainable delivery are my responsibility, and a clear policy is the only way to remove ad-hoc inequity and ambiguity. That said, it needs to be pragmatic: simple guardrails, trust for managers to implement it, and no extra bureaucracy that makes flexibility harder in practice.",
+      "score": 2.817
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support creating a formal flexible work policy \u2014 we desperately need something that actually addresses burnout, retention, and work-life balance. It matters to me because I've been understaffed for 18 months, absorbed two roles, and can't afford more unpaid admin work; if the policy doesn't include clear coverage plans and resources it'll just dump extra tasks on already stretched teams. If leadership wants this to work, they must say who will implement it, how shifts/coverage and performance are managed, and provide the staffing or tools to make it real.",
+      "score": 3.623
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Manager",
+      "content": "I support creating a formal flexible work policy \u2014 the current burnout and turnover are eroding our ability to ship and keep senior talent. It matters to me because I need something practical I can explain and enforce with my eight reports: clear guardrails, measurable outcomes, and a phased rollout that aligns with our roadmap so flexibility doesn\u2019t become an excuse for missed commitments. I\u2019ll push for a policy that preserves team collaboration while reducing burnout, not vague feel-good language that doesn\u2019t change day-to-day reality.",
+      "score": 3.667
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support creating a formal flexible work policy \u2014 it directly addresses the burnout and turnover we\u2019re seeing and will help retain high performers. It matters to me because I\u2019ve watched well-intentioned fixes fizzle: this needs clear guardrails, role-based rules, measurable outcomes, and manager training so it isn\u2019t applied unevenly or quietly abandoned.",
+      "score": 3.463
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support introducing a formal flexible work policy \u2014 we\u2019re bleeding mid-level engineers and morale because there\u2019s no clear, consistent approach to work-life balance. It matters to me because burnout destroys productivity and institutional knowledge, and any policy must include concrete guardrails (core hours, async expectations, manager accountability) so flexibility doesn\u2019t devolve into chaos or unfairness. I\u2019ll back this only if the rollout includes manager training, measurable outcomes, and a phased pilot so we can catch second-order problems early.",
+      "score": 2.841
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support implementing a formal flexible work policy \u2014 the current attrition and burnout are real, measurable drains on productivity and talent. This matters to me because losing experienced engineers wrecks velocity, code quality, and increases hiring costs, and a well-designed policy with clear guardrails and manager training will actually keep people productive instead of becoming another vague HR checkbox.",
+      "score": 3.937
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Manager Director",
+      "content": "I support creating a formal flexible work policy \u2014 the exit interviews and rising burnout are concrete evidence that our current approach is actively costing us mid-level talent and harming delivery. This matters to me because burned-out managers are force-multipliers in the wrong direction: they erode product velocity, institutional knowledge, and morale, which is far more expensive than thoughtfully designed flexibility. Do it, but do it with clear expectations, manager training, and a short pilot with retention and productivity metrics so we can iterate and reverse course if it backfires.",
+      "score": 3.382
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support creating a formal flexible work policy \u2014 it directly addresses the burnout and retention issues we're seeing. It matters to me because predictable flexibility preserves my focus and family time and stops churn that keeps forcing us to re-onboard lost talent. This only works if it includes clear guardrails (core overlap hours, expected response times, and outcome-based performance metrics) so it doesn't create more overhead or ambiguity.",
+      "score": 3.7
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I strongly support creating a formal flexible work policy \u2014 burnout and turnover are eroding team morale and product quality, and real flexibility will immediately help retain high performers and reduce stress. As a product designer who does my best work with focused, flexible hours, this matters because it preserves deep work and life balance; we should roll it out with clear guardrails and measurable outcomes so flexibility actually improves results, not just perks.",
+      "score": 3.721
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support implementing a formal flexible work policy. Exit interviews and the recent spike in turnover of high performers make it clear this is necessary to stem burnout, retain talent, and avoid productivity loss \u2014 it matters to me because losing experienced colleagues undermines our ability to deliver and piles work on those who remain. That policy must be piloted with clear guardrails, success metrics, and accountable owners so we can measure results and iterate.",
+      "score": 3.295
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I strongly support creating a formal flexible work policy to tackle the burnout and turnover \u2014 this is exactly the kind of problem flexibility can help solve. It matters to me because as a product designer my best work relies on sustainable schedules, deep focus, and feeling supported; losing mid-level talent and morale directly hurts product quality and team momentum. With clear guardrails and manager training, a thoughtful policy will boost retention and creativity rather than harm accountability.",
+      "score": 3.686
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Manager",
+      "content": "I oppose the current absence of a formal flexible work policy \u2014 it\u2019s directly causing burnout, churn, and the loss of high performers on whom our results depend. This matters to me because the organization invested in me and I\u2019ve invested in this team; watching engagement and capacity erode undermines both trust and our ability to deliver. We need a clear, practical flexible-work policy now to retain talent and sustain performance.",
+      "score": 2.797
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support creating a formal flexible work policy \u2014 burnout and turnover are tangible problems that are hurting teams and the people I depend on. But this only matters if there's clear responsibility and resourcing for implementing and managing it; otherwise it will just become more unpaid work dumped on already understaffed teams. If you won't fund the roles or adjust workloads, don't expect morale to improve.",
+      "score": 3.3
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Manager Director",
+      "content": "I support implementing a clear, well-designed flexible work policy\u2014it's the most direct lever we have to reduce burnout, stop losing high performers, and restore morale. It matters to me because modern organizational design isn't just buzzword compliance; with the right guardrails (role expectations, manager training, and measurable outcomes) flexibility produces better retention and performance. I\u2019ll push to make sure any policy is equitable, operationally clear, and paired with manager coaching so it actually works in practice.",
+      "score": 3.414
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Manager",
+      "content": "I strongly support implementing a formal flexible work policy \u2014 the current lack of flexibility is clearly driving burnout, losing high performers, and undermining our ability to deliver. It matters to me because the company invested in me and I owe it to my team to protect their wellbeing and retention. I\u2019ll help translate whatever policy leadership decides into clear, practical practices so we actually see the benefits.",
+      "score": 3.5
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support a formal flexible work policy \u2014 the current lack of it is driving burnout and people out the door. It matters to me because I'm already carrying extra roles and need real boundaries to keep doing this job without collapsing. But don\u2019t roll out another vague \u201cinitiative\u201d without clear resourcing, ownership, and coverage plans \u2014 otherwise it will just dump more work on the same already-burned-out teams.",
+      "score": 3.22
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support creating a formal flexible work policy to address the burnout and turnover. This matters to me because losing mid-level talent disrupts operational continuity and makes it harder for me to keep teams stable and deliver results. I'm ready to help translate flexibility into practical rules (core hours, coverage expectations, measurable outcomes) so it actually reduces strain without sacrificing delivery.",
+      "score": 3.59
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I strongly support creating a formal flexible work policy \u2014 including hybrid/remote options, core-hours/asynchronous norms, and manager training with equitable eligibility \u2014 to address the burnout and turnover you're describing. It matters to me because I've invested years here: losing mid-level talent erodes product quality, institutional knowledge, and morale, and a clear policy is a practical, retain-focused way to keep high performers and sustain our work.",
+      "score": 3.415
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Manager",
+      "content": "I strongly support implementing a formal flexible work policy. It addresses the core reasons people are leaving, will reduce burnout and turnover, and gives me a clear, credible framework I can honestly communicate and operationalize for my team so we can adapt without ambiguity.",
+      "score": 3.798
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support a formal flexible work policy \u2014 burnout and poor work-life balance are driving turnover and dumping more work on the small team keeping two fragile legacy systems running. It matters to me that this policy minimize added cognitive load with concrete guardrails for coverage, predictable on-call rotations, and tooling for async collaboration, because we don't have capacity for vague processes that create more meetings and context switches.",
+      "score": 2.864
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support implementing a clear flexible work policy. It matters because lack of flexibility is burning people out and driving good colleagues \u2014 including me \u2014 toward leaving, and predictable flexibility would actually help retention and my already-stretched work-life balance. But don\u2019t make it another initiative that dumps more work on the people left here: it needs concrete staffing/backfill plans and clear manager guidance to be usable.",
+      "score": 3.524
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support implementing a formal flexible work policy. It would directly reduce burnout and turnover by giving predictable options for hours/location and helping me manage real-life commitments so I\u2019m less likely to miss work or quit. That said, it has to include clear guardrails (core hours or overlap expectations, deliverable-based performance metrics, and manager accountability) so it fixes the problem without creating chaos or extra coordination overhead.",
+      "score": 3.501
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support a formal flexible work policy. Turnover and burnout are hollowing out teams and making it impossible to keep our legacy systems stable \u2014 having predictable flexibility would help retain people and let me focus on critical ops instead of firefighting. Do it with minimal friction and clear boundaries though; I won't absorb extra bureaucracy or ambiguous expectations that increase my cognitive load.",
+      "score": 3.099
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Executive",
+      "content": "I support implementing a formal flexible work policy. Losing mid-level high performers is directly hurting revenue, ramp time, and our ability to hit growth targets, and addressing work-life balance is the fastest way to stop that bleed. I want a policy with clear guardrails and measurable performance KPIs so we protect customer outcomes while retaining talent.",
+      "score": 3.979
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support a formal flexible work policy \u2014 the current lack of one is burning people out and driving good folks away. It matters to me because I\u2019m already covering extra roles and need real, enforceable flexibility (not another paper policy) that actually reduces my workload instead of dumping more implementation work on the front line. If leadership won\u2019t back it with staffing and clear guidelines, it\u2019ll just make things worse.",
+      "score": 2.702
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support implementing a formal flexible work policy. As an eight\u2011year employee, I\u2019ve seen talented people burn out and leave, which erodes institutional knowledge and lowers the quality of our documentation and product support. A clear, well\u2011communicated policy will help retain high performers, improve morale and productivity, and show the company is serious about the investments it\u2019s already made in people.",
+      "score": 3.876
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support instituting a formal flexible work policy \u2014 exit interviews show it's a clear driver of turnover and it's a practical lever to reduce burnout and retain engineers. It matters to me because predictable flexibility would let me balance life without sacrificing output, but only if the policy includes clear expectations (core hours, deliverables, and manager training) so it doesn't become vague overhead or unevenly enforced.",
+      "score": 2.735
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support implementing a formal flexible work policy \u2014 we\u2019re losing people and productivity, and a clear policy is the fastest lever to stop the bleeding. It matters to me because I\u2019ve seen ad-hoc \u201cflexibility\u201d turn into burnout in disguise unless we pair the policy with concrete guardrails (core hours, async-first norms, measurable deliverables, and manager training). If we don\u2019t roll it out with those expectations and accountability, we\u2019ll just bake in uneven treatment and hidden overtime.",
+      "score": 3.136
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I strongly support creating a formal, employee-informed flexible work policy to address the burnout, disengagement, and turnover you're seeing. This matters to me because organizations that design work around real people's lives\u2014using their input and evidence\u2014retain high performers, improve morale, and reduce costly churn. If it's implemented superficially without real flexibility or staff involvement, it'll be theater and deepen employee cynicism.",
+      "score": 2.795
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support a formal flexible work policy \u2014 it's long overdue and would actually help retain people and preserve what little work-life balance we have left. But please don't make it another checkbox that creates more coordination work for already understaffed teams; if you're going to do this, say who will implement it and how workloads will be reallocated so it doesn't just land on us.",
+      "score": 3.336
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Manager",
+      "content": "I strongly support creating a clear, formal flexible work policy \u2014 the current lack of structure is directly driving burnout, turnover, and loss of high performers. This matters to me because good working environments produce better work, and I will help translate policy into practical team-level practices while pushing necessary adjustments up the chain.",
+      "score": 3.474
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support creating a formal flexible work policy \u2014 but only if it's concrete, enforceable, and paired with metrics and accountability, otherwise it will just be another well-intentioned program that fades away. This matters to me because I've seen talented people leave and our output suffer when flexibility is only talked about, and I don't want morale, retention, and product quality to keep eroding.",
+      "score": 3.219
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Executive",
+      "content": "I strongly support implementing a clear, practical flexible work policy \u2014 the current vacuum is directly causing burnout, losing high performers, and eroding morale. It matters to me because my mandate is to modernize the employee experience, and I will champion a policy with simple guardrails, manager training, and measurable outcomes so flexibility actually improves retention and performance, not just appeases headlines.",
+      "score": 3.922
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Manager Director",
+      "content": "I support implementing a formal flexible work policy. It directly addresses burnout and turnover and will improve retention and recruiting \u2014 but only if it includes clear expectations, performance-based outcomes, and equity guardrails so it doesn't degrade collaboration or career progression. We should pilot it with measurable success metrics, align rollout to quarterly commitments, and hold teams accountable for delivery and inclusion.",
+      "score": 3.793
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support implementing a formal flexible work policy \u2014 we\u2019re hemorrhaging mid-level folks and I don\u2019t have the capacity to keep absorbing the fallout from avoidable turnover. It matters because keeping competent people and predictable expectations directly reduces the constant firefighting I\u2019m carrying; but the policy must be simple and low-overhead, or it will just create more administrative work and shift burnout onto the engineers who are already holding the systems together.",
+      "score": 3.274
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support introducing a formal flexible work policy. Lack of flexibility is clearly driving mid-level burnout and turnover, which destroys product knowledge, velocity, and team morale \u2014 fixing it buys back retention and predictable delivery. That said, it has to be implemented with clear expectations (core hours/async norms), manager training, and outcome-based performance metrics \u2014 half-baked flexibility just shifts chaos and resentment.",
+      "score": 2.988
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Individual Contributor",
+      "content": "I support creating a formal flexible work policy\u2014our exits show it's a real driver of turnover and fixing it would actually improve day-to-day productivity and morale. It matters to me because predictable flexibility (fewer commutes, ability to handle appointments, and dedicated focus blocks) would reduce burnout and keep high performers here. That said, I want clear guardrails (core hours, communication expectations, and fairness rules) so it doesn't just become vague overhead or unequal treatment.",
+      "score": 3.102
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support implementing a formal flexible work policy. This matters because losing mid-level engineers to preventable burnout destroys team knowledge and velocity \u2014 it\u2019s far cheaper and less risky to give reasonable flexibility than to keep replacing people. Make it concrete though: define core overlap hours, async-first expectations, measurable deliverables, and manager accountability, or it\u2019ll be theatrical and ineffective.",
+      "score": 3.185
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I strongly support implementing a formal, well-scoped flexible work policy \u2014 the current lack of flexibility is bleeding talent and degrading team outcomes. It matters to me because burnout and churn force the remaining engineers to carry unreasonable loads, increase technical debt, and destroy long-term velocity.",
+      "score": 2.869
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I strongly support creating a clear, formal flexible work policy. After eight years here I've seen how losing experienced people and steady morale hits output and knowledge continuity \u2014 a fair, well-communicated policy would reduce burnout, improve retention, and give teams predictable guardrails for planning. It matters to me because I've invested in this company and want sustainable productivity and fairness, not more avoidable departures.",
+      "score": 3.556
+    },
+    {
+      "type": "survey_response",
+      "round": 1,
+      "community": "Senior Lead IC",
+      "content": "I support implementing a formal flexible work policy \u2014 the exit interviews and rising burnout are clear signals we\u2019re losing people and institutional knowledge. This matters to me because retaining high-performing teammates is essential for delivery and morale, and without a policy we\u2019ll keep paying the hidden costs of turnover; any rollout should be piloted with clear metrics and manager accountability.",
+      "score": 3.285
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "More supportive \u2014 I lean toward flexibility because hybrid/remote options attract talent, boost focus, and let people work where they do their best. I just want clear norms and intentional in-person rituals so collaboration, onboarding, and culture don't get neglected.",
+      "score": 3.535
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "More supportive \u2014 but only if it\u2019s role- and outcome-driven with clear guardrails. I\u2019m against blanket in-office mandates that wreck hiring and morale, and equally against laissez-faire rules that destroy onboarding, coordination, and accountability. Get the hybrid policy designed around who needs to be co-located and how success is measured, and it\u2019s a win.",
+      "score": 3.28
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Manager",
+      "content": "I lean toward supporting pragmatic flexibility \u2014 teams do better when trusted and judged on outcomes, not just seat time. A blanket strict in\u2011office mandate makes me wary unless leadership can show a clear, business-driven reason; fully flexible remote/hybrid is fine so long as we keep clear expectations, regular touchpoints, and customer-facing collaboration intact. If I have concerns, I\u2019ll raise them directly so we can align strategy and execution.",
+      "score": 2.727
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Manager Director",
+      "content": "I\u2019m more supportive of a structured hybrid approach rather than either extreme. Strict in-office policies crush hiring, retention, and individual productivity; fully open remote policies degrade coordination, onboarding, and cross-team dependencies. Set clear expectations \u2014 core overlap hours or a few mandatory on-site collaboration days plus flexibility otherwise \u2014 and you balance capacity, cadence, and downstream delivery risk.",
+      "score": 2.854
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Executive",
+      "content": "I'm more supportive of formal flexibility \u2014 a strict in-office mandate right now feels tone-deaf after an intense relaunch, budget cuts, and a restructure when leadership bandwidth is already stretched thin. That said, flexibility should come with clear expectations for when in-person collaboration is required so we preserve accountability and the few high-impact moments that need face time.",
+      "score": 3.101
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Manager Director",
+      "content": "I lean toward supporting formal flexibility \u2014 not an anything-goes model, but a clear hybrid policy aligned to role requirements, collaboration needs, and measurable outcomes. A strict in-office mandate risks talent loss, higher real estate cost, and morale erosion; fully ad\u2011hoc remote creates governance and coordination gaps. I\u2019ll back flexibility that preserves accountability and operational continuity while protecting culture.",
+      "score": 3.409
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "I'm more supportive of formal flexibility \u2014 a pragmatic hybrid with defined core overlap and clear expectations \u2014 than a strict in\u2011office mandate. That support is conditional: pilot it, define outcome metrics (delivery, cross\u2011team coordination, hiring/retention), and name who owns remediation. If leadership won't measure results and be accountable, I'm opposed.",
+      "score": 3.175
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "I'm more supportive of reasonable flexibility \u2014 a remote/hybrid approach with clear expectations and regular in-person collaboration where it matters. I'm opposed to blanket strict in-office mandates unless there's a compelling, role-specific reason; they tend to hurt morale and retention. If leadership goes that route, I'll raise my concerns privately and then help make the policy work.",
+      "score": 3.115
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Manager Director",
+      "content": "I'm more supportive of formal flexibility \u2014 a deliberate, outcomes-first hybrid policy with clear role-level expectations, core collaboration days, and investments in tooling and manager training. Rigid in-office mandates hurt hiring, retention and morale, while fully unstructured remote can erode culture and coordination without guardrails. A well-designed flexible approach gives us the best of both worlds.",
+      "score": 2.888
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Manager",
+      "content": "I\u2019m more opposed to strict in-office mandates and more supportive of flexible remote/hybrid arrangements. Mandates usually fix visibility theater, not real problems, and they hurt morale, recruiting, and heads-down work; I\u2019ll back flexibility if leadership sets clear outcome-based expectations and protects uninterrupted focus time. If executives insist on in-person, they need to plainly state the problem they\u2019re solving and how they\u2019ll measure success, otherwise I push back.",
+      "score": 2.703
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "I lean toward supporting reasonable flexibility \u2014 being forced into the office after 18 months of being understaffed just adds pointless stress and eats into whatever energy I have left. That said, I only back it if there are clear expectations, coverage plans, and someone actually responsible for making sure work doesn\u2019t just get dumped on the people who show up. Without that, \u201cflexible\u201d is just another way for leadership to shift more burden onto the rest of us.",
+      "score": 3.034
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Manager",
+      "content": "I lean supportive of hybrid/remote flexibility \u2014 it reduces churn and lets people concentrate when deep work is needed \u2014 but only if it\u2019s paired with clear norms (core overlap hours, meeting rules) and outcome-based expectations. I\u2019m opposed to either blanket in-office mandates or unstructured \u201cdo whatever\u201d freedom that breaks coordination. Before committing I\u2019d want a pilot, success metrics, and a short rollout timeline tied to our roadmap.",
+      "score": 3.411
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "Greater formal flexibility makes me more supportive \u2014 blanket in-office mandates usually hurt retention and don\u2019t match how most knowledge work actually gets done. But I only back true flexibility if it\u2019s paired with clear expectations, measurable outcomes, tooling/coordination processes, and manager training; without those safeguards it just creates coordination debt and hidden inequities, so I\u2019d oppose a half-baked rollout.",
+      "score": 2.969
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "More supportive \u2014 but only if it's implemented with discipline. Flexibility wins for hiring, retention and focused work, provided leadership enforces outcomes, core overlap/collaboration rituals, and regular in-person touchpoints for onboarding and high-bandwidth work. I'm opposed to both arbitrary office mandates that hurt morale and entirely unstructured remote setups that let coordination and onboarding wither.",
+      "score": 3.362
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "More supportive of controlled flexibility: formalize a hybrid model with core overlap hours and a few required in-office days, not a rigid 5-days rule or a completely laissez-faire approach. Strict mandates crush recruiting and morale; fully unstructured remote erodes coordination and visibility. Give people flexibility but bake in predictable touchpoints and outcome-based accountability.",
+      "score": 2.869
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Manager Director",
+      "content": "I'm generally more supportive of greater formal flexibility \u2014 but only when it's tied to clear outcomes (velocity, quality, onboarding, coordination) and built with deliberate guardrails for synchronous needs. I push back against blanket policies motivated by trend or politics because they often mask coordination breakdowns and slow tacit learning. If we can pilot, measure, and reverse quickly, I'm all for flexibility; without that reversibility I prefer stricter rules.",
+      "score": 2.996
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "I lean toward supporting more formal flexibility \u2014 hybrid/remote cuts commuting overhead and generally lets people do their best work. That said, it's only workable if we set clear expectations (overlap hours, meeting discipline) and keep regular in-person time for onboarding, planning, or heavy collaboration. A strict in-office mandate feels like added overhead with little measurable upside unless leadership can point to specific problems it actually solves.",
+      "score": 2.899
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "More supportive \u2014 I think formal flexibility is a net positive: it lets people work where they do their best, widens our talent pool, and signals trust. That said, I want clear expectations, regular syncs, and occasional in-person rituals so collaboration and culture stay strong. If leadership pairs freedom with good guardrails, I'm all in.",
+      "score": 3.584
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "I\u2019m more supportive of formal flexibility\u2014when it\u2019s role-specific, codified, and tied to clear outcomes rather than left as a vague perk. In my experience flexibility improves hiring and retention and won\u2019t tank productivity if you pilot it, define metrics, and hold managers accountable. If you can\u2019t commit to those controls, I\u2019d be opposed.",
+      "score": 3.319
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "More formal flexibility makes me more supportive \u2014 giving people real remote/hybrid options unlocks focus, wider hiring, and better morale. I trust leadership\u2019s intentions but want clear expectations, async-first workflows, and intentional in-person rituals so it doesn\u2019t slip into confusion. I\u2019m excited to help design those guardrails.",
+      "score": 3.479
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Manager",
+      "content": "More supportive than opposed \u2014 flexibility signals trust, helps retention, and often boosts productivity. That said, I'm pragmatic: I want role-based expectations, clear collaboration norms, and measurable outcomes so the team can adapt without chaos, and I'll work with leadership to translate the policy into operational guardrails.",
+      "score": 3.764
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "I'm more supportive of genuine remote/hybrid flexibility \u2014 it would cut commute time and help me manage an already-full plate. That said, I'm not excited about another initiative unless the company also fixes staffing, coverage rules, and doesn't shove scheduling and policing onto our team. If it just creates more coordination and admin work for frontline staff, I'll be opposed.",
+      "score": 3.345
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Manager Director",
+      "content": "I\u2019m more supportive \u2014 formal flexibility that\u2019s role- and outcome-based is a modern multiplier when done with clear guardrails. Keep expectations explicit (core collaboration times, in-person rhythms for teams that need them), train managers, and invest in tooling so remote work doesn\u2019t mean out-of-sight out-of-mind. Measure results and equity, and be willing to tighten or loosen the policy based on actual team performance.",
+      "score": 3.184
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Manager",
+      "content": "I\u2019m more supportive of greater formal flexibility \u2014 I trust leadership to have thought it through and I want to help the team make it work. What matters to me is clarity: defined expectations, core collaboration times, and outcome-based accountability rather than policing seats. I\u2019ll push back if it starts to hurt customers or team cohesion, but my default is to support thoughtful flexibility.",
+      "score": 3.284
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "More supportive \u2014 giving people real hybrid/remote options is the only realistic way I can keep doing this job without burning out from commuting and rigid schedules. That said, if the company flips the policy without fixing staffing, coverage rules, and how expectations are measured, it will just dump more coordination and late-night work on the same few people.",
+      "score": 3.347
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "A genuinely flexible or hybrid approach makes me more supportive \u2014 it shows trust, helps retention, and still allows in-person work when it matters. A rigid in-office mandate makes me more skeptical and slightly opposed unless there\u2019s a clear, communicated reason; I\u2019d ask for evidence and prefer a phased rollout, but I\u2019d still help make it work.",
+      "score": 3.04
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "More formal flexibility makes me more supportive \u2014 it helps retention, recruiting, and respects how people do focused writing work. That said, I want clear expectations (core collaboration windows, measurable outcomes, and rituals for onboarding/knowledge transfer) so flexibility doesn't become fragmentation. If leadership favors strict in-office, I'm wary and would ask for data and mitigations before fully backing it.",
+      "score": 3.169
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Manager",
+      "content": "I'm more supportive of greater formal flexibility (hybrid/remote) than of a strict in-office mandate. It signals trust, helps retention and hiring, and often improves focus \u2014 but only if leadership pairs it with clear outcomes, communication norms, and occasional in-person touchpoints so customer work and team collaboration don't suffer.",
+      "score": 3.497
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "I\u2019m more supportive of a flexible remote/hybrid policy \u2014 after a year of sustained crunch, reducing commute and letting me carve out predictable blocks for deep work materially lowers cognitive load. That said, I expect firm, minimal guardrails: defined overlap hours for critical coordination, clear on-call/response expectations, and no added tracking or meeting overhead that just shifts the burden onto engineers. If flexibility means more process and meetings, I\u2019m opposed.",
+      "score": 3.028
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "More supportive of flexibility \u2014 cutting commuting and letting me manage my energy would actually help when we're already short-staffed. That said, I'm skeptical: unless they reduce workload or hire, flexibility will just stretch our hours and blur boundaries, so I need clear rules about schedules, coverage, and expectations before I trust it.",
+      "score": 4.03
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "I'm more supportive of moving toward formal flexibility (hybrid/remote) than a strict in-office mandate. It actually improves day-to-day life\u2014less commute, better focus, and higher retention\u2014so long as there are clear expectations (core overlap hours, meeting norms) and safeguards so remote folks don't lose career visibility. I oppose blanket in-office rules that add overhead without real productivity benefit.",
+      "score": 2.827
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "More supportive of flexibility \u2014 I need rules that reduce cognitive load, not add theater, so remote/hybrid lets me conserve energy for keeping the systems running. That said, fully unstructured flexibility can create coordination overhead for two fragile legacy systems, so I want a hybrid policy with clear, minimal on-site expectations for hardware/incident work rather than vague mandates.",
+      "score": 2.434
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Executive",
+      "content": "I'm more supportive of a flexible, role-based hybrid model rather than a strict in-office mandate or a fully unstructured remote approach. It preserves collaboration, culture and onboarding needs while giving autonomy and access to a broader talent pool \u2014 provided we set clear expectations, measure outcomes, and keep regular in-person rhythms for strategic moments.",
+      "score": 3.833
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "I'm more supportive of formal flexibility \u2014 hybrid or fully remote makes more sense for the kind of work I do. It cuts commuting time and gives me a real chance to finish tickets instead of burning energy getting to an office, which should help retention. But don't roll it out without clear schedules, measurable expectations, and someone actually responsible for coverage and training \u2014 I've seen \"flexible\" just become more work for the people left doing the heavy lifting.",
+      "score": 3.068
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "I\u2019m more supportive of formal flexibility \u2014 thoughtful hybrid/remote policies improve retention, broaden the talent pool, and often boost output if we set clear norms and measure outcomes. I\u2019d only back a strict in-office rule if there\u2019s a concrete operational need, because blanket mandates erode trust and waste the company\u2019s investment in experienced people.",
+      "score": 3.641
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "More supportive of a pragmatic hybrid: allow fully remote as an option but keep a light, predictable cadence of in-office touchpoints (e.g., 1\u20132 core days/month or a weekly half-day for team syncs). That cuts commute waste and improves focus while preserving the deliberate in-person time we actually need for onboarding, brainstorming, and fixing sticky problems \u2014 strict office mandates feel punitive, and totally unstructured remote can fracture coordination.",
+      "score": 3.228
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "More supportive \u2014 but only for a measured, outcome-driven flexibility that mandates overlap hours and periodic in-person checkpoints. Strict in-office rules are usually performative and toxic for hiring/retention, while totally unstructured remote leads to coordination rot unless you bake in concrete norms.",
+      "score": 3.041
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "I\u2019m more supportive of greater formal flexibility \u2014 when the work permits \u2014 because evidence and employee input show it raises autonomy, wellbeing, and retention while often improving outcomes. That said, I only back it when it\u2019s built into clear, equitable policies, manager training, and measurable outcomes; otherwise it becomes theatre and I\u2019m opposed.",
+      "score": 3.361
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "I'm more supportive of real flexibility \u2014 remote or hybrid helps me manage my workload and stops commuting from eating what little capacity I have left. That said, I'm skeptical: unless leadership spells out expectations, provides the tools, and owns the overhead of tracking/coverage, this will just become another unpaid task dumped on our understaffed team. If it's a face-time mandate without support, I'm opposed.",
+      "score": 3.29
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Manager",
+      "content": "More supportive \u2014 people produce better work when they can choose the setting that fits the task and their life. I want a principle-based flexible policy with clear guardrails (core collaboration days, role-based expectations, and in-office support) and I'll push adjustments up or down if the written policy won't work for the team.",
+      "score": 3.334
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "More supportive \u2014 but only conditionally. Formal flexibility can measurably improve hiring, retention and focus time, but only if we pair it with role-based rules, objective output metrics, async/meeting standards and manager training; without those guardrails it will create visibility bias and unequal career outcomes. If we won't commit to those measures, I oppose going flexible.",
+      "score": 3.025
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Executive",
+      "content": "I'm more supportive of formal flexibility \u2014 not a blanket \"work from anywhere\" decree, but a practical hybrid model that trusts people and measures results, not seat time. We should codify role-based expectations, core in-person collaboration days, and manager training so flexibility works equitably in practice. I\u2019ll oppose rigid in-office mandates that aren\u2019t backed by business need or that erode retention and inclusion.",
+      "score": 2.922
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Manager Director",
+      "content": "I\u2019m more supportive of a pragmatic hybrid: require predictable in\u2011office collaboration windows (e.g., 1\u20133 core days or overlap hours) but allow remote for heads\u2011down work. Rigid office\u2011only policies crush recruiting, retention and morale, while completely ad\u2011hoc remote kills coordination, onboarding and cross\u2011team velocity unless you\u2019re prepared to invest heavily in asynchronous tooling and new processes. I prefer calibrated, role\u2011aware flexibility with clear, measurable collaboration expectations.",
+      "score": 2.837
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "More supportive of flexible remote/hybrid. A strict in\u2011office rule just adds commute and scheduling overhead I don\u2019t have bandwidth for; flexibility lets me protect focused time and deliver work. The caveat: don\u2019t attach new tracking, mandatory meetings, or frequent policy flips \u2014 that kind of bureaucracy would make me oppose it fast.",
+      "score": 2.19
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "I'm broadly supportive of formal flexibility \u2014 not because remote is trendy but because outcomes-based, role-specific hybrid policies scale better and keep talent. I oppose blanket in-office mandates unless you can point to measurable business outcomes they improve; instead set clear expectations (core overlap hours, required in-person syncs for onboarding or critical collaboration) and judge people on output, not seat time.",
+      "score": 2.904
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Individual Contributor",
+      "content": "More supportive of a formal hybrid/flexible policy than a strict in-office rule or completely ad-hoc remote. It cuts commute stress and boosts focused work, but we need clear expectations (core overlap days, response windows, onboarding plan) \u2014 fully remote without structure hurts onboarding and spontaneous collaboration.",
+      "score": 3.085
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "More supportive \u2014 strict in-office mandates are a blunt instrument that hurt hiring, morale, and deep work. But flexibility must be formal and enforced with clear guardrails (core overlap hours, async processes, on-call/incident expectations, and tooling); without those investments it devolves into chaos. If leadership won't commit to those changes, push for a predictable hybrid cadence instead.",
+      "score": 2.863
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "I\u2019m more supportive of formal flexibility (remote/hybrid) than strict in-office mandates. That support only stands if leadership enforces outcome-based expectations, defined overlap/core-hours, regular in-person rituals for onboarding and heavy-collab work, and explicit guards against remote vs office career bias \u2014 otherwise flexibility just creates chaos or a two-tier system. A dogmatic return-to-office policy without those safeguards makes me actively opposed.",
+      "score": 2.739
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "I\u2019m more supportive of formal flexibility \u2014 a hybrid/remote-first approach gives writers the focus time, retention and hiring reach we need. That said, I want clear expectations (core overlap hours, regular in-person touchpoints for onboarding and complex work); without those guardrails I\u2019d be less supportive.",
+      "score": 3.553
+    },
+    {
+      "type": "survey_response",
+      "round": 2,
+      "community": "Senior Lead IC",
+      "content": "I\u2019m more supportive of formal flexibility\u2014when it\u2019s tied to roles, clear outcome metrics, and tested with pilots, it helps hiring, retention, and often productivity. I\u2019m opposed to a blanket \u201cfully remote\u201d policy without guardrails because it hurts onboarding, collaboration, and career development for some roles. Require core in-office touchpoints for team-heavy work and accountability measures so we can course-correct if outcomes decline.",
+      "score": 3.419
+    }
+  ],
+  "community_scores": {
+    "Individual Contributor": {
+      "mean": 3.307,
+      "std_dev": 0.313,
+      "pct_positive": 84.4,
+      "pct_negative": 0.0,
+      "count": 32
+    },
+    "Senior Lead IC": {
+      "mean": 3.179,
+      "std_dev": 0.369,
+      "pct_positive": 69.4,
+      "pct_negative": 5.6,
+      "count": 36
+    },
+    "Manager": {
+      "mean": 3.345,
+      "std_dev": 0.417,
+      "pct_positive": 71.4,
+      "pct_negative": 0.0,
+      "count": 14
+    },
+    "Senior Manager Director": {
+      "mean": 3.229,
+      "std_dev": 0.303,
+      "pct_positive": 66.7,
+      "pct_negative": 0.0,
+      "count": 12
+    },
+    "Executive": {
+      "mean": 3.539,
+      "std_dev": 0.409,
+      "pct_positive": 83.3,
+      "pct_negative": 0.0,
+      "count": 6
+    }
+  },
+  "simulation_mode": "full"
+}

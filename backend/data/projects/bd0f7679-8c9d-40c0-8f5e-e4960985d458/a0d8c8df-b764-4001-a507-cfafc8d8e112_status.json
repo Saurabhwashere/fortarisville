@@ -1,0 +1,17 @@
+{
+  "simulation_id": "a0d8c8df-b764-4001-a507-cfafc8d8e112",
+  "round_current": 2,
+  "round_total": 2,
+  "agents_complete": 50,
+  "agents_total": 50,
+  "status": "complete",
+  "message": "Survey round 2 of 2 complete.",
+  "community_sentiment": {
+    "Individual Contributor": "3.2/5 (81% positive)",
+    "Senior Lead IC": "3.1/5 (67% positive)",
+    "Manager": "3.2/5 (71% positive)",
+    "Senior Manager Director": "3.0/5 (33% positive)",
+    "Executive": "3.3/5 (67% positive)"
+  },
+  "active_nodes": []
+}

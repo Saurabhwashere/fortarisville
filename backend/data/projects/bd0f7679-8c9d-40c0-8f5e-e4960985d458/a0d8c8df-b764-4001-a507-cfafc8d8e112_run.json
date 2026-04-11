@@ -1,0 +1,13 @@
+{
+  "id": "a0d8c8df-b764-4001-a507-cfafc8d8e112",
+  "project_id": "bd0f7679-8c9d-40c0-8f5e-e4960985d458",
+  "status": "running",
+  "config": {
+    "population_size": 50,
+    "rounds": 2,
+    "seed_text": "Mid-level teams are experiencing a sharp rise in burnout and disengagement. Exit interviews consistently cite lack of flexibility and poor work-life balance as leading causes, and the organization has no formal flexible work policy to address them, resulting in increased turnover, loss of high-performing employees, and declining morale.",
+    "simulation_mode": "full",
+    "demo_mode": false
+  },
+  "created_at": "2026-04-11T07:04:56.355129"
+}
